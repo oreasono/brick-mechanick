@@ -1,0 +1,233 @@
+{
+ "name": "Tiltrotor",
+ "category": "rotors",
+ "what_it_does": "Two rotors tilt together on one long shaft, from facing forward to facing up. Each rotor spins on its own axle.",
+ "movement": "Tilt either end 90°: the other end follows. The rotors spin freely",
+ "parts": 126,
+ "part_and_colour_types": 24,
+ "size_mm": {
+  "width": 332,
+  "depth": 91,
+  "height": 95
+ },
+ "groups": [
+  {
+   "name": "wing",
+   "parts": 27,
+   "moves": false
+  },
+  {
+   "name": "tilting shaft and pods",
+   "parts": 45,
+   "moves": true
+  },
+  {
+   "name": "left rotor",
+   "parts": 27,
+   "moves": true
+  },
+  {
+   "name": "right rotor",
+   "parts": 27,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3028",
+   "name": "Plate 6 x 12",
+   "position": [
+    -120.0,
+    -136.0,
+    60.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -130.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -150.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -170.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -190.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -210.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -230.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3028",
+   "name": "Plate 6 x 12",
+   "position": [
+    120.0,
+    -136.0,
+    60.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    130.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    150.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    170.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    190.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    210.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    230.0,
+    -160.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3028",
+   "name": "Plate 6 x 12",
+   "position": [
+    0.0,
+    -168.0,
+    60.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py tiltrotor"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

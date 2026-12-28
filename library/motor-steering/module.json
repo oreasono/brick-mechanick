@@ -1,0 +1,95 @@
+{
+ "name": "Motor-driven steering",
+ "category": "wheels",
+ "what_it_does": "One motor steers both front wheels through a bevel gear pair and a tie rod. The wheels still roll freely.",
+ "movement": "The motor turns 15° and both wheels steer 9°, to the left or to the right",
+ "parts": 88,
+ "part_and_colour_types": 25,
+ "size_mm": {
+  "width": 200,
+  "depth": 166,
+  "height": 85
+ },
+ "groups": [
+  {
+   "name": "frame and motor",
+   "parts": 33,
+   "moves": false
+  },
+  {
+   "name": "right hub carrier",
+   "parts": 14,
+   "moves": true
+  },
+  {
+   "name": "left hub carrier",
+   "parts": 14,
+   "moves": true
+  },
+  {
+   "name": "centre arm and 20-tooth gear",
+   "parts": 12,
+   "moves": true
+  },
+  {
+   "name": "tie rod",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "motor shaft and 12-tooth gear",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "right wheel",
+   "parts": 5,
+   "moves": true
+  },
+  {
+   "name": "left wheel",
+   "parts": 5,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "32073",
+   "name": "Technic Axle 5",
+   "position": [
+    -60.0,
+    -110.0,
+    -120.0
+   ],
+   "joins": [
+    "axle"
+   ]
+  },
+  {
+   "part": "32073",
+   "name": "Technic Axle 5",
+   "position": [
+    60.0,
+    -110.0,
+    -120.0
+   ],
+   "joins": [
+    "axle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py motor-steering"
+ },
+ "taken_from": "../../examples/cybertruck-rc",
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

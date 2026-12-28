@@ -1,0 +1,138 @@
+{
+ "name": "Opening bridge",
+ "category": "lifts",
+ "what_it_does": "One leaf of a drawbridge. A sliding pin locks it shut, and a 3:1 gear pair raises it.",
+ "movement": "Pull the pin out 22 mm, then turn the handle 216°: the bridge opens 72°",
+ "parts": 49,
+ "part_and_colour_types": 26,
+ "size_mm": {
+  "width": 115,
+  "depth": 136,
+  "height": 31
+ },
+ "groups": [
+  {
+   "name": "bridge pier",
+   "parts": 7,
+   "moves": false
+  },
+  {
+   "name": "lock pin",
+   "parts": 2,
+   "moves": true
+  },
+  {
+   "name": "bridge leaf",
+   "parts": 35,
+   "moves": true
+  },
+  {
+   "name": "hand wheel",
+   "parts": 5,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -100.0,
+    -56.0,
+    -90.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -100.0,
+    -56.0,
+    -110.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -100.0,
+    -56.0,
+    90.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -100.0,
+    -56.0,
+    110.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3003",
+   "name": "Brick 2 x 2",
+   "position": [
+    -20.0,
+    -32.0,
+    -100.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -20.0,
+    -56.0,
+    -90.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -20.0,
+    -56.0,
+    -110.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py bascule-bridge"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "name": "Linked flaps",
+ "category": "doors",
+ "what_it_does": "A front flap and a high rear flap tilt together through two sets of cranks and rods.",
+ "movement": "Turn the hand wheel 31°: both flaps tilt 31°",
+ "parts": 100,
+ "part_and_colour_types": 40,
+ "size_mm": {
+  "width": 128,
+  "depth": 312,
+  "height": 86
+ },
+ "groups": [
+  {
+   "name": "keel",
+   "parts": 7,
+   "moves": false
+  },
+  {
+   "name": "long rod",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "front flap",
+   "parts": 41,
+   "moves": true
+  },
+  {
+   "name": "relay crank and hand wheel",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "rear rod",
+   "parts": 3,
+   "moves": true
+  },
+  {
+   "name": "rear flap",
+   "parts": 28,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -30.0,
+    -40.06,
+    320.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -10.0,
+    -40.06,
+    320.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3021",
+   "name": "Plate 2 x 3",
+   "position": [
+    -10.0,
+    -48.06,
+    -360.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -10.0,
+    -160.06,
+    320.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    10.0,
+    -160.06,
+    320.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py linked-flaps"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

@@ -1,0 +1,256 @@
+0 FILE chain-drive.ldr
+0 Chain drive
+0 Name: chain-drive.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-frame.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-front-gear-and-cranks.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-rear-gear.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-01.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-02.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-03.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-04.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-05.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-06.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-07.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-08.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-09.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-10.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-11.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-12.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-13.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-14.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-15.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-16.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-17.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-18.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-19.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-20.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-21.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-22.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-23.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-24.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-25.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-26.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-27.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-28.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-29.ldr
+1 16 -80 -88 0 1 0 0 0 1 0 0 0 1 chain-drive-link-30.ldr
+0 NOFILE
+0 FILE chain-drive-frame.ldr
+0 frame
+0 Name: chain-drive-frame.ldr
+0 BFC CERTIFY CCW
+1 72 79.49208 9.00051 25 -0.11251 0 0.99365 0.99365 0 0.11251 0 1 0 4586.dat
+1 72 79.49208 9.00051 -25 -0.11251 0 0.99365 0.99365 0 0.11251 0 1 0 4586.dat
+0 NOFILE
+0 FILE chain-drive-front-gear-and-cranks.ldr
+0 front gear and cranks
+0 Name: chain-drive-front-gear-and-cranks.ldr
+0 BFC CERTIFY CCW
+1 71 158.98416 18.00102 0 0 0.3801 -0.92494 0 0.92494 0.3801 1 0 0 44294.dat
+1 72 158.98416 18.00102 35 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 32123b.dat
+1 72 158.98416 18.00102 -35 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 32123b.dat
+1 72 158.98416 18.00102 50 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 3713.dat
+1 71 158.98416 18.00102 -50 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 3648b.dat
+1 0 170.38731 45.74932 -65 -0.92494 0 0.3801 0.3801 0 0.92494 0 1 0 32449.dat
+1 0 181.79046 73.49762 -80 0 0.3801 -0.92494 0 0.92494 0.3801 1 0 0 32062.dat
+1 25 181.79046 73.49762 -80 -0.92494 0 0.3801 0.3801 0 0.92494 0 1 0 18654.dat
+1 72 181.79046 73.49762 -95 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 32123b.dat
+1 0 147.58101 -9.74728 65 0.92494 0 -0.3801 -0.3801 0 -0.92494 0 1 0 32449.dat
+1 0 136.17786 -37.49558 80 0 0.3801 -0.92494 0 0.92494 0.3801 1 0 0 32062.dat
+1 25 136.17786 -37.49558 80 -0.92494 0 0.3801 0.3801 0 0.92494 0 1 0 18654.dat
+1 72 136.17786 -37.49558 95 0.3801 -0.92494 0 0.92494 0.3801 0 0 0 1 32123b.dat
+0 NOFILE
+0 FILE chain-drive-rear-gear.ldr
+0 rear gear
+0 Name: chain-drive-rear-gear.ldr
+0 BFC CERTIFY CCW
+1 0 0 0 0 0 -0.14366 -0.98963 0 0.98963 -0.14366 1 0 0 3706.dat
+1 71 0 0 15 -0.14366 -0.98963 0 0.98963 -0.14366 0 0 0 1 32123b.dat
+1 71 0 0 -15 -0.14366 -0.98963 0 0.98963 -0.14366 0 0 0 1 32123b.dat
+1 72 0 0 50 -0.14366 -0.98963 0 0.98963 -0.14366 0 0 0 1 3713.dat
+1 71 0 0 -50 -0.14366 -0.98963 0 0.98963 -0.14366 0 0 0 1 4019.dat
+0 NOFILE
+0 FILE chain-drive-link-01.ldr
+0 link 01
+0 Name: chain-drive-link-01.ldr
+0 BFC CERTIFY CCW
+1 0 31.08786 -19.37002 -50 0 0.05014 0.99874 0 -0.99874 0.05014 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-02.ldr
+0 link 02
+0 Name: chain-drive-link-02.ldr
+0 BFC CERTIFY CCW
+1 0 47.06773 -18.56772 -50 0 0.05015 0.99874 0 -0.99874 0.05015 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-03.ldr
+0 link 03
+0 Name: chain-drive-link-03.ldr
+0 BFC CERTIFY CCW
+1 0 63.0476 -17.76525 -50 0 0.05015 0.99874 0 -0.99874 0.05015 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-04.ldr
+0 link 04
+0 Name: chain-drive-link-04.ldr
+0 BFC CERTIFY CCW
+1 0 79.02746 -16.96279 -50 0 0.05015 0.99874 0 -0.99874 0.05015 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-05.ldr
+0 link 05
+0 Name: chain-drive-link-05.ldr
+0 BFC CERTIFY CCW
+1 0 95.00732 -16.16032 -50 0 0.05015 0.99874 0 -0.99874 0.05015 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-06.ldr
+0 link 06
+0 Name: chain-drive-link-06.ldr
+0 BFC CERTIFY CCW
+1 0 110.98719 -15.35784 -50 0 0.05016 0.99874 0 -0.99874 0.05016 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-07.ldr
+0 link 07
+0 Name: chain-drive-link-07.ldr
+0 BFC CERTIFY CCW
+1 0 126.96705 -14.55532 -50 0 0.05026 0.99874 0 -0.99874 0.05026 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-08.ldr
+0 link 08
+0 Name: chain-drive-link-08.ldr
+0 BFC CERTIFY CCW
+1 0 142.94683 -13.75116 -50 0 0.05408 0.99854 0 -0.99854 0.05408 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-09.ldr
+0 link 09
+0 Name: chain-drive-link-09.ldr
+0 BFC CERTIFY CCW
+1 0 158.92341 -12.88587 -50 0 0.26379 0.96458 0 -0.96458 0.26379 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-10.ldr
+0 link 10
+0 Name: chain-drive-link-10.ldr
+0 BFC CERTIFY CCW
+1 0 174.35669 -8.6652 -50 0 0.70568 0.70854 0 -0.70854 0.70568 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-11.ldr
+0 link 11
+0 Name: chain-drive-link-11.ldr
+0 BFC CERTIFY CCW
+1 0 185.69325 2.6256 -50 0 0.96623 0.25766 0 -0.25766 0.96623 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-12.ldr
+0 link 12
+0 Name: chain-drive-link-12.ldr
+0 BFC CERTIFY CCW
+1 0 189.81587 18.08536 -50 0 0.96484 -0.26282 0 0.26282 0.96484 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-13.ldr
+0 link 13
+0 Name: chain-drive-link-13.ldr
+0 BFC CERTIFY CCW
+1 0 185.61068 33.52286 -50 0 0.70181 -0.71237 0 0.71237 0.70181 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-14.ldr
+0 link 14
+0 Name: chain-drive-link-14.ldr
+0 BFC CERTIFY CCW
+1 0 174.21283 44.75179 -50 0 0.25114 -0.96795 0 0.96795 0.25114 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-15.ldr
+0 link 15
+0 Name: chain-drive-link-15.ldr
+0 BFC CERTIFY CCW
+1 0 158.72562 48.77003 -50 0 -0.14037 -0.9901 0 0.9901 -0.14037 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-16.ldr
+0 link 16
+0 Name: chain-drive-link-16.ldr
+0 BFC CERTIFY CCW
+1 0 142.88402 46.52419 -50 0 -0.1735 -0.98483 0 0.98483 -0.1735 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-17.ldr
+0 link 17
+0 Name: chain-drive-link-17.ldr
+0 BFC CERTIFY CCW
+1 0 127.12667 43.74825 -50 0 -0.17439 -0.98468 0 0.98468 -0.17439 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-18.ldr
+0 link 18
+0 Name: chain-drive-link-18.ldr
+0 BFC CERTIFY CCW
+1 0 111.37183 40.95807 -50 0 -0.17442 -0.98467 0 0.98467 -0.17442 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-19.ldr
+0 link 19
+0 Name: chain-drive-link-19.ldr
+0 BFC CERTIFY CCW
+1 0 95.61708 38.1674 -50 0 -0.17442 -0.98467 0 0.98467 -0.17442 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-20.ldr
+0 link 20
+0 Name: chain-drive-link-20.ldr
+0 BFC CERTIFY CCW
+1 0 79.86233 35.37671 -50 0 -0.17442 -0.98467 0 0.98467 -0.17442 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-21.ldr
+0 link 21
+0 Name: chain-drive-link-21.ldr
+0 BFC CERTIFY CCW
+1 0 64.10759 32.58602 -50 0 -0.17442 -0.98467 0 0.98467 -0.17442 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-22.ldr
+0 link 22
+0 Name: chain-drive-link-22.ldr
+0 BFC CERTIFY CCW
+1 0 48.35284 29.79533 -50 0 -0.17442 -0.98467 0 0.98467 -0.17442 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-23.ldr
+0 link 23
+0 Name: chain-drive-link-23.ldr
+0 BFC CERTIFY CCW
+1 0 32.5981 27.00459 -50 0 -0.17451 -0.98466 0 0.98466 -0.17451 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-24.ldr
+0 link 24
+0 Name: chain-drive-link-24.ldr
+0 BFC CERTIFY CCW
+1 0 16.84361 24.21247 -50 0 -0.17781 -0.98407 0 0.98407 -0.17781 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-25.ldr
+0 link 25
+0 Name: chain-drive-link-25.ldr
+0 BFC CERTIFY CCW
+1 0 1.09856 21.36758 -50 0 -0.36672 -0.93033 0 0.93033 -0.36672 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-26.ldr
+0 link 26
+0 Name: chain-drive-link-26.ldr
+0 BFC CERTIFY CCW
+1 0 -13.78677 15.50013 -50 0 -0.89997 -0.43596 0 0.43596 -0.89997 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-27.ldr
+0 link 27
+0 Name: chain-drive-link-27.ldr
+0 BFC CERTIFY CCW
+1 0 -20.76211 1.10067 -50 0 -0.94139 0.33732 0 -0.33732 -0.94139 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-28.ldr
+0 link 28
+0 Name: chain-drive-link-28.ldr
+0 BFC CERTIFY CCW
+1 0 -15.36506 -13.9616 -50 0 -0.42491 0.90524 0 -0.90524 -0.42491 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-29.ldr
+0 link 29
+0 Name: chain-drive-link-29.ldr
+0 BFC CERTIFY CCW
+1 0 -0.88128 -20.76012 -50 0 0.03705 0.99931 0 -0.99931 0.03705 1 0 0 3711.dat
+0 NOFILE
+0 FILE chain-drive-link-30.ldr
+0 link 30
+0 Name: chain-drive-link-30.ldr
+0 BFC CERTIFY CCW
+1 0 15.10774 -20.16729 -50 0 0.04983 0.99876 0 -0.99876 0.04983 1 0 0 3711.dat
+0 NOFILE

@@ -1,0 +1,35 @@
+part,name,colour_id,colour,quantity
+6111,Brick 1 x 10,25,Orange,2
+6111,Brick 1 x 10,3,Dark Turquoise,2
+6112,Brick 1 x 12,15,White,4
+6112,Brick 1 x 12,25,Orange,2
+6112,Brick 1 x 12,3,Dark Turquoise,2
+3008,Brick 1 x 8,72,Dark Bluish Grey,1
+3006,Brick 2 x 10,15,White,2
+3006,Brick 2 x 10,3,Dark Turquoise,2
+3007,Brick 2 x 8,3,Dark Turquoise,2
+4510,Plate 1 x 8 with Door Rail,72,Dark Bluish Grey,4
+4282,Plate 2 x 16,0,Black,4
+3033,Plate 6 x 10,0,Black,2
+3033,Plate 6 x 10,3,Dark Turquoise,2
+3028,Plate 6 x 12,3,Dark Turquoise,2
+3027,Plate 6 x 16,0,Black,1
+92438,Plate 8 x 16,3,Dark Turquoise,2
+92438,Plate 8 x 16,72,Dark Bluish Grey,1
+41539,Plate 8 x 8,3,Dark Turquoise,2
+4519,Technic Axle 3,71,Light Bluish Grey,4
+3700,Technic Brick 1 x 2 with Hole,72,Dark Bluish Grey,4
+32064b,Technic Brick 1 x 2 with Reduced Axlehole,3,Dark Turquoise,8
+3070b,Tile 1 x 1 with Groove,3,Dark Turquoise,12
+3069b,Tile 1 x 2 with Groove,0,Black,12
+3069b,Tile 1 x 2 with Groove,14,Yellow,12
+3069b,Tile 1 x 2 with Groove,15,White,12
+6636,Tile 1 x 6,25,Orange,6
+4162,Tile 1 x 8,15,White,2
+4162,Tile 1 x 8,25,Orange,4
+26603,Tile 2 x 3,72,Dark Bluish Grey,12
+87079,Tile 2 x 4,15,White,1
+69729,Tile 2 x 6,3,Dark Turquoise,6
+69729,Tile 2 x 6,72,Dark Bluish Grey,6
+3023,Plate 1 x 2,0,Black,8
+3023,Plate 1 x 2,72,Dark Bluish Grey,4

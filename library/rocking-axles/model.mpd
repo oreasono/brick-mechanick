@@ -1,0 +1,107 @@
+0 FILE rocking-axles.ldr
+0 Rocking axles
+0 Name: rocking-axles.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 0 40 160 1 0 0 0 1 0 0 0 1 rocking-axles-front-axle.ldr
+1 16 0 40 160 1 0 0 0 1 0 0 0 1 rocking-axles-front-wheels.ldr
+1 16 0 40 160 1 0 0 0 1 0 0 0 1 rocking-axles-chassis.ldr
+1 16 0 40 160 1 0 0 0 1 0 0 0 1 rocking-axles-rear-axle.ldr
+1 16 0 40 160 1 0 0 0 1 0 0 0 1 rocking-axles-rear-wheels.ldr
+0 NOFILE
+0 FILE rocking-axles-front-axle.ldr
+0 front axle
+0 Name: rocking-axles-front-axle.ldr
+0 BFC CERTIFY CCW
+1 72 0 -97 -240 1 0 0 0 1 0 0 0 1 3034.dat
+1 72 0 -129 -240 1 0 0 0 1 0 0 0 1 3034.dat
+1 72 -70 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -50 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -30 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -10 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 10 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 30 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 50 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 70 -121 -240 0 0 1 0 1 0 -1 0 0 3700.dat
+1 0 0 -143 -240 0 0 -1 0 1 0 1 0 0 3706.dat
+1 25 0 -153 -250 1 0 0 0 1 0 0 0 1 32064b.dat
+1 71 0 -143 -290 1 0 0 0 1 0 0 0 1 3713.dat
+1 25 0 -153 -230 1 0 0 0 1 0 0 0 1 32064b.dat
+1 71 0 -143 -190 1 0 0 0 1 0 0 0 1 3713.dat
+0 NOFILE
+0 FILE rocking-axles-front-wheels.ldr
+0 front wheels
+0 Name: rocking-axles-front-wheels.ldr
+0 BFC CERTIFY CCW
+1 0 0 -111 -240 1 0 0 0 1 0 0 0 1 50451.dat
+1 72 -90 -111 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -105 -111 -240 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 15 -130 -111 -240 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -130 -111 -240 0 0 -1 0 1 0 1 0 0 55976.dat
+1 25 -140 -111 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -155 -111 -240 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 90 -111 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 105 -111 -240 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 15 130 -111 -240 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 130 -111 -240 0 0 1 0 1 0 -1 0 0 55976.dat
+1 25 140 -111 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 155 -111 -240 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 NOFILE
+0 FILE rocking-axles-chassis.ldr
+0 chassis
+0 Name: rocking-axles-chassis.ldr
+0 BFC CERTIFY CCW
+1 0 0 -153 -270 1 0 0 0 1 0 0 0 1 3700.dat
+1 72 0 -161 -270 1 0 0 0 1 0 0 0 1 3023.dat
+1 72 0 -169 -270 1 0 0 0 1 0 0 0 1 3023.dat
+1 0 0 -153 -210 1 0 0 0 1 0 0 0 1 3700.dat
+1 72 0 -161 -210 1 0 0 0 1 0 0 0 1 3023.dat
+1 72 0 -169 -210 1 0 0 0 1 0 0 0 1 3023.dat
+1 0 0 -153 -110 1 0 0 0 1 0 0 0 1 3700.dat
+1 72 0 -161 -110 1 0 0 0 1 0 0 0 1 3023.dat
+1 72 0 -169 -110 1 0 0 0 1 0 0 0 1 3023.dat
+1 0 0 -153 -50 1 0 0 0 1 0 0 0 1 3700.dat
+1 72 0 -161 -50 1 0 0 0 1 0 0 0 1 3023.dat
+1 72 0 -169 -50 1 0 0 0 1 0 0 0 1 3023.dat
+1 72 0 -177 -160 0 0 1 0 1 0 -1 0 0 4282.dat
+0 NOFILE
+0 FILE rocking-axles-rear-axle.ldr
+0 rear axle
+0 Name: rocking-axles-rear-axle.ldr
+0 BFC CERTIFY CCW
+1 72 0 -97 -80 1 0 0 0 1 0 0 0 1 3034.dat
+1 72 0 -129 -80 1 0 0 0 1 0 0 0 1 3034.dat
+1 72 -70 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -50 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -30 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 -10 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 10 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 30 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 50 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 70 -121 -80 0 0 1 0 1 0 -1 0 0 3700.dat
+1 0 0 -143 -80 0 0 -1 0 1 0 1 0 0 3706.dat
+1 25 0 -153 -90 1 0 0 0 1 0 0 0 1 32064b.dat
+1 71 0 -143 -130 1 0 0 0 1 0 0 0 1 3713.dat
+1 25 0 -153 -70 1 0 0 0 1 0 0 0 1 32064b.dat
+1 71 0 -143 -30 1 0 0 0 1 0 0 0 1 3713.dat
+0 NOFILE
+0 FILE rocking-axles-rear-wheels.ldr
+0 rear wheels
+0 Name: rocking-axles-rear-wheels.ldr
+0 BFC CERTIFY CCW
+1 0 0 -111 -80 1 0 0 0 1 0 0 0 1 50451.dat
+1 72 -90 -111 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -105 -111 -80 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 15 -130 -111 -80 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -130 -111 -80 0 0 -1 0 1 0 1 0 0 55976.dat
+1 25 -140 -111 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -155 -111 -80 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 90 -111 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 105 -111 -80 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 15 130 -111 -80 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 130 -111 -80 0 0 1 0 1 0 -1 0 0 55976.dat
+1 25 140 -111 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 155 -111 -80 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 NOFILE

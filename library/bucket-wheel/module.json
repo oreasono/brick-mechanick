@@ -1,0 +1,107 @@
+{
+ "name": "Bucket wheel",
+ "category": "tools",
+ "what_it_does": "Eight buckets turn at the end of a braced boom that moves up and down.",
+ "movement": "Turn the wheel by hand and lift the boom 17°",
+ "parts": 225,
+ "part_and_colour_types": 31,
+ "size_mm": {
+  "width": 404,
+  "depth": 152,
+  "height": 264
+ },
+ "groups": [
+  {
+   "name": "boom support",
+   "parts": 15,
+   "moves": false
+  },
+  {
+   "name": "boom",
+   "parts": 77,
+   "moves": true
+  },
+  {
+   "name": "bucket wheel",
+   "parts": 133,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3009",
+   "name": "Brick 1 x 6",
+   "position": [
+    350.0,
+    -208.0,
+    0.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "41539",
+   "name": "Plate 8 x 8",
+   "position": [
+    420.0,
+    -216.0,
+    -40.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3035",
+   "name": "Plate 4 x 8",
+   "position": [
+    420.0,
+    -216.0,
+    80.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    420.0,
+    -344.0,
+    -90.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    420.0,
+    -344.0,
+    90.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py bucket-wheel"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

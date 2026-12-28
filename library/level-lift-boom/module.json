@@ -1,0 +1,62 @@
+{
+ "name": "Level-lift boom",
+ "category": "lifts",
+ "what_it_does": "Two arms of equal length lift a crossbar and keep it level all the way.",
+ "movement": "Swing the arms 21°: the crossbar rises 63 mm",
+ "parts": 69,
+ "part_and_colour_types": 17,
+ "size_mm": {
+  "width": 160,
+  "depth": 200,
+  "height": 54
+ },
+ "groups": [
+  {
+   "name": "support",
+   "parts": 6,
+   "moves": false
+  },
+  {
+   "name": "crossbar",
+   "parts": 24,
+   "moves": true
+  },
+  {
+   "name": "lower arm",
+   "parts": 14,
+   "moves": true
+  },
+  {
+   "name": "upper arm",
+   "parts": 25,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3003",
+   "name": "Brick 2 x 2",
+   "position": [
+    0.0,
+    -48.0,
+    220.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py level-lift-boom"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

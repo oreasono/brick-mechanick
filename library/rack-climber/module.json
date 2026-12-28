@@ -1,0 +1,99 @@
+{
+ "name": "Rack climber",
+ "category": "lifts",
+ "what_it_does": "A platform climbs a vertical rack beside a tower.",
+ "movement": "Turn the handle once: the platform rises 25.6 mm. Full travel is 96 mm",
+ "parts": 108,
+ "part_and_colour_types": 31,
+ "size_mm": {
+  "width": 201,
+  "depth": 88,
+  "height": 232
+ },
+ "groups": [
+  {
+   "name": "base",
+   "parts": 1,
+   "moves": false
+  },
+  {
+   "name": "tower",
+   "parts": 78,
+   "moves": false
+  },
+  {
+   "name": "platform",
+   "parts": 23,
+   "moves": true
+  },
+  {
+   "name": "climbing gear",
+   "parts": 6,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "92438",
+   "name": "Plate 8 x 16",
+   "position": [
+    -100.0,
+    -8.0,
+    -40.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "18897",
+   "name": "Brick 6 x 6 Round with Holes",
+   "position": [
+    -80.0,
+    -32.0,
+    40.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3403",
+   "name": "Turntable 4 x 4 Base",
+   "position": [
+    -80.0,
+    -584.0,
+    40.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "3022",
+   "name": "Plate 2 x 2",
+   "position": [
+    60.0,
+    -16.0,
+    40.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 141,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py rack-climber"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

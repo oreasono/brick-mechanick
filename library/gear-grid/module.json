@@ -1,0 +1,84 @@
+{
+ "name": "Nine-gear grid",
+ "category": "drives",
+ "what_it_does": "Nine 40-tooth gears in a three-by-three grid. Turn one and all nine turn, each against its neighbours.",
+ "movement": "Turn any gear: all nine turn at the same speed",
+ "parts": 324,
+ "part_and_colour_types": 48,
+ "size_mm": {
+  "width": 160,
+  "depth": 160,
+  "height": 106
+ },
+ "groups": [
+  {
+   "name": "base",
+   "parts": 72,
+   "moves": false
+  },
+  {
+   "name": "axle seats",
+   "parts": 21,
+   "moves": false
+  },
+  {
+   "name": "gear 1",
+   "parts": 25,
+   "moves": true
+  },
+  {
+   "name": "gear 2",
+   "parts": 26,
+   "moves": true
+  },
+  {
+   "name": "gear 3",
+   "parts": 25,
+   "moves": true
+  },
+  {
+   "name": "gear 4",
+   "parts": 26,
+   "moves": true
+  },
+  {
+   "name": "gear 5",
+   "parts": 27,
+   "moves": true
+  },
+  {
+   "name": "gear 6",
+   "parts": 26,
+   "moves": true
+  },
+  {
+   "name": "gear 7",
+   "parts": 25,
+   "moves": true
+  },
+  {
+   "name": "gear 8",
+   "parts": 26,
+   "moves": true
+  },
+  {
+   "name": "gear 9",
+   "parts": 25,
+   "moves": true
+  }
+ ],
+ "fixing_points": [],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py gear-grid"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

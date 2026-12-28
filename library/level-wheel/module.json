@@ -1,0 +1,128 @@
+{
+ "name": "Level-basket wheel",
+ "category": "rotors",
+ "what_it_does": "A four-spoke wheel carries four hanging baskets that stay upright. Each tray can tip to roll a ball out.",
+ "movement": "Turn the wheel a quarter: each basket moves to the next stop. A tray tips 18°",
+ "parts": 163,
+ "part_and_colour_types": 36,
+ "size_mm": {
+  "width": 232,
+  "depth": 132,
+  "height": 226
+ },
+ "groups": [
+  {
+   "name": "bearing frame",
+   "parts": 6,
+   "moves": false
+  },
+  {
+   "name": "wheel",
+   "parts": 69,
+   "moves": true
+  },
+  {
+   "name": "basket 1",
+   "parts": 7,
+   "moves": true
+  },
+  {
+   "name": "tray 1",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "basket 2",
+   "parts": 7,
+   "moves": true
+  },
+  {
+   "name": "tray 2",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "basket 3",
+   "parts": 7,
+   "moves": true
+  },
+  {
+   "name": "tray 3",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "basket 4",
+   "parts": 7,
+   "moves": true
+  },
+  {
+   "name": "tray 4",
+   "parts": 15,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3001",
+   "name": "Brick 2 x 4",
+   "position": [
+    0.0,
+    -320.0,
+    80.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    0.0,
+    -344.0,
+    30.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    0.0,
+    -344.0,
+    50.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3031",
+   "name": "Plate 4 x 4",
+   "position": [
+    0.0,
+    -352.0,
+    60.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py level-wheel"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

@@ -1,0 +1,67 @@
+0 FILE pantograph.ldr
+0 Folding pantograph
+0 Name: pantograph.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-mount.ldr
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-top-plate.ldr
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-rear-lower-arm.ldr
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-rear-upper-arm.ldr
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-front-lower-arm.ldr
+1 16 0 232 -180 1 0 0 0 1 0 0 0 1 pantograph-front-upper-arm.ldr
+0 NOFILE
+0 FILE pantograph-mount.ldr
+0 mount
+0 Name: pantograph-mount.ldr
+0 BFC CERTIFY CCW
+1 0 0 -245.39 180 1 0 0 0 1 0 0 0 1 3707.dat
+0 NOFILE
+0 FILE pantograph-top-plate.ldr
+0 top plate
+0 Name: pantograph-top-plate.ldr
+0 BFC CERTIFY CCW
+1 0 0 -303.45125 180 1 0 0 0 1 0 0 0 1 3707.dat
+1 14 -70 -303.45125 180 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 70 -303.45125 180 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -10 -313.45125 180 0 0 1 0 1 0 -1 0 0 3700.dat
+1 0 10 -313.45125 180 0 0 1 0 1 0 -1 0 0 3700.dat
+1 72 0 -321.45125 180 1 0 0 0 1 0 0 0 1 3034.dat
+1 4 -70 -329.45125 180 0 0 1 0 1 0 -1 0 0 3069b.dat
+1 4 70 -329.45125 180 0 0 1 0 1 0 -1 0 0 3069b.dat
+1 0 0 -329.45125 170 1 0 0 0 1 0 0 0 1 6636.dat
+1 0 0 -329.45125 190 1 0 0 0 1 0 0 0 1 6636.dat
+0 NOFILE
+0 FILE pantograph-rear-lower-arm.ldr
+0 rear lower arm
+0 Name: pantograph-rear-lower-arm.ldr
+0 BFC CERTIFY CCW
+1 4 -30 -259.90531 238.21774 0 1 0 -0.9703 0 -0.24192 -0.24192 0 0.9703 32524.dat
+1 71 -40 -274.42063 296.43549 1 0 0 0 1 0 0 0 1 3673.dat
+1 4 30 -259.90531 238.21774 0 1 0 -0.9703 0 -0.24192 -0.24192 0 0.9703 32524.dat
+1 71 40 -274.42063 296.43549 1 0 0 0 1 0 0 0 1 3673.dat
+0 NOFILE
+0 FILE pantograph-rear-upper-arm.ldr
+0 rear upper arm
+0 Name: pantograph-rear-upper-arm.ldr
+0 BFC CERTIFY CCW
+1 72 -50 -288.93594 238.21774 0 1 0 0.9703 0 -0.24192 -0.24192 0 -0.9703 32524.dat
+1 72 50 -288.93594 238.21774 0 1 0 0.9703 0 -0.24192 -0.24192 0 -0.9703 32524.dat
+0 NOFILE
+0 FILE pantograph-front-lower-arm.ldr
+0 front lower arm
+0 Name: pantograph-front-lower-arm.ldr
+0 BFC CERTIFY CCW
+1 4 -50 -259.90531 121.78226 0 1 0 0.9703 0 -0.24192 -0.24192 0 -0.9703 32524.dat
+1 71 -40 -274.42063 63.56451 1 0 0 0 1 0 0 0 1 3673.dat
+1 4 50 -259.90531 121.78226 0 1 0 0.9703 0 -0.24192 -0.24192 0 -0.9703 32524.dat
+1 71 40 -274.42063 63.56451 1 0 0 0 1 0 0 0 1 3673.dat
+0 NOFILE
+0 FILE pantograph-front-upper-arm.ldr
+0 front upper arm
+0 Name: pantograph-front-upper-arm.ldr
+0 BFC CERTIFY CCW
+1 72 -30 -288.93594 121.78226 0 1 0 -0.9703 0 -0.24192 -0.24192 0 0.9703 32524.dat
+1 72 30 -288.93594 121.78226 0 1 0 -0.9703 0 -0.24192 -0.24192 0 0.9703 32524.dat
+0 NOFILE

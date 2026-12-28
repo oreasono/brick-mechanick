@@ -1,0 +1,72 @@
+{
+ "name": "Folding pantograph",
+ "category": "lifts",
+ "what_it_does": "Four pairs of arms fold flat and open into a diamond, keeping the top plate level.",
+ "movement": "Pull the top plate up 60 mm: each arm swings 46°",
+ "parts": 23,
+ "part_and_colour_types": 9,
+ "size_mm": {
+  "width": 64,
+  "depth": 100,
+  "height": 37
+ },
+ "groups": [
+  {
+   "name": "mount",
+   "parts": 1,
+   "moves": false
+  },
+  {
+   "name": "top plate",
+   "parts": 10,
+   "moves": true
+  },
+  {
+   "name": "rear lower arm",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "rear upper arm",
+   "parts": 2,
+   "moves": true
+  },
+  {
+   "name": "front lower arm",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "front upper arm",
+   "parts": 2,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3707",
+   "name": "Technic Axle 8",
+   "position": [
+    0.0,
+    -13.39,
+    0.0
+   ],
+   "joins": [
+    "axle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py pantograph"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

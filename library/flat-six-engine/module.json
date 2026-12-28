@@ -1,0 +1,465 @@
+{
+ "name": "Flat-six engine",
+ "category": "drives",
+ "what_it_does": "Three cranks, set 120° apart, push six pistons in opposite pairs. A shaft below keeps the three cranks in step.",
+ "movement": "Turn the lower shaft once: the crankshaft turns once the other way, and every piston goes out and back 8 mm",
+ "parts": 164,
+ "part_and_colour_types": 28,
+ "size_mm": {
+  "width": 56,
+  "depth": 268,
+  "height": 65
+ },
+ "groups": [
+  {
+   "name": "bearing frame",
+   "parts": 108,
+   "moves": false
+  },
+  {
+   "name": "crankshaft",
+   "parts": 24,
+   "moves": true
+  },
+  {
+   "name": "left rod 1",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "left piston 1",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right rod 1",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right piston 1",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "left rod 2",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "left piston 2",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right rod 2",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right piston 2",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "left rod 3",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "left piston 3",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right rod 3",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "right piston 3",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "flywheel and lower shaft",
+   "parts": 20,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    -190.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    -170.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    -170.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    -190.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    -170.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    -90.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    -110.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    -110.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    -90.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    -110.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    -30.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    -10.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    -10.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    -30.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    -10.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    70.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    50.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    50.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    70.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    50.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    130.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    150.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    150.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    130.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    150.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    -40.0,
+    -98.0,
+    230.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    -40.0,
+    -38.0,
+    210.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    0.0,
+    -38.0,
+    210.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  },
+  {
+   "part": "32524",
+   "name": "Technic Beam 7",
+   "position": [
+    40.0,
+    -98.0,
+    230.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  },
+  {
+   "part": "6558",
+   "name": "Technic Pin Long with Friction and Slot",
+   "position": [
+    40.0,
+    -38.0,
+    210.0
+   ],
+   "joins": [
+    "pin"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py flat-six-engine"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

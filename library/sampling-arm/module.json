@@ -1,0 +1,86 @@
+{
+ "name": "Sampling arm",
+ "category": "tools",
+ "what_it_does": "A shoulder, an elbow and a wrist reach forward, with the two-finger gripper at the end.",
+ "movement": "Pose the joints by hand. The gripper stays level and moves 39 mm up and down",
+ "parts": 31,
+ "part_and_colour_types": 20,
+ "size_mm": {
+  "width": 66,
+  "depth": 201,
+  "height": 46
+ },
+ "groups": [
+  {
+   "name": "mount",
+   "parts": 3,
+   "moves": false
+  },
+  {
+   "name": "upper arm",
+   "parts": 11,
+   "moves": true
+  },
+  {
+   "name": "forearm",
+   "parts": 5,
+   "moves": true
+  },
+  {
+   "name": "wrist",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "outer finger",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "inner finger",
+   "parts": 4,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3895",
+   "name": "Technic Brick 1 x 12 with Holes",
+   "position": [
+    50.0,
+    -48.0,
+    140.0
+   ],
+   "joins": [
+    "pin_hole",
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "32525",
+   "name": "Technic Beam 11",
+   "position": [
+    30.0,
+    -38.0,
+    140.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py sampling-arm"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

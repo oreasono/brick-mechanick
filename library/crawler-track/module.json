@@ -1,0 +1,523 @@
+{
+ "name": "Crawler track",
+ "category": "wheels",
+ "what_it_does": "A closed loop of 70 track links around 40-tooth wheels at both ends.",
+ "movement": "Turn an end wheel once: the track moves 20 links, or 128 mm",
+ "parts": 119,
+ "part_and_colour_types": 13,
+ "size_mm": {
+  "width": 116,
+  "depth": 207,
+  "height": 47
+ },
+ "groups": [
+  {
+   "name": "side frame",
+   "parts": 9,
+   "moves": false
+  },
+  {
+   "name": "wheel 1",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "wheel 2",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "wheel 3",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "wheel 4",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "wheel 5",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "link 01",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 02",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 03",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 04",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 05",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 06",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 07",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 08",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 09",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 10",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 11",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 12",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 13",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 14",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 15",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 16",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 17",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 18",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 19",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 20",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 21",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 22",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 23",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 24",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 25",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 26",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 27",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 28",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 29",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 30",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 31",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 32",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 33",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 34",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 35",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 36",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 37",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 38",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 39",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 40",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 41",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 42",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 43",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 44",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 45",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 46",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 47",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 48",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 49",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 50",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 51",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 52",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 53",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 54",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 55",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 56",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 57",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 58",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 59",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 60",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 61",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 62",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 63",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 64",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 65",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 66",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 67",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 68",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 69",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 70",
+   "parts": 1,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3033",
+   "name": "Plate 6 x 10",
+   "position": [
+    40.0,
+    -45.14,
+    -180.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3033",
+   "name": "Plate 6 x 10",
+   "position": [
+    40.0,
+    -45.14,
+    -60.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3033",
+   "name": "Plate 6 x 10",
+   "position": [
+    40.0,
+    -45.14,
+    60.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -30.0,
+    -69.14,
+    -160.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -30.0,
+    -69.14,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -30.0,
+    -69.14,
+    160.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -50.0,
+    -69.14,
+    -160.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -50.0,
+    -69.14,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -50.0,
+    -69.14,
+    160.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 24,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py crawler-track"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

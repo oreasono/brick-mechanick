@@ -1,0 +1,55 @@
+0 FILE geared-hatch.ldr
+0 Geared hatch
+0 Name: geared-hatch.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 -260 -8 20 1 0 0 0 1 0 0 0 1 geared-hatch-dock-frame.ldr
+1 16 -260 -8 20 1 0 0 0 1 0 0 0 1 geared-hatch-hatch.ldr
+1 16 -260 -8 20 1 0 0 0 1 0 0 0 1 geared-hatch-knob.ldr
+0 NOFILE
+0 FILE geared-hatch-dock-frame.ldr
+0 dock frame
+0 Name: geared-hatch-dock-frame.ldr
+0 BFC CERTIFY CCW
+1 4 260 -24 -110 1 0 0 0 1 0 0 0 1 3001.dat
+1 1 300 -48 -100 1 0 0 0 1 0 0 0 1 3700.dat
+1 1 280 -48 -120 1 0 0 0 1 0 0 0 1 3701.dat
+1 4 220 -24 110 1 0 0 0 1 0 0 0 1 3006.dat
+1 1 280 -48 100 1 0 0 0 1 0 0 0 1 3701.dat
+1 1 280 -48 120 1 0 0 0 1 0 0 0 1 3701.dat
+1 0 300 0 -10 0 0 1 0 1 0 -1 0 0 2445.dat
+0 NOFILE
+0 FILE geared-hatch-hatch.ldr
+0 hatch
+0 Name: geared-hatch-hatch.ldr
+0 BFC CERTIFY CCW
+1 0 300 -38 0 0 0 -1 0 1 0 1 0 0 50451.dat
+1 71 380 -38 0 0 0 -1 0 1 0 1 0 0 60485.dat
+1 14 340 -38 -60 0 0 1 1 0 0 0 1 0 32316.dat
+1 72 340 -38 -40 0 0 1 1 0 0 0 1 0 32316.dat
+1 72 340 -38 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 72 340 -38 0 0 0 1 1 0 0 0 1 0 32316.dat
+1 72 340 -38 20 0 0 1 1 0 0 0 1 0 32316.dat
+1 72 340 -38 40 0 0 1 1 0 0 0 1 0 32316.dat
+1 14 340 -38 60 0 0 1 1 0 0 0 1 0 32316.dat
+1 14 340 -38 -85 0 0 1 1 0 0 0 1 0 11478.dat
+1 0 340 -38 -75 0 0 1 1 0 0 0 1 0 11478.dat
+1 0 340 -38 75 0 0 1 1 0 0 0 1 0 11478.dat
+1 14 340 -38 85 0 0 1 1 0 0 0 1 0 11478.dat
+1 71 300 -38 -140 1 0 0 0 1 0 0 0 1 3648b.dat
+1 4 300 -38 -155 1 0 0 0 1 0 0 0 1 32123b.dat
+1 71 300 -38 140 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 300 -38 155 1 0 0 0 1 0 0 0 1 32123b.dat
+0 NOFILE
+0 FILE geared-hatch-knob.ldr
+0 knob
+0 Name: geared-hatch-knob.ldr
+0 BFC CERTIFY CCW
+1 71 260 -38 -140 0 -0.38268 -0.92388 0 0.92388 -0.38268 1 0 0 32073.dat
+1 71 260 -38 -100 0.92388 -0.38268 0 0.38268 0.92388 0 0 0 1 3713.dat
+1 0 260 -38 -140 0.92388 -0.38268 0 0.38268 0.92388 0 0 0 1 10928.dat
+1 14 260 -38 -170 0.92388 -0.38268 0 0.38268 0.92388 0 0 0 1 32072.dat
+1 4 260 -38 -185 0.92388 -0.38268 0 0.38268 0.92388 0 0 0 1 32123b.dat
+0 NOFILE

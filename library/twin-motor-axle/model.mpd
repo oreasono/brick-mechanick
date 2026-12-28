@@ -1,0 +1,54 @@
+0 FILE twin-motor-axle.ldr
+0 Two-motor rear axle
+0 Name: twin-motor-axle.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 0 -112 -280 1 0 0 0 1 0 0 0 1 twin-motor-axle-motor-hub-and-bearings.ldr
+1 16 0 -112 -280 1 0 0 0 1 0 0 0 1 twin-motor-axle-right-wheel-and-shaft.ldr
+1 16 0 -112 -280 1 0 0 0 1 0 0 0 1 twin-motor-axle-left-wheel-and-shaft.ldr
+0 NOFILE
+0 FILE twin-motor-axle-motor-hub-and-bearings.ldr
+0 motor hub and bearings
+0 Name: twin-motor-axle-motor-hub-and-bearings.ldr
+0 BFC CERTIFY CCW
+1 0 90 -8 380 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 110 -8 380 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 100 16 400 0 0 1 0 1 0 -1 0 0 3795.dat
+1 72 100 -8 440 0 0 1 0 1 0 -1 0 0 3003.dat
+1 0 -90 -8 380 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 -110 -8 380 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 -100 16 400 0 0 1 0 1 0 -1 0 0 3795.dat
+1 72 -100 -8 440 0 0 1 0 1 0 -1 0 0 3003.dat
+1 15 0 -64 240 1 0 0 0 1 0 0 0 1 26910.dat
+1 72 100 -32 400 0 0 1 0 1 0 -1 0 0 2456.dat
+1 0 100 -56 380 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 100 -64 380 0 0 1 0 1 0 -1 0 0 3020.dat
+1 72 -100 -32 400 0 0 1 0 1 0 -1 0 0 2456.dat
+1 0 -100 -56 380 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 -100 -64 380 0 0 1 0 1 0 -1 0 0 3020.dat
+1 72 0 -72 380 1 0 0 0 1 0 0 0 1 3029.dat
+0 NOFILE
+0 FILE twin-motor-axle-right-wheel-and-shaft.ldr
+0 right wheel and shaft
+0 Name: twin-motor-axle-right-wheel-and-shaft.ldr
+0 BFC CERTIFY CCW
+1 72 -130 2 380 1 0 0 0 1 0 0 0 1 60485.dat
+1 72 -130.6 2 380 0 0 -1 0 1 0 1 0 0 3713.dat
+1 72 -150.6 2 380 0 0 -1 0 1 0 1 0 0 3713.dat
+1 72 -165.6 2 380 0 0 -1 0 1 0 1 0 0 32123a.dat
+1 0 -190.6 2 380 0 0 -1 0 1 0 1 0 0 56908c01.dat
+1 14 -74.5 2 380 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 NOFILE
+0 FILE twin-motor-axle-left-wheel-and-shaft.ldr
+0 left wheel and shaft
+0 Name: twin-motor-axle-left-wheel-and-shaft.ldr
+0 BFC CERTIFY CCW
+1 72 130 2 380 1 0 0 0 1 0 0 0 1 60485.dat
+1 72 130.6 2 380 0 0 1 0 1 0 -1 0 0 3713.dat
+1 72 150.6 2 380 0 0 1 0 1 0 -1 0 0 3713.dat
+1 72 165.6 2 380 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 0 190.6 2 380 0 0 1 0 1 0 -1 0 0 56908c01.dat
+1 14 74.5 2 380 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 NOFILE

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later. Template for scripts/viewer.py -->
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font:15px/1.5 system-ui,"PingFang SC","Hiragino Sans","Noto Sans CJK SC",sans-serif;color:#1b2733;background:#eef1f3;overflow:hidden}
+#stage{position:fixed;inset:0}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+header{position:fixed;left:20px;top:16px;right:20px;pointer-events:none}h1{font-size:20px;margin:0}#info{color:#566573;font-size:13px;min-height:1.5em}
+#bar{position:fixed;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;background:#fffffff2;border-radius:14px;padding:12px 16px;box-shadow:0 2px 14px #0002;display:grid;gap:8px}
+.row{display:flex;gap:10px;align-items:center}#views{flex-wrap:wrap}.row label{min-width:5.5em;font-size:13px;color:#566573}.row output{font-size:13px;color:#566573;min-width:4em;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.row label{min-width:3em}}input[type=range]{flex:1;min-width:60px;accent-color:#c0392b}button{font:inherit;font-size:14px;border:1px solid #cfd8dd;background:#fff;border-radius:8px;padding:5px 12px;cursor:pointer;color:inherit}button:hover{border-color:#c0392b}
+.bare header,.bare #bar{display:none}[hidden]{display:none!important}
+</style>
+<div id="stage"></div><header><h1></h1><div id="info"></div></header>
+<div id="bar"><div class="row" id="move"><label></label><button id="play"></button><input type="range" min="0" max="1000" value="0" aria-label="movement"><output></output></div>
+<div class="row" id="build"><label></label><input type="range" min="1" value="1" aria-label="step"><output></output></div>
+<div class="row" id="views"></div></div>
+<script>__THREE__</script>
+<script>
+'use strict';
+const D=__DATA__;
+const WORDS={en:['Movement','Build','Play','Pause','Angle','Front','Side','Top','See inside','Drag to turn, scroll to zoom, click a part for its number'],
+'zh-CN':['动作','拼装','播放','暂停','斜看','正面','侧面','俯视','透视','拖动旋转，滚轮缩放，点零件看编号'],ja:['動き','組み立て','再生','一時停止','斜め','正面','側面','上','透視','ドラッグで回転、スクロールで拡大、パーツをクリックで番号を表示'],
+ko:['동작','조립','재생','일시정지','비스듬히','정면','측면','위','투시','드래그로 회전, 스크롤로 확대, 부품을 클릭하면 번호 표시'],de:['Bewegung','Aufbau','Abspielen','Pause','Schräg','Vorne','Seite','Oben','Hineinsehen','Ziehen zum Drehen, Scrollen zum Zoomen, Teil anklicken für die Nummer'],
+fr:['Mouvement','Montage','Lire','Pause','Biais','Face','Côté','Dessus','Transparence','Glissez pour tourner, défilez pour zoomer, cliquez sur une pièce pour son numéro'],es:['Movimiento','Montaje','Reproducir','Pausa','En ángulo','Frente','Lado','Arriba','Ver dentro','Arrastra para girar, desplaza para acercar, haz clic en una pieza para ver su número']};
+const lang=Object.keys(WORDS).find(k=>navigator.language.toLowerCase().startsWith(k.slice(0,2)))||'en',W=WORDS[lang];document.documentElement.lang=lang;
+const $=s=>document.querySelector(s);$('h1').textContent=D.title;
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});$('#stage').append(renderer.domElement);
+renderer.shadowMap.enabled=true;renderer.toneMapping=THREE.NoToneMapping;
+const scene=new THREE.Scene();scene.background=new THREE.Color('#eef1f3');
+const camera=new THREE.PerspectiveCamera(24,1,10,1e5),root=new THREE.Group();root.rotation.x=Math.PI;scene.add(root);      // LDraw: -Y is up
+scene.add(new THREE.HemisphereLight('#ffffff','#b9c2c9',2.1));const sun=new THREE.DirectionalLight('#ffffff',2.2);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0005;sun.shadow.normalBias=1.2;scene.add(sun,sun.target);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.ShadowMaterial({opacity:.18}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+
+function numbers(b64,scale){const s=atob(b64),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);const q=new Int16Array(u.buffer),f=new Float32Array(q.length);for(let i=0;i<q.length;i++)f[i]=q[i]*scale;return f}
+function creased(p){                      // smooth where faces meet at less than 35 degrees, sharp elsewhere
+  const n=p.length/9,face=new Float32Array(n*3),at=new Map(),out=new Float32Array(p.length),a=new THREE.Vector3(),b=new THREE.Vector3(),c=new THREE.Vector3();
+  for(let i=0;i<n;i++){a.fromArray(p,i*9);b.fromArray(p,i*9+3).sub(a);c.fromArray(p,i*9+6).sub(a);b.cross(c);const l=b.length()||1;b.divideScalar(l).toArray(face,i*3);
+    for(let k=0;k<3;k++){const o=i*9+k*3,key=Math.round(p[o]*20)+','+Math.round(p[o+1]*20)+','+Math.round(p[o+2]*20);(at.get(key)||at.set(key,[]).get(key)).push(i)}}
+  for(let i=0;i<n;i++)for(let k=0;k<3;k++){const o=i*9+k*3,x=face[i*3],y=face[i*3+1],z=face[i*3+2];let X=0,Y=0,Z=0;
+    for(const j of at.get(Math.round(p[o]*20)+','+Math.round(p[o+1]*20)+','+Math.round(p[o+2]*20))){const u=face[j*3],v=face[j*3+1],w=face[j*3+2],d=x*u+y*v+z*w;if(d>.82){X+=u;Y+=v;Z+=w}}
+    const l=Math.hypot(X,Y,Z)||1;out[o]=X/l;out[o+1]=Y/l;out[o+2]=Z/l}
+  return out}
+const shapes={};
+function shape(id){if(shapes[id])return shapes[id];const s=D.shapes[id],faces={};for(const[c,b]of Object.entries(s.faces)){const p=numbers(b,s.scale),g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('normal',new THREE.BufferAttribute(creased(p),3));faces[c]=g}
+  const e=new THREE.BufferGeometry();e.setAttribute('position',new THREE.BufferAttribute(numbers(s.edges,s.scale),3));const box=new THREE.Box3();for(const g of Object.values(faces)){g.computeBoundingBox();box.union(g.boundingBox)}return shapes[id]={faces,edges:e,box}}
+const colour=c=>D.colours[c]||{hex:'#999999',alpha:1};
+function paint(c,faded,see){const q=colour(c),k=new THREE.Color(q.hex);if(faded)k.lerp(new THREE.Color('#f3f5f6'),.72);const a=see?.28:q.alpha;return new THREE.MeshStandardMaterial({color:k,roughness:q.rubber?.85:.42,metalness:q.metal?.5:0,transparent:a<1,opacity:a,depthWrite:a>=1,side:THREE.DoubleSide})}
+const edge=(c,see)=>{const k=new THREE.Color(colour(c).hex),dark=k.r+k.g+k.b<.25;return new THREE.LineBasicMaterial({color:dark?'#7d8790':'#1d252c',transparent:true,opacity:see?.25:dark?.7:.45})};
+
+const M4=THREE.Matrix4,groups=D.groups.map(()=>{const g=new THREE.Group();g.matrixAutoUpdate=false;root.add(g);return g}),items=[];
+D.parts.forEach((q,i)=>{const s=shape(q.p),o=new THREE.Group(),m=q.m;o.matrixAutoUpdate=false;o.matrix.set(m[0],m[1],m[2],m[9],m[3],m[4],m[5],m[10],m[6],m[7],m[8],m[11],0,0,0,1);
+  for(const c in s.faces){const f=new THREE.Mesh(s.faces[c],null);f.castShadow=f.receiveShadow=true;f.userData={c:c==='16'?q.c:c,i};o.add(f)}
+  const l=new THREE.LineSegments(s.edges,null);l.userData={c:q.c,i,line:true};o.add(l);groups[q.g].add(o);items.push(o)});
+const paints={};function dress(i,faded,see){for(const f of items[i].children){const k=(f.userData.line?'l':'f')+f.userData.c+(faded?'x':'')+(see?'s':'');f.material=paints[k]||(paints[k]=f.userData.line?edge(f.userData.c,see||faded):paint(f.userData.c,faded,see))}}
+
+const N=D.positions.length,loop=D.repeat==='loop',qa=new THREE.Quaternion(),qb=new THREE.Quaternion(),va=new THREE.Vector3(),vb=new THREE.Vector3(),one=new THREE.Vector3(1,1,1),tmp=new M4();
+const mat=(a,m)=>m.set(a[0],a[1],a[2],a[9],a[3],a[4],a[5],a[10],a[6],a[7],a[8],a[11],0,0,0,1);
+function pose(t){const x=loop?((t%1+1)%1)*N:Math.min(1,Math.max(0,t))*(N-1),k=Math.floor(x)%N,j=loop?(k+1)%N:Math.min(N-1,k+1),f=x-Math.floor(x);
+  groups.forEach((g,i)=>{mat(D.positions[k][i],tmp);if(f<1e-6){g.matrix.copy(tmp)}else{va.setFromMatrixPosition(tmp);qa.setFromRotationMatrix(tmp);mat(D.positions[j][i],tmp);vb.setFromMatrixPosition(tmp);qb.setFromRotationMatrix(tmp);g.matrix.compose(va.lerp(vb,f),qa.slerp(qb,f),one)}g.matrixWorldNeedsUpdate=true})}
+
+const S={t:0,step:D.steps,az:35,el:22,zoom:1,pan:[0,0],see:false,fade:false,part:null,only:null};let corners=[],middle=new THREE.Vector3(),size=1,low=0;
+function measure(list,ts){corners=[];const box=new THREE.Box3(),v=new THREE.Vector3();for(const t of ts){pose(t);root.updateMatrixWorld(true);for(const i of list){const b=shape(D.parts[i].p).box;for(let k=0;k<8;k++){v.set(k&1?b.max.x:b.min.x,k&2?b.max.y:b.min.y,k&4?b.max.z:b.min.z).applyMatrix4(items[i].matrixWorld);corners.push(v.clone());box.expandByPoint(v)}}}
+  box.getCenter(middle);size=box.getSize(v).length();low=box.min.y}
+const all=D.parts.map((_,i)=>i),turns=N>1?[...Array(Math.min(N,13)).keys()].map(k=>k/(Math.min(N,13)-(loop?0:1))):[0];
+function look(){const w=innerWidth,h=innerHeight,az=S.az*Math.PI/180,el=S.el*Math.PI/180,d=new THREE.Vector3(Math.sin(az)*Math.cos(el),Math.sin(el),Math.cos(az)*Math.cos(el)),r=new THREE.Vector3(Math.cos(az),0,-Math.sin(az)),u=d.clone().cross(r);
+  camera.aspect=w/h;const tn=Math.tan(camera.fov*Math.PI/360)*.9,bare=document.body.classList.contains('bare'),top=bare?0:64/h,bottom=bare?0:($('#bar').offsetHeight+28)/h,bar=top+bottom,c=middle.clone(),q=new THREE.Vector3();let dist=1;
+  for(let pass=0;pass<4;pass++){dist=1;for(const p of corners){q.copy(p).sub(c);const z=q.dot(d);dist=Math.max(dist,z+Math.abs(q.dot(u))/(tn*(1-bar)),z+Math.abs(q.dot(r))/(tn*camera.aspect))}
+    let x0=9,x1=-9,y0=9,y1=-9;for(const p of corners){q.copy(p).sub(c);const z=dist-q.dot(d),x=q.dot(r)/z,y=q.dot(u)/z;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}c.addScaledVector(r,(x0+x1)/2*dist).addScaledVector(u,(y0+y1)/2*dist)}
+  dist/=S.zoom;c.addScaledVector(r,S.pan[0]*dist).addScaledVector(u,(S.pan[1]-(bottom-top)*tn)*dist);camera.position.copy(c).addScaledVector(d,dist);camera.up.copy(u);camera.lookAt(c);camera.near=dist/50;camera.far=dist*20;camera.updateProjectionMatrix();
+  const a=az-.9;sun.position.copy(middle).add(new THREE.Vector3(Math.sin(a)*.7,1.15,Math.cos(a)*.7).multiplyScalar(size));sun.target.position.copy(middle);const s=sun.shadow.camera;s.left=s.bottom=-size*.75;s.right=s.top=size*.75;s.near=size*.1;s.far=size*3;s.updateProjectionMatrix();
+  floor.position.set(middle.x,low-.5,middle.z);floor.scale.setScalar(size*8);floor.visible=S.part===null&&S.el>0}
+function draw(){pose(S.t);D.parts.forEach((q,i)=>{items[i].visible=S.part!==null?i===S.part:q.s<S.step&&(S.only===null||S.only.includes(D.groups[q.g]));dress(i,S.fade&&q.s<S.step-1,S.see&&S.part===null)});look();renderer.render(scene,camera)}
+function resize(){renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight,false);draw()}
+
+// controls
+let playing=false,from=0,clock=0;const [mv,bd]=[$('#move'),$('#build')],ms=mv.querySelector('input'),bs=bd.querySelector('input'),seconds=loop?6:5;
+mv.querySelector('label').textContent=W[0];bd.querySelector('label').textContent=W[1];$('#info').textContent=W[9];mv.hidden=N<2;bd.hidden=D.steps<2;bs.max=bs.value=D.steps;
+function labels(){$('#play').textContent=playing?W[3]:W[2];ms.value=S.t*1000;mv.querySelector('output').textContent=Math.round(S.t*100)+'%';bs.value=S.step;bd.querySelector('output').textContent=S.step+' / '+D.steps}
+function tick(now){if(!playing)return;const x=from+(now-clock)/1000/seconds;S.t=loop?x%1:(1-Math.cos(Math.PI*x))/2;draw();labels();requestAnimationFrame(tick)}
+$('#play').onclick=()=>{playing=!playing;if(playing){clock=performance.now();from=loop?S.t:Math.acos(1-2*S.t)/Math.PI;requestAnimationFrame(tick)}labels()};
+ms.oninput=()=>{playing=false;S.t=ms.value/1000;labels();draw()};bs.oninput=()=>{S.step=+bs.value;$('#info').textContent=D.step_names[S.step-1]||W[9];labels();draw()};
+[[4,35,22],[5,0,4],[6,90,4],[7,0,89]].forEach(([w,az,el])=>{const b=document.createElement('button');b.textContent=W[w];b.onclick=()=>{Object.assign(S,{az,el,zoom:1,pan:[0,0]});draw()};$('#views').append(b)});
+{const b=document.createElement('button');b.textContent=W[8];b.onclick=()=>{S.see=!S.see;draw()};$('#views').append(b)}
+const el=renderer.domElement,touch=new Map();let moved=0,gap=0;
+el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);touch.set(e.pointerId,[e.clientX,e.clientY]);moved=0;gap=0};
+el.onpointermove=e=>{const p=touch.get(e.pointerId);if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];moved+=Math.abs(dx)+Math.abs(dy);touch.set(e.pointerId,[e.clientX,e.clientY]);
+  if(touch.size===2){const[a,b]=[...touch.values()],g=Math.hypot(a[0]-b[0],a[1]-b[1]);if(gap)S.zoom=Math.min(12,Math.max(.4,S.zoom*g/gap));gap=g}else if(e.shiftKey||e.buttons===2){S.pan[0]-=dx/innerHeight*.42;S.pan[1]+=dy/innerHeight*.42}else{S.az-=dx*.4;S.el=Math.min(89,Math.max(-89,S.el+dy*.4))}draw()};
+el.onpointerup=el.onpointercancel=e=>{touch.delete(e.pointerId);if(moved<4&&e.type==='pointerup')pick(e)};el.oncontextmenu=e=>e.preventDefault();
+el.addEventListener('wheel',e=>{e.preventDefault();S.zoom=Math.min(12,Math.max(.4,S.zoom*Math.exp(-e.deltaY*.0015)));draw()},{passive:false});
+const ray=new THREE.Raycaster();function pick(e){ray.setFromCamera(new THREE.Vector2(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2),camera);const hit=ray.intersectObjects(root.children,true).find(h=>!h.object.userData.line&&h.object.parent.visible);
+  if(hit){const q=D.parts[hit.object.userData.i];$('#info').textContent=`${q.p} · ${D.shapes[q.p].name} · ${colour(q.c).name} · ${D.groups[q.g]}`}else $('#info').textContent=W[9]}
+// for viewer.py: set the picture, then take a screenshot. part: one part alone. only: names of groups to show
+window.brick={positions:N,loop,steps:D.steps,set(o){playing=false;document.body.classList.add('bare');scene.background.set(o.background||'#ffffff');Object.assign(S,{t:0,step:D.steps,az:35,el:22,zoom:1,pan:[0,0],see:false,fade:false,part:null,only:null},o);
+  if(S.part!==null)measure([S.part],[0]);else if(S.close)measure(D.parts.map((q,i)=>i).filter(i=>D.parts[i].s<S.step),[S.t]);else measure(all,turns);renderer.setPixelRatio(devicePixelRatio);renderer.setSize(innerWidth,innerHeight,false);draw();return true},
+  best(step){this.set({step,close:true});const target=new THREE.WebGLRenderTarget(240,170),px=new Uint8Array(240*170*4),ink=['#ff00ff','#000000'].map(color=>new THREE.MeshBasicMaterial({color,side:THREE.DoubleSide}));let best=[35,0];
+    D.parts.forEach((q,i)=>{for(const f of items[i].children){f.userData.was=f.visible;if(f.userData.line)f.visible=false;else f.material=ink[q.s===step-1?0:1]}});floor.visible=false;scene.background.set('#000000');renderer.setRenderTarget(target);
+    for(const az of [35,325,145,215]){S.az=az;look();floor.visible=false;renderer.render(scene,camera);renderer.readRenderTargetPixels(target,0,0,240,170,px);let n=0;for(let k=0;k<px.length;k+=4)n+=px[k]>150&&px[k+1]<90;if(n>best[1]*(best[1]?1.25:1))best=[az,n]}
+    renderer.setRenderTarget(null);target.dispose();items.forEach(x=>{for(const f of x.children)f.visible=f.userData.was});return best}};
+measure(all,turns);addEventListener('resize',resize);labels();resize();
+</script></html>

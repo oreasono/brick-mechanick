@@ -1,0 +1,158 @@
+{
+ "name": "Orbiting gear train",
+ "category": "drives",
+ "what_it_does": "An arm carries three gears around a fixed 40-tooth gear, so one slow push gives a slow orbit and a fast spin at the same time.",
+ "movement": "Swing the arm once around: the end gear turns five times relative to the arm",
+ "parts": 56,
+ "part_and_colour_types": 33,
+ "size_mm": {
+  "width": 127,
+  "depth": 102,
+  "height": 132
+ },
+ "groups": [
+  {
+   "name": "base and fixed gear",
+   "parts": 18,
+   "moves": false
+  },
+  {
+   "name": "arm",
+   "parts": 8,
+   "moves": true
+  },
+  {
+   "name": "first idler",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "second idler",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "end gear and globe",
+   "parts": 22,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3029",
+   "name": "Plate 4 x 12",
+   "position": [
+    -40.0,
+    -16.0,
+    0.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3029",
+   "name": "Plate 4 x 12",
+   "position": [
+    40.0,
+    -16.0,
+    0.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3029",
+   "name": "Plate 4 x 12",
+   "position": [
+    120.0,
+    -16.0,
+    0.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3941",
+   "name": "Brick 2 x 2 Round without Reinforcement",
+   "position": [
+    140.0,
+    -40.0,
+    -100.0
+   ],
+   "joins": [
+    "axle",
+    "stud"
+   ]
+  },
+  {
+   "part": "3941",
+   "name": "Brick 2 x 2 Round without Reinforcement",
+   "position": [
+    -60.0,
+    -40.0,
+    -100.0
+   ],
+   "joins": [
+    "axle",
+    "stud"
+   ]
+  },
+  {
+   "part": "3941",
+   "name": "Brick 2 x 2 Round without Reinforcement",
+   "position": [
+    -60.0,
+    -40.0,
+    100.0
+   ],
+   "joins": [
+    "axle",
+    "stud"
+   ]
+  },
+  {
+   "part": "3941",
+   "name": "Brick 2 x 2 Round without Reinforcement",
+   "position": [
+    140.0,
+    -40.0,
+    100.0
+   ],
+   "joins": [
+    "axle",
+    "stud"
+   ]
+  },
+  {
+   "part": "3737",
+   "name": "Technic Axle 10",
+   "position": [
+    40.0,
+    -156.0,
+    0.0
+   ],
+   "joins": [
+    "axle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 106,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py orbit-gear-train"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

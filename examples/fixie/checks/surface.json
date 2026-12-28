@@ -1,0 +1,103 @@
+{
+  "model_sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea",
+  "tolerance_ldu": 0.5,
+  "spacing_ldu": 1,
+  "pitch_samples": 48,
+  "crank_samples": 144,
+  "candidate_tests": {
+    "link_gear": 1038,
+    "link_link": 1576,
+    "link_context": 127,
+    "rotation_vs_structure": 1626,
+    "right_crank_out": 5,
+    "left_crank_out": 5,
+    "front_half_bush_out": 4,
+    "front_axle_out": 119,
+    "front_wheel_out": 33,
+    "bar_axle_out": 72
+  },
+  "peak_by_test": {
+    "link_gear": {
+      "pair": [
+        12,
+        66
+      ],
+      "depth": 0.0,
+      "sample": 0
+    },
+    "link_link": {
+      "pair": [
+        50,
+        51
+      ],
+      "depth": 0.02881199986817588,
+      "sample": 46
+    },
+    "link_context": {
+      "pair": [
+        0,
+        70
+      ],
+      "depth": 0.0,
+      "sample": 11
+    },
+    "rotation_vs_structure": {
+      "pair": [
+        5,
+        8
+      ],
+      "depth": 0.11499088474418909,
+      "sample": 142
+    },
+    "right_crank_out": {
+      "pair": [
+        5,
+        79
+      ],
+      "depth": 1.0619770733668789e-08,
+      "sample": 1
+    },
+    "left_crank_out": {
+      "pair": [
+        5,
+        83
+      ],
+      "depth": 1.1581820192509709e-08,
+      "sample": 0
+    },
+    "front_half_bush_out": {
+      "pair": [
+        44,
+        48
+      ],
+      "depth": 0.00037684174045718086,
+      "sample": 1
+    },
+    "front_axle_out": {
+      "pair": [
+        30,
+        44
+      ],
+      "depth": 0.1153024592520549,
+      "sample": 10
+    },
+    "front_wheel_out": {
+      "pair": [
+        7,
+        43
+      ],
+      "depth": 0.0,
+      "sample": 0
+    },
+    "bar_axle_out": {
+      "pair": [
+        27,
+        93
+      ],
+      "depth": 0.10595775127501993,
+      "sample": 12
+    }
+  },
+  "exceeds": [],
+  "notes": "Sampled moving pairs and selected extraction paths. Does not measure clutch, snap deformation or tolerance. Continuous analytic bounds for frame tubes reported separately."
+}

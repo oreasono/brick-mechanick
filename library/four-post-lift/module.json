@@ -1,0 +1,155 @@
+{
+ "name": "Four-post lift",
+ "category": "lifts",
+ "what_it_does": "Four small gears climb racks inside four posts and raise two long rails.",
+ "movement": "Turn all four handles together: one turn lifts 25.6 mm. Full travel is 45 mm",
+ "parts": 301,
+ "part_and_colour_types": 37,
+ "size_mm": {
+  "width": 288,
+  "depth": 288,
+  "height": 122
+ },
+ "groups": [
+  {
+   "name": "base",
+   "parts": 11,
+   "moves": false
+  },
+  {
+   "name": "four posts",
+   "parts": 144,
+   "moves": false
+  },
+  {
+   "name": "lifting rails",
+   "parts": 122,
+   "moves": true
+  },
+  {
+   "name": "handle front left",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "handle rear left",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "handle front right",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "handle rear right",
+   "parts": 6,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3026",
+   "name": "Plate 6 x 24",
+   "position": [
+    -120.0,
+    -8.0,
+    -180.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3028",
+   "name": "Plate 6 x 12",
+   "position": [
+    240.0,
+    -8.0,
+    -180.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3026",
+   "name": "Plate 6 x 24",
+   "position": [
+    -120.0,
+    -8.0,
+    180.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3028",
+   "name": "Plate 6 x 12",
+   "position": [
+    240.0,
+    -8.0,
+    180.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "1751",
+   "name": "Tile 4 x 4",
+   "position": [
+    100.0,
+    -16.0,
+    -100.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    -320.0,
+    -16.0,
+    0.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    280.0,
+    -16.0,
+    0.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py four-post-lift"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

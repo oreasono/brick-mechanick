@@ -1,0 +1,58 @@
+{
+ "name": "Wind turbine head",
+ "category": "rotors",
+ "what_it_does": "A three-blade rotor turns on a head that swivels to face the wind.",
+ "movement": "Swivel the head by hand, 44° in the animation. The rotor spins freely",
+ "parts": 56,
+ "part_and_colour_types": 24,
+ "size_mm": {
+  "width": 275,
+  "depth": 123,
+  "height": 248
+ },
+ "groups": [
+  {
+   "name": "mast",
+   "parts": 7,
+   "moves": false
+  },
+  {
+   "name": "head",
+   "parts": 27,
+   "moves": true
+  },
+  {
+   "name": "rotor",
+   "parts": 22,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "6222",
+   "name": "Brick 4 x 4 Round with Holes",
+   "position": [
+    20.0,
+    -224.0,
+    40.0
+   ],
+   "joins": [
+    "axle_hole",
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py yaw-rotor-head"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

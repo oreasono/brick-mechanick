@@ -1,0 +1,199 @@
+{
+ "name": "Tilt-up cradle",
+ "category": "lifts",
+ "what_it_does": "A long cradle tips from flat to upright, then four small arms close around the load.",
+ "movement": "Turn the handle one and a quarter times: the cradle rises 90°. Each arm then folds 94° by hand",
+ "parts": 112,
+ "part_and_colour_types": 32,
+ "size_mm": {
+  "width": 252,
+  "depth": 144,
+  "height": 122
+ },
+ "groups": [
+  {
+   "name": "base",
+   "parts": 17,
+   "moves": false
+  },
+  {
+   "name": "cradle",
+   "parts": 78,
+   "moves": true
+  },
+  {
+   "name": "hand wheel",
+   "parts": 5,
+   "moves": true
+  },
+  {
+   "name": "rear left arm",
+   "parts": 3,
+   "moves": true
+  },
+  {
+   "name": "front left arm",
+   "parts": 3,
+   "moves": true
+  },
+  {
+   "name": "rear right arm",
+   "parts": 3,
+   "moves": true
+  },
+  {
+   "name": "front right arm",
+   "parts": 3,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "41539",
+   "name": "Plate 8 x 8",
+   "position": [
+    -240.0,
+    -8.0,
+    -90.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "41539",
+   "name": "Plate 8 x 8",
+   "position": [
+    -240.0,
+    -8.0,
+    90.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3036",
+   "name": "Plate 6 x 8",
+   "position": [
+    -240.0,
+    -16.0,
+    -110.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3036",
+   "name": "Plate 6 x 8",
+   "position": [
+    -240.0,
+    -16.0,
+    10.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3035",
+   "name": "Plate 4 x 8",
+   "position": [
+    -240.0,
+    -16.0,
+    110.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3007",
+   "name": "Brick 2 x 8",
+   "position": [
+    -140.0,
+    -40.0,
+    -110.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -140.0,
+    -104.0,
+    -100.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -140.0,
+    -104.0,
+    -120.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3007",
+   "name": "Brick 2 x 8",
+   "position": [
+    -140.0,
+    -40.0,
+    110.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -140.0,
+    -104.0,
+    100.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3702",
+   "name": "Technic Brick 1 x 8 with Holes",
+   "position": [
+    -140.0,
+    -104.0,
+    120.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py tilt-up-cradle"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

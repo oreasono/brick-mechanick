@@ -1,0 +1,32 @@
+{
+  "model_sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea",
+  "method": "At 48 fixed chain poses, rotate each gear alone in +/-0.0625 degree increments and bisect the first overlap with ideal cylinders (3711). Actual tooth mesh sliced at z=-49.87655 LDU. Numbers are in degrees. No elasticity, torque, link motion or contact reaction. These are geometric thresholds, not physical backlash.",
+  "results": {
+    "cog": {
+      "positions": 48,
+      "min_clearance_ldu": 0.1428129293888425,
+      "directions_with_crossing": 96,
+      "negative": [
+        -0.763111,
+        -0.452274
+      ],
+      "positive": [
+        0.45182,
+        0.764301
+      ]
+    },
+    "ring": {
+      "positions": 48,
+      "min_clearance_ldu": 0.05803626535289386,
+      "directions_with_crossing": 96,
+      "negative": [
+        -0.255188,
+        -0.118477
+      ],
+      "positive": [
+        0.11972,
+        0.25705
+      ]
+    }
+  }
+}

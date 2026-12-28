@@ -1,0 +1,78 @@
+0 FILE tri-star-wheel.ldr
+0 Stair-climbing wheels
+0 Name: tri-star-wheel.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 0 0 -80 1 0 0 0 1 0 0 0 1 tri-star-wheel-chassis.ldr
+1 16 0 0 -80 1 0 0 0 1 0 0 0 1 tri-star-wheel-stars-and-shaft.ldr
+1 16 0 0 -80 1 0 0 0 1 0 0 0 1 tri-star-wheel-small-wheels-1.ldr
+1 16 0 0 -80 1 0 0 0 1 0 0 0 1 tri-star-wheel-small-wheels-2.ldr
+1 16 0 0 -80 1 0 0 0 1 0 0 0 1 tri-star-wheel-small-wheels-3.ldr
+0 NOFILE
+0 FILE tri-star-wheel-chassis.ldr
+0 chassis
+0 Name: tri-star-wheel-chassis.ldr
+0 BFC CERTIFY CCW
+1 0 0 -35.65 86.29102 1 0 0 0 1 0 0 0 1 3035.dat
+1 72 -10 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 -30 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 -50 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 4 -70 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 10 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 30 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 72 50 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+1 4 70 -59.65 86.29102 0 0 1 0 1 0 -1 0 0 3701.dat
+0 NOFILE
+0 FILE tri-star-wheel-stars-and-shaft.ldr
+0 stars and shaft
+0 Name: tri-star-wheel-stars-and-shaft.ldr
+0 BFC CERTIFY CCW
+1 0 0 -49.65 86.29102 1 0 0 0 1 0 0 0 1 50451.dat
+1 71 -85 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 -110 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -95 -49.65 86.29102 0 1 0 0 0 -1 -1 0 0 44374.dat
+1 4 -125 -49.65 86.29102 0 1 0 0 0 -1 -1 0 0 44374.dat
+1 14 -110 -89.65 86.29102 1 0 0 0 1 0 0 0 1 32062.dat
+1 14 -110 -29.65 51.65 1 0 0 0 -0.5 -0.86603 0 0.86603 -0.5 32062.dat
+1 14 -110 -29.65 120.93203 1 0 0 0 -0.5 0.86603 0 -0.86603 -0.5 32062.dat
+1 72 -140 -49.65 86.29102 0 0 -1 0 1 0 1 0 0 32269.dat
+1 14 -155 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 85 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 72 110 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 95 -49.65 86.29102 0 1 0 0 0 -1 -1 0 0 44374.dat
+1 4 125 -49.65 86.29102 0 1 0 0 0 -1 -1 0 0 44374.dat
+1 14 110 -89.65 86.29102 1 0 0 0 1 0 0 0 1 32062.dat
+1 14 110 -29.65 51.65 1 0 0 0 -0.5 -0.86603 0 0.86603 -0.5 32062.dat
+1 14 110 -29.65 120.93203 1 0 0 0 -0.5 0.86603 0 -0.86603 -0.5 32062.dat
+1 72 140 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 32269.dat
+1 14 155 -49.65 86.29102 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 NOFILE
+0 FILE tri-star-wheel-small-wheels-1.ldr
+0 small wheels 1
+0 Name: tri-star-wheel-small-wheels-1.ldr
+0 BFC CERTIFY CCW
+1 15 -110 -89.65 86.29102 0 0 1 0 1 0 -1 0 0 56902.dat
+1 0 -110 -89.65 86.29102 0 0 1 0 1 0 -1 0 0 61254.dat
+1 15 110 -89.65 86.29102 0 0 -1 0 1 0 1 0 0 56902.dat
+1 0 110 -89.65 86.29102 0 0 -1 0 1 0 1 0 0 61254.dat
+0 NOFILE
+0 FILE tri-star-wheel-small-wheels-2.ldr
+0 small wheels 2
+0 Name: tri-star-wheel-small-wheels-2.ldr
+0 BFC CERTIFY CCW
+1 15 -110 -29.65 51.65 0 0 1 0 1 0 -1 0 0 56902.dat
+1 0 -110 -29.65 51.65 0 0 1 0 1 0 -1 0 0 61254.dat
+1 15 110 -29.65 51.65 0 0 -1 0 1 0 1 0 0 56902.dat
+1 0 110 -29.65 51.65 0 0 -1 0 1 0 1 0 0 61254.dat
+0 NOFILE
+0 FILE tri-star-wheel-small-wheels-3.ldr
+0 small wheels 3
+0 Name: tri-star-wheel-small-wheels-3.ldr
+0 BFC CERTIFY CCW
+1 15 -110 -29.65 120.93203 0 0 1 0 1 0 -1 0 0 56902.dat
+1 0 -110 -29.65 120.93203 0 0 1 0 1 0 -1 0 0 61254.dat
+1 15 110 -29.65 120.93203 0 0 -1 0 1 0 1 0 0 56902.dat
+1 0 110 -29.65 120.93203 0 0 -1 0 1 0 1 0 0 61254.dat
+0 NOFILE

@@ -1,0 +1,38 @@
+0 FILE gripper.ldr
+0 Two-finger gripper
+0 Name: gripper.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 140 80 340 1 0 0 0 1 0 0 0 1 gripper-wrist.ldr
+1 16 140 80 340 1 0 0 0 1 0 0 0 1 gripper-outer-finger.ldr
+1 16 140 80 340 1 0 0 0 1 0 0 0 1 gripper-inner-finger.ldr
+0 NOFILE
+0 FILE gripper-wrist.ldr
+0 wrist
+0 Name: gripper-wrist.ldr
+0 BFC CERTIFY CCW
+1 71 -130 -114.54504 -288.9686 1 0 0 0 0 1 0 -1 0 63869.dat
+1 0 -130 -114.54504 -288.9686 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 -165 -114.54504 -288.9686 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -95 -114.54504 -288.9686 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 NOFILE
+0 FILE gripper-outer-finger.ldr
+0 outer finger
+0 Name: gripper-outer-finger.ldr
+0 BFC CERTIFY CCW
+1 71 -150 -114.54504 -308.9686 0 -0.74168 -0.67075 1 0 0 0 -0.67075 0.74168 4519.dat
+1 14 -150 -134.54504 -308.9686 0.67075 -0.74168 0 0 0 1 -0.74168 -0.67075 0 94925.dat
+1 0 -179.66733 -99.54504 -335.79861 0.67075 0 0.74168 0 1 0 -0.74168 0 0.67075 11478.dat
+1 25 -179.66733 -89.54504 -335.79861 0.67075 0 0.74168 0 1 0 -0.74168 0 0.67075 11478.dat
+0 NOFILE
+0 FILE gripper-inner-finger.ldr
+0 inner finger
+0 Name: gripper-inner-finger.ldr
+0 BFC CERTIFY CCW
+1 71 -110 -114.54504 -308.9686 0 0.59658 -0.80256 1 0 0 0 -0.80256 -0.59658 4519.dat
+1 71 -110 -134.54504 -308.9686 0.80256 0.59658 0 0 0 1 0.59658 -0.80256 0 94925.dat
+1 0 -86.137 -99.54504 -341.07089 0.80256 0 -0.59658 0 1 0 0.59658 0 0.80256 11478.dat
+1 25 -86.137 -89.54504 -341.07089 0.80256 0 -0.59658 0 1 0 0.59658 0 0.80256 11478.dat
+0 NOFILE

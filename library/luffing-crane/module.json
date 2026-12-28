@@ -1,0 +1,67 @@
+{
+ "name": "Luffing crane",
+ "category": "lifts",
+ "what_it_does": "A crane that swings around and raises its boom. The hook frame hangs straight down at every angle.",
+ "movement": "Turn the handle by three degrees: the boom moves by one. The boom rises 34° and swings 46° around",
+ "parts": 79,
+ "part_and_colour_types": 32,
+ "size_mm": {
+  "width": 268,
+  "depth": 72,
+  "height": 119
+ },
+ "groups": [
+  {
+   "name": "mount",
+   "parts": 1,
+   "moves": false
+  },
+  {
+   "name": "turntable",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "hand wheel",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "boom",
+   "parts": 43,
+   "moves": true
+  },
+  {
+   "name": "hook frame",
+   "parts": 14,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3403",
+   "name": "Turntable 4 x 4 Base",
+   "position": [
+    -200.0,
+    -72.0,
+    0.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py luffing-crane"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

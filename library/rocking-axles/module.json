@@ -1,0 +1,67 @@
+{
+ "name": "Rocking axles",
+ "category": "wheels",
+ "what_it_does": "Two wide axles tip left and right on their own, so all four wheels stay on rough ground.",
+ "movement": "Push it over a bump: each axle tips up to 5.3° to either side",
+ "parts": 69,
+ "part_and_colour_types": 14,
+ "size_mm": {
+  "width": 130,
+  "depth": 128,
+  "height": 57
+ },
+ "groups": [
+  {
+   "name": "front axle",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "front wheels",
+   "parts": 13,
+   "moves": true
+  },
+  {
+   "name": "chassis",
+   "parts": 13,
+   "moves": false
+  },
+  {
+   "name": "rear axle",
+   "parts": 15,
+   "moves": true
+  },
+  {
+   "name": "rear wheels",
+   "parts": 13,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    0.0,
+    -137.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py rocking-axles"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

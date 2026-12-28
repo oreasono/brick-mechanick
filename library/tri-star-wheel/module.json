@@ -1,0 +1,151 @@
+{
+ "name": "Stair-climbing wheels",
+ "category": "wheels",
+ "what_it_does": "Three small wheels sit on each star. When one meets a step, the star rolls over and the next wheel lands on top.",
+ "movement": "Each step turns the star 120°. The small wheels roll freely",
+ "parts": 40,
+ "part_and_colour_types": 12,
+ "size_mm": {
+  "width": 128,
+  "depth": 51,
+  "height": 48
+ },
+ "groups": [
+  {
+   "name": "chassis",
+   "parts": 9,
+   "moves": false
+  },
+  {
+   "name": "stars and shaft",
+   "parts": 19,
+   "moves": true
+  },
+  {
+   "name": "small wheels 1",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "small wheels 2",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "small wheels 3",
+   "parts": 4,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -10.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -30.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -50.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -70.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    10.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    30.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    50.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    70.0,
+    -59.65,
+    6.29
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 141,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py tri-star-wheel"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

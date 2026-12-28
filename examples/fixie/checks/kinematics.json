@@ -1,0 +1,46 @@
+{
+  "model_sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea",
+  "samples": 1924,
+  "checks_per_sample": 48,
+  "runs": [
+    [
+      "crank+",
+      360.0,
+      360.0,
+      540.0,
+      12.0
+    ],
+    [
+      "crank-",
+      -360.0,
+      -360.0,
+      -540.0,
+      -12.0
+    ],
+    [
+      "rear+",
+      360.0,
+      240.0,
+      360.0,
+      8.0
+    ],
+    [
+      "rear-",
+      -360.0,
+      -240.0,
+      -360.0,
+      -8.0
+    ]
+  ],
+  "passed_mecha_constraints": true,
+  "max_clip_error_ldu": 1.1379716839648127e-08,
+  "max_bend_deg": 45.588630047474176,
+  "max_ratio_error_rad": 1.7763568394002505e-15,
+  "max_chainline_drift_ldu": 0.0,
+  "max_crank_radius_error_ldu": 1.8041390603684704e-10,
+  "min_clearance_2D_ldu": {
+    "16T": 0.14286460524505173,
+    "24T": 0.05803626963645314
+  },
+  "method": "Prescribed path and rotation, not force transmission. Circular rollers versus nominal tooth flanks, excluding sidewalls. 48 samples/link."
+}

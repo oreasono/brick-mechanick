@@ -1,0 +1,83 @@
+{
+  "model_sha256": "558483a2cb5c2e9fd8874b51f25c8e93f03926d4359682a2b3aa8c0c361dc58f",
+  "virtual_rotors": [
+    [
+      -1787,
+      268,
+      "47157"
+    ],
+    [
+      -1788,
+      382,
+      "27205"
+    ],
+    [
+      -1789,
+      382,
+      "27205"
+    ]
+  ],
+  "tests": [
+    {
+      "test": "steer",
+      "samples": 161
+    },
+    {
+      "test": "steer-limit",
+      "samples": 242
+    },
+    {
+      "test": "roll-9",
+      "samples": 361
+    },
+    {
+      "test": "roll0",
+      "samples": 361
+    },
+    {
+      "test": "roll9",
+      "samples": 361
+    },
+    {
+      "test": "doorRF",
+      "samples": 197
+    },
+    {
+      "test": "doorRB",
+      "samples": 185
+    },
+    {
+      "test": "doorLF",
+      "samples": 197
+    },
+    {
+      "test": "doorLB",
+      "samples": 185
+    },
+    {
+      "test": "gate",
+      "samples": 261
+    },
+    {
+      "test": "tail-limit",
+      "samples": 11
+    },
+    {
+      "test": "mixed",
+      "samples": 181
+    }
+  ],
+  "n": 2703,
+  "candidates": 518067,
+  "unexpected": 0,
+  "endstop": {
+    "steer-limit": [
+      -10.29,
+      10.29
+    ],
+    "tail-limit": [
+      null,
+      90.1
+    ]
+  }
+}

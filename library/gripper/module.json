@@ -1,0 +1,57 @@
+{
+ "name": "Two-finger gripper",
+ "category": "tools",
+ "what_it_does": "Two equal gears make both fingers open and close together.",
+ "movement": "Move one finger 34°: the other moves 34° the opposite way",
+ "parts": 12,
+ "part_and_colour_types": 8,
+ "size_mm": {
+  "width": 66,
+  "depth": 41,
+  "height": 24
+ },
+ "groups": [
+  {
+   "name": "wrist",
+   "parts": 4,
+   "moves": false
+  },
+  {
+   "name": "outer finger",
+   "parts": 4,
+   "moves": true
+  },
+  {
+   "name": "inner finger",
+   "parts": 4,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3705",
+   "name": "Technic Axle 4",
+   "position": [
+    10.0,
+    -34.55,
+    51.03
+   ],
+   "joins": [
+    "axle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py gripper"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+  "model_sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea",
+  "mpd_plan_instances_bom_match": true,
+  "mpd_step_count": 14,
+  "size_L_W_H_mm": [
+    223.81324654853825,
+    80.0,
+    130.87473833203006
+  ],
+  "mpd_negative_determinants": 0,
+  "max_det_error": 1.0757559287810636e-09,
+  "nova_components": 36,
+  "nova_confirmed_contacts": 81,
+  "supplemental_4586": [
+    {
+      "beam": "stayL",
+      "shaft": "rearAx",
+      "error_ldu": 3.6496579369655224e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "stayL",
+      "shaft": "stayAx",
+      "error_ldu": 3.5355338970063957e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "stayR",
+      "shaft": "rearAx",
+      "error_ldu": 3.6496579369655224e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "stayR",
+      "shaft": "stayAx",
+      "error_ldu": 3.5355338970063957e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "chainL",
+      "shaft": "rearAx",
+      "error_ldu": 3.080584511245399e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "chainL",
+      "shaft": "bbAx",
+      "error_ldu": 3.2015620396136536e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "chainR",
+      "shaft": "rearAx",
+      "error_ldu": 3.080584511245399e-08,
+      "engaged_ldu": 10.0
+    },
+    {
+      "beam": "chainR",
+      "shaft": "bbAx",
+      "error_ldu": 3.2015620396136536e-08,
+      "engaged_ldu": 10.0
+    }
+  ],
+  "chain_clip_max_error_ldu": 1.13136843136159e-08,
+  "supplemented_groups": [
+    76,
+    30
+  ],
+  "note": "Supplementary geometric evidence only. 76 chassis and axles, 30 links. No rigid weld across gear teeth. Shaft seating does not certify holding force.",
+  "wheel_radius_ldu": 110.00675052048605,
+  "radial_clearances_ldu": {
+    "front_down": 4.1941289264930575,
+    "rear_seatTube": 24.867967883333787,
+    "rear_down": 40.99302224932877,
+    "front_seatTube": 62.65835705229631
+  },
+  "axial_clearances_ldu": {
+    "crank_arm_to_wheel": 42.5,
+    "pedal_sleeve_to_wheel": 52.5,
+    "chain_to_right_arm": 0.25,
+    "chain_to_right_stay": 0.25,
+    "wheel_to_fork_inner": 2.5,
+    "wheel_to_rear_rod_inner": 2.5
+  },
+  "max_drive_radius_ldu": 68.99999999737534,
+  "clearance_to_static_contact_plane_ldu": 22.844181771215887,
+  "chainline_ldu": -50.0,
+  "crank_phase_deg": 180,
+  "centre_ldu": 160.00000000000006,
+  "crank_start_deg": 67.65981727821632,
+  "rear_start_deg": 98.25981727821633,
+  "frame_angles_deg": {
+    "top": -5.553801841993581,
+    "seat": 70.51533750584633,
+    "fork": 69.96868597207649
+  }
+}

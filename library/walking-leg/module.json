@@ -1,0 +1,67 @@
+{
+ "name": "Walking leg",
+ "category": "wheels",
+ "what_it_does": "One leg with a hip, a knee and an ankle. The foot stays flat while it lifts, swings and lands.",
+ "movement": "One step lifts the foot 17 mm and moves it 30 mm",
+ "parts": 50,
+ "part_and_colour_types": 19,
+ "size_mm": {
+  "width": 174,
+  "depth": 74,
+  "height": 72
+ },
+ "groups": [
+  {
+   "name": "mount",
+   "parts": 1,
+   "moves": false
+  },
+  {
+   "name": "hip",
+   "parts": 2,
+   "moves": true
+  },
+  {
+   "name": "thigh",
+   "parts": 16,
+   "moves": true
+  },
+  {
+   "name": "shin",
+   "parts": 16,
+   "moves": true
+  },
+  {
+   "name": "foot",
+   "parts": 15,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "32525",
+   "name": "Technic Beam 11",
+   "position": [
+    100.0,
+    -118.0,
+    80.0
+   ],
+   "joins": [
+    "pin_hole"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py walking-leg"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

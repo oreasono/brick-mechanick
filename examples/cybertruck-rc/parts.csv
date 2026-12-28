@@ -1,0 +1,209 @@
+part,name,colour_id,colour,quantity
+3005,Brick 1 x 1,0,Black,20
+3005,Brick 1 x 1,71,Light Bluish Grey,48
+87087,Brick 1 x 1 with Stud on 1 Side,0,Black,2
+6111,Brick 1 x 10,0,Black,4
+6111,Brick 1 x 10,72,Dark Bluish Grey,3
+6112,Brick 1 x 12,0,Black,7
+6112,Brick 1 x 12,40,Trans Brown,1
+6112,Brick 1 x 12,72,Dark Bluish Grey,1
+2465,Brick 1 x 16,0,Black,5
+2465,Brick 1 x 16,71,Light Bluish Grey,3
+3004,Brick 1 x 2,0,Black,38
+3004,Brick 1 x 2,71,Light Bluish Grey,14
+3004,Brick 1 x 2,72,Dark Bluish Grey,21
+11211,Brick 1 x 2 with Two Studs on One Side,0,Black,17
+11211,Brick 1 x 2 with Two Studs on One Side,71,Light Bluish Grey,46
+3622,Brick 1 x 3,0,Black,6
+3622,Brick 1 x 3,72,Dark Bluish Grey,10
+3010,Brick 1 x 4,0,Black,3
+3010,Brick 1 x 4,71,Light Bluish Grey,8
+3010,Brick 1 x 4,72,Dark Bluish Grey,34
+3009,Brick 1 x 6,0,Black,13
+3009,Brick 1 x 6,40,Trans Brown,1
+3009,Brick 1 x 6,71,Light Bluish Grey,1
+3008,Brick 1 x 8,72,Dark Bluish Grey,1
+3006,Brick 2 x 10,0,Black,3
+3006,Brick 2 x 10,15,White,2
+3006,Brick 2 x 10,40,Trans Brown,2
+3006,Brick 2 x 10,71,Light Bluish Grey,4
+3006,Brick 2 x 10,72,Dark Bluish Grey,7
+3003,Brick 2 x 2,0,Black,42
+3003,Brick 2 x 2,71,Light Bluish Grey,15
+3003,Brick 2 x 2,72,Dark Bluish Grey,12
+3002,Brick 2 x 3,0,Black,11
+3002,Brick 2 x 3,72,Dark Bluish Grey,24
+3001,Brick 2 x 4,0,Black,5
+3001,Brick 2 x 4,15,White,7
+3001,Brick 2 x 4,72,Dark Bluish Grey,15
+2456,Brick 2 x 6,0,Black,10
+2456,Brick 2 x 6,15,White,6
+2456,Brick 2 x 6,72,Dark Bluish Grey,4
+3007,Brick 2 x 8,0,Black,4
+3007,Brick 2 x 8,71,Light Bluish Grey,2
+3007,Brick 2 x 8,72,Dark Bluish Grey,1
+3829c01,Car Steering Stand and Wheel (Complete),0,Black,1
+26913,Electric Power Functions 2.0 Boost Interactive Motor,15,White,1
+26910,Electric Power Functions 2.0 Boost Move Hub,15,White,1
+2429,Hinge Plate 1 x 4 Base,0,Black,4
+2429,Hinge Plate 1 x 4 Base,71,Light Bluish Grey,4
+2430,Hinge Plate 1 x 4 Top,0,Black,4
+2430,Hinge Plate 1 x 4 Top,71,Light Bluish Grey,4
+3024,Plate 1 x 1,0,Black,16
+3024,Plate 1 x 1,25,Orange,2
+3024,Plate 1 x 1,40,Trans Brown,8
+3024,Plate 1 x 1,71,Light Bluish Grey,38
+3024,Plate 1 x 1,72,Dark Bluish Grey,2
+4477,Plate 1 x 10,0,Black,13
+4477,Plate 1 x 10,71,Light Bluish Grey,4
+4477,Plate 1 x 10,72,Dark Bluish Grey,2
+60479,Plate 1 x 12,0,Black,37
+60479,Plate 1 x 12,15,White,1
+60479,Plate 1 x 12,40,Trans Brown,2
+60479,Plate 1 x 12,71,Light Bluish Grey,12
+60479,Plate 1 x 12,72,Dark Bluish Grey,12
+3623,Plate 1 x 3,0,Black,18
+3623,Plate 1 x 3,71,Light Bluish Grey,4
+3623,Plate 1 x 3,72,Dark Bluish Grey,10
+3710,Plate 1 x 4,0,Black,18
+3710,Plate 1 x 4,40,Trans Brown,4
+3710,Plate 1 x 4,71,Light Bluish Grey,18
+3710,Plate 1 x 4,72,Dark Bluish Grey,30
+3666,Plate 1 x 6,0,Black,15
+3666,Plate 1 x 6,40,Trans Brown,2
+3666,Plate 1 x 6,71,Light Bluish Grey,23
+3666,Plate 1 x 6,72,Dark Bluish Grey,5
+3460,Plate 1 x 8,0,Black,11
+3460,Plate 1 x 8,15,White,1
+3460,Plate 1 x 8,71,Light Bluish Grey,1
+3460,Plate 1 x 8,72,Dark Bluish Grey,2
+3832,Plate 2 x 10,0,Black,15
+3832,Plate 2 x 10,40,Trans Brown,6
+3832,Plate 2 x 10,71,Light Bluish Grey,20
+3832,Plate 2 x 10,72,Dark Bluish Grey,4
+2445,Plate 2 x 12,0,Black,16
+2445,Plate 2 x 12,71,Light Bluish Grey,4
+2445,Plate 2 x 12,72,Dark Bluish Grey,2
+4282,Plate 2 x 16,0,Black,4
+4282,Plate 2 x 16,71,Light Bluish Grey,10
+3022,Plate 2 x 2,0,Black,22
+3022,Plate 2 x 2,15,White,2
+3022,Plate 2 x 2,40,Trans Brown,4
+3022,Plate 2 x 2,72,Dark Bluish Grey,10
+3021,Plate 2 x 3,0,Black,17
+3021,Plate 2 x 3,4,Red,2
+3021,Plate 2 x 3,71,Light Bluish Grey,20
+3021,Plate 2 x 3,72,Dark Bluish Grey,5
+3020,Plate 2 x 4,0,Black,7
+3020,Plate 2 x 4,40,Trans Brown,4
+3020,Plate 2 x 4,71,Light Bluish Grey,7
+3020,Plate 2 x 4,72,Dark Bluish Grey,13
+3795,Plate 2 x 6,0,Black,16
+3795,Plate 2 x 6,40,Trans Brown,6
+3795,Plate 2 x 6,71,Light Bluish Grey,27
+3795,Plate 2 x 6,72,Dark Bluish Grey,4
+3034,Plate 2 x 8,0,Black,10
+3034,Plate 2 x 8,40,Trans Brown,10
+3034,Plate 2 x 8,71,Light Bluish Grey,2
+3030,Plate 4 x 10,0,Black,4
+3030,Plate 4 x 10,71,Light Bluish Grey,2
+3030,Plate 4 x 10,72,Dark Bluish Grey,4
+3029,Plate 4 x 12,0,Black,23
+3029,Plate 4 x 12,72,Dark Bluish Grey,8
+3031,Plate 4 x 4,0,Black,8
+3032,Plate 4 x 6,0,Black,8
+3032,Plate 4 x 6,71,Light Bluish Grey,4
+3032,Plate 4 x 6,72,Dark Bluish Grey,11
+3035,Plate 4 x 8,0,Black,5
+3035,Plate 4 x 8,71,Light Bluish Grey,1
+3035,Plate 4 x 8,72,Dark Bluish Grey,1
+3033,Plate 6 x 10,0,Black,9
+3033,Plate 6 x 10,71,Light Bluish Grey,4
+3028,Plate 6 x 12,0,Black,5
+3028,Plate 6 x 12,72,Dark Bluish Grey,8
+3456,Plate 6 x 14,15,White,1
+3027,Plate 6 x 16,0,Black,3
+3958,Plate 6 x 6,0,Black,3
+3958,Plate 6 x 6,15,White,2
+3958,Plate 6 x 6,72,Dark Bluish Grey,1
+3036,Plate 6 x 8,0,Black,12
+3036,Plate 6 x 8,71,Light Bluish Grey,1
+3036,Plate 6 x 8,72,Dark Bluish Grey,2
+41539,Plate 8 x 8,0,Black,4
+3660b,Slope Brick 45 2 x 2 Inverted with Flat Bottom Pin with Inner Stopper Ring,0,Black,16
+3737,Technic Axle 10,0,Black,1
+3708,Technic Axle 12,0,Black,1
+32062,Technic Axle 2 Notched,4,Red,4
+3705,Technic Axle 4,0,Black,3
+3705,Technic Axle 4,72,Dark Bluish Grey,2
+32073,Technic Axle 5,72,Dark Bluish Grey,12
+3706,Technic Axle 6,0,Black,1
+44294,Technic Axle 7,71,Light Bluish Grey,2
+3707,Technic Axle 8,0,Black,1
+60485,Technic Axle 9,72,Dark Bluish Grey,2
+41239,Technic Beam 13,14,Yellow,1
+41239,Technic Beam 13,72,Dark Bluish Grey,2
+43857,Technic Beam 2,71,Light Bluish Grey,4
+41677,Technic Beam 2 x 0.5 Liftarm,71,Light Bluish Grey,8
+64179,Technic Beam 7 x 5 with Open Center 5 x 3,71,Light Bluish Grey,1
+40490,Technic Beam 9,72,Dark Bluish Grey,1
+32064a,Technic Brick 1 x 2 with Axlehole with Open Sides and Stud Blocker,0,Black,20
+3700,Technic Brick 1 x 2 with Hole,0,Black,20
+3701,Technic Brick 1 x 4 with Holes,0,Black,8
+32123a,Technic Bush 1/2 Smooth with Axle Hole Reduced,14,Yellow,16
+32123a,Technic Bush 1/2 Smooth with Axle Hole Reduced,72,Dark Bluish Grey,18
+3713,Technic Bush with Two Flanges,72,Dark Bluish Grey,12
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),25,Orange,1
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),4,Red,2
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),72,Dark Bluish Grey,2
+42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),72,Dark Bluish Grey,2
+32557,Technic Cross Block 2 x 3 (Pin/Pin/Twin Pin),72,Dark Bluish Grey,2
+32270,Technic Gear 12 Tooth Double Bevel,0,Black,1
+32269,Technic Gear 20 Tooth Double Bevel,71,Light Bluish Grey,1
+6558,Technic Pin Long with Friction and Slot,1,Blue,6
+2780,Technic Pin with Friction and Slots,0,Black,6
+98138,Tile 1 x 1 Round with Groove,0,Black,2
+3070b,Tile 1 x 1 with Groove,0,Black,10
+3070b,Tile 1 x 1 with Groove,25,Orange,2
+3070b,Tile 1 x 1 with Groove,40,Trans Brown,2
+3070b,Tile 1 x 1 with Groove,71,Light Bluish Grey,2
+3070b,Tile 1 x 1 with Groove,72,Dark Bluish Grey,2
+2412b,Tile 1 x 2 Grille with Groove,0,Black,6
+3069b,Tile 1 x 2 with Groove,0,Black,18
+3069b,Tile 1 x 2 with Groove,15,White,2
+3069b,Tile 1 x 2 with Groove,40,Trans Brown,8
+3069b,Tile 1 x 2 with Groove,71,Light Bluish Grey,2
+3069b,Tile 1 x 2 with Groove,72,Dark Bluish Grey,3
+63864,Tile 1 x 3,0,Black,10
+63864,Tile 1 x 3,72,Dark Bluish Grey,4
+2431,Tile 1 x 4 with Groove,0,Black,20
+2431,Tile 1 x 4 with Groove,14,Yellow,2
+2431,Tile 1 x 4 with Groove,15,White,1
+2431,Tile 1 x 4 with Groove,40,Trans Brown,2
+2431,Tile 1 x 4 with Groove,71,Light Bluish Grey,2
+2431,Tile 1 x 4 with Groove,72,Dark Bluish Grey,11
+6636,Tile 1 x 6,0,Black,3
+6636,Tile 1 x 6,71,Light Bluish Grey,1
+4162,Tile 1 x 8,0,Black,18
+4162,Tile 1 x 8,15,White,2
+4162,Tile 1 x 8,40,Trans Brown,2
+4162,Tile 1 x 8,71,Light Bluish Grey,6
+4162,Tile 1 x 8,72,Dark Bluish Grey,5
+3068b,Tile 2 x 2 with Groove,0,Black,13
+3068b,Tile 2 x 2 with Groove,71,Light Bluish Grey,13
+3068b,Tile 2 x 2 with Groove,72,Dark Bluish Grey,2
+26603,Tile 2 x 3,71,Light Bluish Grey,10
+87079,Tile 2 x 4,0,Black,35
+87079,Tile 2 x 4,15,White,15
+87079,Tile 2 x 4,4,Red,2
+87079,Tile 2 x 4,40,Trans Brown,8
+87079,Tile 2 x 4,71,Light Bluish Grey,56
+87079,Tile 2 x 4,72,Dark Bluish Grey,2
+10202,Tile 6 x 6 with Groove and Underside Studs,71,Light Bluish Grey,6
+90498,Tile 8 x 16 Type 2,40,Trans Brown,3
+56908c01,Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes with Tyre 38/ 50 x 43 Off Road,0,Black,4
+3023,Plate 1 x 2,0,Black,31
+3023,Plate 1 x 2,40,Trans Brown,4
+3023,Plate 1 x 2,71,Light Bluish Grey,26
+3023,Plate 1 x 2,72,Dark Bluish Grey,6
+32123,Technic Bush 1/2 Smooth with Axle Hole Reduced,72,Dark Bluish Grey,8

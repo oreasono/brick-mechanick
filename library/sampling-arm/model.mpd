@@ -1,0 +1,75 @@
+0 FILE sampling-arm.ldr
+0 Sampling arm
+0 Name: sampling-arm.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-mount.ldr
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-upper-arm.ldr
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-forearm.ldr
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-wrist.ldr
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-outer-finger.ldr
+1 16 140 80 140 1 0 0 0 1 0 0 0 1 sampling-arm-inner-finger.ldr
+0 NOFILE
+0 FILE sampling-arm-mount.ldr
+0 mount
+0 Name: sampling-arm-mount.ldr
+0 BFC CERTIFY CCW
+1 14 -90 -128 0 0 0 1 0 1 0 -1 0 0 3895.dat
+1 14 -110 -118 0 0 1 0 -1 0 0 0 0 1 32525.dat
+1 0 -100 -118 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 NOFILE
+0 FILE sampling-arm-upper-arm.ldr
+0 upper arm
+0 Name: sampling-arm-upper-arm.ldr
+0 BFC CERTIFY CCW
+1 14 -130 -154.1089 -147.91813 0 1 0 -0.79864 0 0.60181 0.60181 0 0.79864 32524.dat
+1 71 -110 -118 -100 1 0 0 0 0.79864 0.60181 0 -0.60181 0.79864 32073.dat
+1 4 -150 -118 -100 0 0 1 -0.60181 0.79864 0 -0.79864 -0.60181 0 3713.dat
+1 25 -150 -154.1089 -147.91813 0 1 0 -0.79864 0 0.60181 0.60181 0 0.79864 32523.dat
+1 71 -70 -118 -100 0 0 1 -0.60181 0.79864 0 -0.79864 -0.60181 0 3713.dat
+1 25 -110 -154.1089 -147.91813 0 1 0 -0.79864 0 0.60181 0.60181 0 0.79864 32523.dat
+1 1 -130 -142.0726 -131.94542 1 0 0 0 0.79864 0.60181 0 -0.60181 0.79864 6558.dat
+1 1 -130 -166.1452 -163.89084 1 0 0 0 0.79864 0.60181 0 -0.60181 0.79864 6558.dat
+1 71 -130 -190.2178 -195.83626 1 0 0 0 0.79864 0.60181 0 -0.60181 0.79864 32073.dat
+1 14 -170 -190.2178 -195.83626 0 0 1 -0.60181 0.79864 0 -0.79864 -0.60181 0 3713.dat
+1 14 -90 -190.2178 -195.83626 0 0 1 -0.60181 0.79864 0 -0.79864 -0.60181 0 3713.dat
+0 NOFILE
+0 FILE sampling-arm-forearm.ldr
+0 forearm
+0 Name: sampling-arm-forearm.ldr
+0 BFC CERTIFY CCW
+1 72 -150 -152.38142 -242.40243 0 1 0 -0.7761 0 -0.63061 -0.63061 0 0.7761 32524.dat
+1 72 -110 -152.38142 -242.40243 0 1 0 -0.7761 0 -0.63061 -0.63061 0 0.7761 32524.dat
+1 14 -130 -152.38142 -242.40243 0 1 0 -0.7761 0 -0.63061 -0.63061 0 0.7761 32523.dat
+1 1 -130 -164.99355 -226.88037 1 0 0 0 0.7761 -0.63061 0 0.63061 0.7761 6558.dat
+1 1 -130 -139.76929 -257.92449 1 0 0 0 0.7761 -0.63061 0 0.63061 0.7761 6558.dat
+0 NOFILE
+0 FILE sampling-arm-wrist.ldr
+0 wrist
+0 Name: sampling-arm-wrist.ldr
+0 BFC CERTIFY CCW
+1 71 -130 -114.54504 -288.9686 1 0 0 0 0 1 0 -1 0 63869.dat
+1 0 -130 -114.54504 -288.9686 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 -165 -114.54504 -288.9686 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -95 -114.54504 -288.9686 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 NOFILE
+0 FILE sampling-arm-outer-finger.ldr
+0 outer finger
+0 Name: sampling-arm-outer-finger.ldr
+0 BFC CERTIFY CCW
+1 71 -150 -114.54504 -308.9686 0 -0.74168 -0.67075 1 0 0 0 -0.67075 0.74168 4519.dat
+1 14 -150 -134.54504 -308.9686 0.67075 -0.74168 0 0 0 1 -0.74168 -0.67075 0 94925.dat
+1 0 -179.66733 -99.54504 -335.79861 0.67075 0 0.74168 0 1 0 -0.74168 0 0.67075 11478.dat
+1 25 -179.66733 -89.54504 -335.79861 0.67075 0 0.74168 0 1 0 -0.74168 0 0.67075 11478.dat
+0 NOFILE
+0 FILE sampling-arm-inner-finger.ldr
+0 inner finger
+0 Name: sampling-arm-inner-finger.ldr
+0 BFC CERTIFY CCW
+1 71 -110 -114.54504 -308.9686 0 0.59658 -0.80256 1 0 0 0 -0.80256 -0.59658 4519.dat
+1 71 -110 -134.54504 -308.9686 0.80256 0.59658 0 0 0 1 0.59658 -0.80256 0 94925.dat
+1 0 -86.137 -99.54504 -341.07089 0.80256 0 -0.59658 0 1 0 0.59658 0 0.80256 11478.dat
+1 25 -86.137 -89.54504 -341.07089 0.80256 0 -0.59658 0 1 0 0.59658 0 0.80256 11478.dat
+0 NOFILE

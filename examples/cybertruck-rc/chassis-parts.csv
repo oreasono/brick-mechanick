@@ -1,0 +1,80 @@
+part,name,colour_id,colour,quantity
+6111,Brick 1 x 10,72,Dark Bluish Grey,2
+6112,Brick 1 x 12,72,Dark Bluish Grey,1
+3004,Brick 1 x 2,0,Black,2
+3004,Brick 1 x 2,72,Dark Bluish Grey,3
+11211,Brick 1 x 2 with Two Studs on One Side,0,Black,2
+3008,Brick 1 x 8,72,Dark Bluish Grey,1
+3006,Brick 2 x 10,0,Black,2
+3006,Brick 2 x 10,72,Dark Bluish Grey,6
+3003,Brick 2 x 2,0,Black,1
+3003,Brick 2 x 2,72,Dark Bluish Grey,2
+3002,Brick 2 x 3,0,Black,1
+3002,Brick 2 x 3,72,Dark Bluish Grey,9
+3001,Brick 2 x 4,0,Black,4
+2456,Brick 2 x 6,72,Dark Bluish Grey,2
+3007,Brick 2 x 8,0,Black,1
+3007,Brick 2 x 8,72,Dark Bluish Grey,1
+26913,Electric Power Functions 2.0 Boost Interactive Motor,15,White,1
+26910,Electric Power Functions 2.0 Boost Move Hub,15,White,1
+60479,Plate 1 x 12,0,Black,13
+60479,Plate 1 x 12,71,Light Bluish Grey,1
+60479,Plate 1 x 12,72,Dark Bluish Grey,6
+3623,Plate 1 x 3,0,Black,2
+3623,Plate 1 x 3,72,Dark Bluish Grey,2
+3710,Plate 1 x 4,72,Dark Bluish Grey,4
+3666,Plate 1 x 6,72,Dark Bluish Grey,2
+3460,Plate 1 x 8,0,Black,2
+2445,Plate 2 x 12,0,Black,5
+2445,Plate 2 x 12,72,Dark Bluish Grey,1
+4282,Plate 2 x 16,0,Black,2
+3021,Plate 2 x 3,0,Black,2
+3021,Plate 2 x 3,71,Light Bluish Grey,8
+3020,Plate 2 x 4,0,Black,2
+3795,Plate 2 x 6,0,Black,3
+3795,Plate 2 x 6,72,Dark Bluish Grey,2
+3034,Plate 2 x 8,0,Black,2
+3029,Plate 4 x 12,0,Black,4
+3029,Plate 4 x 12,72,Dark Bluish Grey,4
+3032,Plate 4 x 6,0,Black,1
+3032,Plate 4 x 6,72,Dark Bluish Grey,1
+3035,Plate 4 x 8,0,Black,1
+3035,Plate 4 x 8,72,Dark Bluish Grey,1
+3033,Plate 6 x 10,0,Black,2
+3028,Plate 6 x 12,0,Black,5
+3028,Plate 6 x 12,72,Dark Bluish Grey,8
+3958,Plate 6 x 6,0,Black,1
+3958,Plate 6 x 6,72,Dark Bluish Grey,1
+3036,Plate 6 x 8,72,Dark Bluish Grey,2
+41539,Plate 8 x 8,0,Black,2
+3737,Technic Axle 10,0,Black,1
+3708,Technic Axle 12,0,Black,1
+32062,Technic Axle 2 Notched,4,Red,4
+3705,Technic Axle 4,0,Black,3
+32073,Technic Axle 5,72,Dark Bluish Grey,4
+3706,Technic Axle 6,0,Black,1
+44294,Technic Axle 7,71,Light Bluish Grey,2
+3707,Technic Axle 8,0,Black,1
+60485,Technic Axle 9,72,Dark Bluish Grey,2
+41239,Technic Beam 13,14,Yellow,1
+41239,Technic Beam 13,72,Dark Bluish Grey,2
+43857,Technic Beam 2,71,Light Bluish Grey,4
+41677,Technic Beam 2 x 0.5 Liftarm,71,Light Bluish Grey,8
+64179,Technic Beam 7 x 5 with Open Center 5 x 3,71,Light Bluish Grey,1
+40490,Technic Beam 9,72,Dark Bluish Grey,1
+3701,Technic Brick 1 x 4 with Holes,0,Black,8
+32123a,Technic Bush 1/2 Smooth with Axle Hole Reduced,14,Yellow,16
+32123a,Technic Bush 1/2 Smooth with Axle Hole Reduced,72,Dark Bluish Grey,18
+3713,Technic Bush with Two Flanges,72,Dark Bluish Grey,12
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),25,Orange,1
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),4,Red,2
+32184,Technic Cross Block 1 x 3 (Axle/Pin/Axle),72,Dark Bluish Grey,2
+42003,Technic Cross Block 1 x 3 (Axle/Pin/Pin),72,Dark Bluish Grey,2
+32557,Technic Cross Block 2 x 3 (Pin/Pin/Twin Pin),72,Dark Bluish Grey,2
+32270,Technic Gear 12 Tooth Double Bevel,0,Black,1
+32269,Technic Gear 20 Tooth Double Bevel,71,Light Bluish Grey,1
+6558,Technic Pin Long with Friction and Slot,1,Blue,6
+2780,Technic Pin with Friction and Slots,0,Black,6
+2431,Tile 1 x 4 with Groove,14,Yellow,2
+56908c01,Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes with Tyre 38/ 50 x 43 Off Road,0,Black,4
+3023,Plate 1 x 2,72,Dark Bluish Grey,2

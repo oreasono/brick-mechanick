@@ -1,0 +1,70 @@
+{
+ "name": "Two-motor rear axle",
+ "category": "wheels",
+ "what_it_does": "A hub with two built-in motors drives each rear wheel on its own shaft. It can run one side faster in a turn, so it needs no differential.",
+ "movement": "Each motor turn is one wheel turn. The two sides run separately",
+ "parts": 28,
+ "part_and_colour_types": 13,
+ "size_mm": {
+  "width": 191,
+  "depth": 161,
+  "height": 82
+ },
+ "groups": [
+  {
+   "name": "motor hub and bearings",
+   "parts": 16,
+   "moves": false
+  },
+  {
+   "name": "right wheel and shaft",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "left wheel and shaft",
+   "parts": 6,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3795",
+   "name": "Plate 2 x 6",
+   "position": [
+    100.0,
+    -96.0,
+    120.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3795",
+   "name": "Plate 2 x 6",
+   "position": [
+    -100.0,
+    -96.0,
+    120.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py twin-motor-axle"
+ },
+ "taken_from": "../../examples/cybertruck-rc",
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

@@ -1,0 +1,37 @@
+part,name,colour_id,colour,quantity
+3622,Brick 1 x 3,14,Yellow,4
+3622,Brick 1 x 3,25,Orange,4
+3009,Brick 1 x 6,14,Yellow,2
+3009,Brick 1 x 6,25,Orange,2
+3941,Brick 2 x 2 Round without Reinforcement,272,Dark Blue,4
+3001,Brick 2 x 4,272,Dark Blue,1
+3031,Plate 4 x 4,3,Dark Turquoise,1
+3032,Plate 4 x 6,14,Yellow,2
+3032,Plate 4 x 6,25,Orange,2
+3737,Technic Axle 10,0,Black,1
+4519,Technic Axle 3,4,Red,1
+4519,Technic Axle 3,71,Light Bluish Grey,4
+44294,Technic Axle 7,71,Light Bluish Grey,4
+60485,Technic Axle 9,71,Light Bluish Grey,4
+43093,Technic Axle Pin with Friction,1,Blue,4
+32525,Technic Beam 11,272,Dark Blue,4
+11478,Technic Beam 5 x 0.5 Liftarm with Axle Holes at Both Ends,0,Black,1
+32524,Technic Beam 7,0,Black,8
+32524,Technic Beam 7,72,Dark Bluish Grey,4
+32064c,Technic Brick 1 x 2 with Axlehole with Open Sides and Bottom Stud,72,Dark Bluish Grey,8
+3700,Technic Brick 1 x 2 with Hole,72,Dark Bluish Grey,16
+3701,Technic Brick 1 x 4 with Holes,72,Dark Bluish Grey,4
+32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,0,Black,2
+32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,4,Red,1
+32123b,Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced,71,Light Bluish Grey,10
+3713,Technic Bush with Two Flanges,0,Black,10
+3713,Technic Bush with Two Flanges,14,Yellow,9
+3713,Technic Bush with Two Flanges,4,Red,5
+3649,Technic Gear 40 Tooth,14,Yellow,1
+24121,Technic Gear Ring Quarter 11 x 11 with 35 Teeth,3,Dark Turquoise,4
+4274,Technic Pin 1/2,71,Light Bluish Grey,4
+2780,Technic Pin with Friction and Slots,0,Black,8
+15100,Technic Pin with Friction with Perpendicular Pin Hole Type 1,0,Black,8
+98138,Tile 1 x 1 Round with Groove,15,White,4
+4150,Tile 2 x 2 Round with Cross Underside Stud,14,Yellow,4
+26603,Tile 2 x 3,0,Black,8

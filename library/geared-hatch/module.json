@@ -1,0 +1,132 @@
+{
+ "name": "Geared hatch",
+ "category": "doors",
+ "what_it_does": "A knob closes or opens a ramp through a 3:1 gear pair.",
+ "movement": "Turn the knob 270°: the hatch swings 90°",
+ "parts": 29,
+ "part_and_colour_types": 17,
+ "size_mm": {
+  "width": 108,
+  "depth": 140,
+  "height": 31
+ },
+ "groups": [
+  {
+   "name": "dock frame",
+   "parts": 7,
+   "moves": false
+  },
+  {
+   "name": "hatch",
+   "parts": 17,
+   "moves": true
+  },
+  {
+   "name": "knob",
+   "parts": 5,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3001",
+   "name": "Brick 2 x 4",
+   "position": [
+    0.0,
+    -32.0,
+    -90.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    40.0,
+    -56.0,
+    -80.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    20.0,
+    -56.0,
+    -100.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3006",
+   "name": "Brick 2 x 10",
+   "position": [
+    -40.0,
+    -32.0,
+    130.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    20.0,
+    -56.0,
+    120.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    20.0,
+    -56.0,
+    140.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "2445",
+   "name": "Plate 2 x 12",
+   "position": [
+    40.0,
+    -8.0,
+    10.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py geared-hatch"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

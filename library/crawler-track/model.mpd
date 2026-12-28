@@ -1,0 +1,583 @@
+0 FILE crawler-track.ldr
+0 Crawler track
+0 Name: crawler-track.ldr
+0 Author: oreasono
+0 // Licence: CC BY-SA 4.0. Part shapes come from the LDraw Parts Library and are not included
+0 // Each group is one submodel. To move a group, change its line below. motion.json holds the full movement
+0 BFC CERTIFY CCW
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-side-frame.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-wheel-1.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-wheel-2.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-wheel-3.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-wheel-4.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-wheel-5.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-01.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-02.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-03.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-04.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-05.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-06.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-07.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-08.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-09.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-10.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-11.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-12.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-13.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-14.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-15.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-16.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-17.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-18.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-19.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-20.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-21.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-22.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-23.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-24.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-25.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-26.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-27.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-28.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-29.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-30.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-31.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-32.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-33.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-34.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-35.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-36.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-37.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-38.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-39.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-40.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-41.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-42.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-43.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-44.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-45.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-46.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-47.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-48.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-49.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-50.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-51.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-52.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-53.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-54.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-55.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-56.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-57.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-58.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-59.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-60.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-61.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-62.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-63.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-64.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-65.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-66.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-67.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-68.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-69.ldr
+1 16 40 0 0 1 0 0 0 1 0 0 0 1 crawler-track-link-70.ldr
+0 NOFILE
+0 FILE crawler-track-side-frame.ldr
+0 side frame
+0 Name: crawler-track-side-frame.ldr
+0 BFC CERTIFY CCW
+1 0 0 -45.13963 -180 1 0 0 0 1 0 0 0 1 3033.dat
+1 0 0 -45.13963 -60 1 0 0 0 1 0 0 0 1 3033.dat
+1 0 0 -45.13963 60 1 0 0 0 1 0 0 0 1 3033.dat
+1 0 -70 -69.13963 -160 0 0 1 0 1 0 -1 0 0 3702.dat
+1 0 -70 -69.13963 0 0 0 1 0 1 0 -1 0 0 3702.dat
+1 0 -70 -69.13963 160 0 0 1 0 1 0 -1 0 0 3702.dat
+1 0 -90 -69.13963 -160 0 0 1 0 1 0 -1 0 0 3702.dat
+1 0 -90 -69.13963 0 0 0 1 0 1 0 -1 0 0 3702.dat
+1 0 -90 -69.13963 160 0 0 1 0 1 0 -1 0 0 3702.dat
+0 NOFILE
+0 FILE crawler-track-wheel-1.ldr
+0 wheel 1
+0 Name: crawler-track-wheel-1.ldr
+0 BFC CERTIFY CCW
+1 0 -110 -59.13963 -200 1 0 0 0 0.99692 -0.07846 0 0.07846 0.99692 44294.dat
+1 71 -50 -59.13963 -200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3713.dat
+1 71 -110 -59.13963 -200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3713.dat
+1 0 -125 -59.13963 -200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 32123b.dat
+1 0 -140 -59.13963 -200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3649.dat
+1 72 -174 -59.13963 -200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 6222.dat
+1 25 -182 -59.13963 -200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 4032a.dat
+1 71 -190 -59.13963 -200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 4150.dat
+0 NOFILE
+0 FILE crawler-track-wheel-2.ldr
+0 wheel 2
+0 Name: crawler-track-wheel-2.ldr
+0 BFC CERTIFY CCW
+1 0 -110 -59.13963 -100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -50 -59.13963 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -110 -59.13963 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 -125 -59.13963 -100 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 0 -140 -59.13963 -100 0 0 -1 0 1 0 1 0 0 3736.dat
+1 72 -174 -59.13963 -100 0 1 0 -1 0 0 0 0 1 6222.dat
+1 14 -182 -59.13963 -100 0 1 0 -1 0 0 0 0 1 4032a.dat
+1 0 -190 -59.13963 -100 0 1 0 -1 0 0 0 0 1 4150.dat
+0 NOFILE
+0 FILE crawler-track-wheel-3.ldr
+0 wheel 3
+0 Name: crawler-track-wheel-3.ldr
+0 BFC CERTIFY CCW
+1 0 -110 -59.13963 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -50 -59.13963 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -110 -59.13963 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 -125 -59.13963 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 0 -140 -59.13963 0 0 0 -1 0 1 0 1 0 0 3736.dat
+1 72 -174 -59.13963 0 0 1 0 -1 0 0 0 0 1 6222.dat
+1 14 -182 -59.13963 0 0 1 0 -1 0 0 0 0 1 4032a.dat
+1 0 -190 -59.13963 0 0 1 0 -1 0 0 0 0 1 4150.dat
+0 NOFILE
+0 FILE crawler-track-wheel-4.ldr
+0 wheel 4
+0 Name: crawler-track-wheel-4.ldr
+0 BFC CERTIFY CCW
+1 0 -110 -59.13963 100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -50 -59.13963 100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -110 -59.13963 100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 -125 -59.13963 100 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 0 -140 -59.13963 100 0 0 -1 0 1 0 1 0 0 3736.dat
+1 72 -174 -59.13963 100 0 1 0 -1 0 0 0 0 1 6222.dat
+1 14 -182 -59.13963 100 0 1 0 -1 0 0 0 0 1 4032a.dat
+1 0 -190 -59.13963 100 0 1 0 -1 0 0 0 0 1 4150.dat
+0 NOFILE
+0 FILE crawler-track-wheel-5.ldr
+0 wheel 5
+0 Name: crawler-track-wheel-5.ldr
+0 BFC CERTIFY CCW
+1 0 -110 -59.13963 200 1 0 0 0 0.99692 -0.07846 0 0.07846 0.99692 44294.dat
+1 71 -50 -59.13963 200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3713.dat
+1 71 -110 -59.13963 200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3713.dat
+1 0 -125 -59.13963 200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 32123b.dat
+1 0 -140 -59.13963 200 0 0 -1 -0.07846 0.99692 0 0.99692 0.07846 0 3649.dat
+1 72 -174 -59.13963 200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 6222.dat
+1 25 -182 -59.13963 200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 4032a.dat
+1 71 -190 -59.13963 200 0 1 0 -0.99692 0 -0.07846 -0.07846 0 0.99692 4150.dat
+0 NOFILE
+0 FILE crawler-track-link-01.ldr
+0 link 01
+0 Name: crawler-track-link-01.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -200 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-02.ldr
+0 link 02
+0 Name: crawler-track-link-02.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -184 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-03.ldr
+0 link 03
+0 Name: crawler-track-link-03.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -168 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-04.ldr
+0 link 04
+0 Name: crawler-track-link-04.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -152 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-05.ldr
+0 link 05
+0 Name: crawler-track-link-05.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -136 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-06.ldr
+0 link 06
+0 Name: crawler-track-link-06.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -120 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-07.ldr
+0 link 07
+0 Name: crawler-track-link-07.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -104 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-08.ldr
+0 link 08
+0 Name: crawler-track-link-08.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -88 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-09.ldr
+0 link 09
+0 Name: crawler-track-link-09.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -72 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-10.ldr
+0 link 10
+0 Name: crawler-track-link-10.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -56 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-11.ldr
+0 link 11
+0 Name: crawler-track-link-11.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -40 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-12.ldr
+0 link 12
+0 Name: crawler-track-link-12.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -24 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-13.ldr
+0 link 13
+0 Name: crawler-track-link-13.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 -8 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-14.ldr
+0 link 14
+0 Name: crawler-track-link-14.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 8 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-15.ldr
+0 link 15
+0 Name: crawler-track-link-15.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 24 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-16.ldr
+0 link 16
+0 Name: crawler-track-link-16.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 40 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-17.ldr
+0 link 17
+0 Name: crawler-track-link-17.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 56 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-18.ldr
+0 link 18
+0 Name: crawler-track-link-18.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 72 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-19.ldr
+0 link 19
+0 Name: crawler-track-link-19.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 88 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-20.ldr
+0 link 20
+0 Name: crawler-track-link-20.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 104 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-21.ldr
+0 link 21
+0 Name: crawler-track-link-21.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 120 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-22.ldr
+0 link 22
+0 Name: crawler-track-link-22.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 136 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-23.ldr
+0 link 23
+0 Name: crawler-track-link-23.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 152 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-24.ldr
+0 link 24
+0 Name: crawler-track-link-24.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 168 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-25.ldr
+0 link 25
+0 Name: crawler-track-link-25.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 184 1 0 0 0 1 0 0 0 1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-26.ldr
+0 link 26
+0 Name: crawler-track-link-26.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -110.27925 200 1 0 0 0 0.98769 0.15643 0 -0.15643 0.98769 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-27.ldr
+0 link 27
+0 Name: crawler-track-link-27.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -107.7763 215.80301 1 0 0 0 0.89101 0.45399 0 -0.45399 0.89101 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-28.ldr
+0 link 28
+0 Name: crawler-track-link-28.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -100.51245 230.05912 1 0 0 0 0.70711 0.70711 0 -0.70711 0.70711 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-29.ldr
+0 link 29
+0 Name: crawler-track-link-29.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -89.19874 241.37283 1 0 0 0 0.45399 0.89101 0 -0.89101 0.45399 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-30.ldr
+0 link 30
+0 Name: crawler-track-link-30.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -74.94264 248.63667 1 0 0 0 0.15643 0.98769 0 -0.98769 0.15643 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-31.ldr
+0 link 31
+0 Name: crawler-track-link-31.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -59.13963 251.13963 1 0 0 0 -0.15643 0.98769 0 -0.98769 -0.15643 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-32.ldr
+0 link 32
+0 Name: crawler-track-link-32.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -43.33661 248.63667 1 0 0 0 -0.45399 0.89101 0 -0.89101 -0.45399 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-33.ldr
+0 link 33
+0 Name: crawler-track-link-33.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -29.08051 241.37283 1 0 0 0 -0.70711 0.70711 0 -0.70711 -0.70711 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-34.ldr
+0 link 34
+0 Name: crawler-track-link-34.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -17.7668 230.05912 1 0 0 0 -0.89101 0.45399 0 -0.45399 -0.89101 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-35.ldr
+0 link 35
+0 Name: crawler-track-link-35.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -10.50295 215.80301 1 0 0 0 -0.98769 0.15643 0 -0.15643 -0.98769 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-36.ldr
+0 link 36
+0 Name: crawler-track-link-36.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 200 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-37.ldr
+0 link 37
+0 Name: crawler-track-link-37.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 184 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-38.ldr
+0 link 38
+0 Name: crawler-track-link-38.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 168 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-39.ldr
+0 link 39
+0 Name: crawler-track-link-39.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 152 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-40.ldr
+0 link 40
+0 Name: crawler-track-link-40.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 136 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-41.ldr
+0 link 41
+0 Name: crawler-track-link-41.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 120 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-42.ldr
+0 link 42
+0 Name: crawler-track-link-42.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 104 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-43.ldr
+0 link 43
+0 Name: crawler-track-link-43.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 88 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-44.ldr
+0 link 44
+0 Name: crawler-track-link-44.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 72 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-45.ldr
+0 link 45
+0 Name: crawler-track-link-45.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 56 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-46.ldr
+0 link 46
+0 Name: crawler-track-link-46.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 40 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-47.ldr
+0 link 47
+0 Name: crawler-track-link-47.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 24 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-48.ldr
+0 link 48
+0 Name: crawler-track-link-48.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 8 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-49.ldr
+0 link 49
+0 Name: crawler-track-link-49.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -8 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-50.ldr
+0 link 50
+0 Name: crawler-track-link-50.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -24 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-51.ldr
+0 link 51
+0 Name: crawler-track-link-51.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -40 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-52.ldr
+0 link 52
+0 Name: crawler-track-link-52.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -56 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-53.ldr
+0 link 53
+0 Name: crawler-track-link-53.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -72 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-54.ldr
+0 link 54
+0 Name: crawler-track-link-54.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -88 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-55.ldr
+0 link 55
+0 Name: crawler-track-link-55.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -104 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-56.ldr
+0 link 56
+0 Name: crawler-track-link-56.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -120 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-57.ldr
+0 link 57
+0 Name: crawler-track-link-57.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -136 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-58.ldr
+0 link 58
+0 Name: crawler-track-link-58.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -152 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-59.ldr
+0 link 59
+0 Name: crawler-track-link-59.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -168 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-60.ldr
+0 link 60
+0 Name: crawler-track-link-60.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -184 1 0 0 0 -1 0 0 0 -1 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-61.ldr
+0 link 61
+0 Name: crawler-track-link-61.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -8 -200 1 0 0 0 -0.98769 -0.15643 0 0.15643 -0.98769 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-62.ldr
+0 link 62
+0 Name: crawler-track-link-62.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -10.50295 -215.80301 1 0 0 0 -0.89101 -0.45399 0 0.45399 -0.89101 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-63.ldr
+0 link 63
+0 Name: crawler-track-link-63.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -17.7668 -230.05912 1 0 0 0 -0.70711 -0.70711 0 0.70711 -0.70711 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-64.ldr
+0 link 64
+0 Name: crawler-track-link-64.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -29.08051 -241.37283 1 0 0 0 -0.45399 -0.89101 0 0.89101 -0.45399 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-65.ldr
+0 link 65
+0 Name: crawler-track-link-65.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -43.33661 -248.63667 1 0 0 0 -0.15643 -0.98769 0 0.98769 -0.15643 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-66.ldr
+0 link 66
+0 Name: crawler-track-link-66.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -59.13963 -251.13963 1 0 0 0 0.15643 -0.98769 0 0.98769 0.15643 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-67.ldr
+0 link 67
+0 Name: crawler-track-link-67.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -74.94264 -248.63667 1 0 0 0 0.45399 -0.89101 0 0.89101 0.45399 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-68.ldr
+0 link 68
+0 Name: crawler-track-link-68.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -89.19874 -241.37283 1 0 0 0 0.70711 -0.70711 0 0.70711 0.70711 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-69.ldr
+0 link 69
+0 Name: crawler-track-link-69.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -100.51245 -230.05912 1 0 0 0 0.89101 -0.45399 0 0.45399 0.89101 3873.dat
+0 NOFILE
+0 FILE crawler-track-link-70.ldr
+0 link 70
+0 Name: crawler-track-link-70.ldr
+0 BFC CERTIFY CCW
+1 0 -140 -107.7763 -215.80301 1 0 0 0 0.98769 -0.15643 0 0.15643 0.98769 3873.dat
+0 NOFILE

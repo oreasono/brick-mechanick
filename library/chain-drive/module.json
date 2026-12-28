@@ -1,0 +1,195 @@
+{
+ "name": "Chain drive",
+ "category": "drives",
+ "what_it_does": "A 24-tooth gear drives a 16-tooth gear through 30 chain links. It works in both directions.",
+ "movement": "Turn the crank once: the rear gear turns one and a half times",
+ "parts": 50,
+ "part_and_colour_types": 12,
+ "size_mm": {
+  "width": 88,
+  "depth": 80,
+  "height": 52
+ },
+ "groups": [
+  {
+   "name": "frame",
+   "parts": 2,
+   "moves": false
+  },
+  {
+   "name": "front gear and cranks",
+   "parts": 13,
+   "moves": true
+  },
+  {
+   "name": "rear gear",
+   "parts": 5,
+   "moves": true
+  },
+  {
+   "name": "link 01",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 02",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 03",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 04",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 05",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 06",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 07",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 08",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 09",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 10",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 11",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 12",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 13",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 14",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 15",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 16",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 17",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 18",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 19",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 20",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 21",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 22",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 23",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 24",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 25",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 26",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 27",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 28",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 29",
+   "parts": 1,
+   "moves": true
+  },
+  {
+   "name": "link 30",
+   "parts": 1,
+   "moves": true
+  }
+ ],
+ "fixing_points": [],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py chain-drive"
+ },
+ "taken_from": "../../examples/fixie",
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

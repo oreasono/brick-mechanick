@@ -1,0 +1,93 @@
+{
+  "status": "blocked",
+  "render": "camera_only",
+  "blocked": [
+    "表面、支承或静置仿真未过，查 physics/check.json"
+  ],
+  "review": [
+    "存在独立组件，核对悬空或有意分离",
+    "部分零件缺少完整接点信息",
+    "assembly.disconnected_evidence",
+    "assembly.floating_group",
+    "有游离件、独立落地件或支承异常"
+  ],
+  "physical_tested": false,
+  "inputs": {
+    "model": {
+      "path": "model.mpd",
+      "sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea"
+    }
+  },
+  "template_sha256": "0133c4e4b1c74e896f32bf0a3a884497583450e479fe6b6d0a760c60709f38d9",
+  "model_sha256": "70dc9d264ba2f2cf6f699877e72b7c6a52da24a725a4dc86d16a7611a32f06ea",
+  "model_path": "model.mpd",
+  "mode": "full",
+  "economy": {
+    "parts": 106,
+    "distinct_part_colours": 33,
+    "group_counts": {
+      "root": 106
+    },
+    "plain_rectangular_parts": 0,
+    "protected_instances": 0,
+    "enclosed_review_only": [],
+    "invalid_rotations": [],
+    "merge_candidates": [],
+    "potential_saving": 0,
+    "note": "仅同组、同步骤、同色的常见正放矩形件。封闭件可能承力。先核对接口、贴图、拆装、传动和走线，换件后复检。估算未计入实减。"
+  },
+  "nova": {
+    "passed": true,
+    "codes": {
+      "assembly.disconnected_evidence": 1,
+      "assembly.floating_group": 11,
+      "coverage.collision_review": 1
+    },
+    "complete": true,
+    "occurrence_count": 106,
+    "optimistic_component_count": 36,
+    "confirmed_component_count": 36,
+    "contacts_checked": true,
+    "connection_coverage": {
+      "complete": 102,
+      "partial": 4,
+      "none": 0
+    },
+    "technic": {
+      "rigid_groups": 51,
+      "joints": 23,
+      "gears": 2,
+      "meshes": 0,
+      "frame_parts": 13,
+      "pins_and_axles": 31,
+      "seated": 31,
+      "problems": []
+    },
+    "bounds": {
+      "min": [
+        -109.84520150927057,
+        -217.254375635,
+        -100.0
+      ],
+      "max": [
+        449.6879148620751,
+        109.93247019507511,
+        100.0
+      ]
+    }
+  },
+  "unconfirmed_insertions": 0,
+  "physics": {
+    "passed": false,
+    "failed_stage": "hold",
+    "intersections": 0,
+    "support": {
+      "main": 1,
+      "loose": 30
+    },
+    "hold": false,
+    "held_seconds": 0.02000000000000001,
+    "tolerance_ldu": 0.5,
+    "fixes": []
+  }
+}

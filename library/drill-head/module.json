@@ -1,0 +1,122 @@
+{
+ "name": "Sliding drill head",
+ "category": "drives",
+ "what_it_does": "A drill turns on a carriage that slides down two guide posts. Turning and lowering are separate, so you control both.",
+ "movement": "Turn the handle three times: the drill turns five times. The carriage slides 43 mm",
+ "parts": 95,
+ "part_and_colour_types": 35,
+ "size_mm": {
+  "width": 128,
+  "depth": 63,
+  "height": 138
+ },
+ "groups": [
+  {
+   "name": "guide posts",
+   "parts": 66,
+   "moves": false
+  },
+  {
+   "name": "carriage",
+   "parts": 16,
+   "moves": true
+  },
+  {
+   "name": "drill",
+   "parts": 6,
+   "moves": true
+  },
+  {
+   "name": "handle",
+   "parts": 7,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "3666",
+   "name": "Plate 1 x 6",
+   "position": [
+    -90.0,
+    -89.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3666",
+   "name": "Plate 1 x 6",
+   "position": [
+    -150.0,
+    -89.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3031",
+   "name": "Plate 4 x 4",
+   "position": [
+    -120.0,
+    -105.0,
+    -40.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3666",
+   "name": "Plate 1 x 6",
+   "position": [
+    90.0,
+    -89.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3666",
+   "name": "Plate 1 x 6",
+   "position": [
+    150.0,
+    -89.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3031",
+   "name": "Plate 4 x 4",
+   "position": [
+    120.0,
+    -105.0,
+    -40.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 106,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py drill-head"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

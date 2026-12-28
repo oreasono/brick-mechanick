@@ -1,0 +1,235 @@
+{
+ "name": "Fold-out decks",
+ "category": "doors",
+ "what_it_does": "Two side decks fold down flat, and a platform slides out between them on grooved bricks.",
+ "movement": "Fold each deck 90°, then slide the platform 64 mm",
+ "parts": 152,
+ "part_and_colour_types": 34,
+ "size_mm": {
+  "width": 130,
+  "depth": 280,
+  "height": 68
+ },
+ "groups": [
+  {
+   "name": "vehicle bed",
+   "parts": 27,
+   "moves": false
+  },
+  {
+   "name": "left deck",
+   "parts": 50,
+   "moves": true
+  },
+  {
+   "name": "right deck",
+   "parts": 50,
+   "moves": true
+  },
+  {
+   "name": "sliding platform",
+   "parts": 25,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    -60.0,
+    -25.0,
+    -160.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    -60.0,
+    -25.0,
+    160.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    60.0,
+    -25.0,
+    -160.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    60.0,
+    -25.0,
+    160.0
+   ],
+   "joins": [
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3008",
+   "name": "Brick 1 x 8",
+   "position": [
+    -60.0,
+    -25.0,
+    -330.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3033",
+   "name": "Plate 6 x 10",
+   "position": [
+    -80.0,
+    -33.0,
+    -260.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "92438",
+   "name": "Plate 8 x 16",
+   "position": [
+    -80.0,
+    -33.0,
+    20.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "41539",
+   "name": "Plate 8 x 8",
+   "position": [
+    -80.0,
+    -33.0,
+    260.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3033",
+   "name": "Plate 6 x 10",
+   "position": [
+    60.0,
+    -33.0,
+    -260.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "92438",
+   "name": "Plate 8 x 16",
+   "position": [
+    80.0,
+    -33.0,
+    20.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "41539",
+   "name": "Plate 8 x 8",
+   "position": [
+    80.0,
+    -33.0,
+    260.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -140.0,
+    -81.0,
+    -130.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    -140.0,
+    -81.0,
+    330.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    140.0,
+    -81.0,
+    -130.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3700",
+   "name": "Technic Brick 1 x 2 with Hole",
+   "position": [
+    140.0,
+    -81.0,
+    330.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py fold-out-decks"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

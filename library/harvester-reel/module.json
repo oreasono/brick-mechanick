@@ -1,0 +1,174 @@
+{
+ "name": "Harvester reel",
+ "category": "tools",
+ "what_it_does": "Six long bars turn around one axle and sweep across the full width of the table.",
+ "movement": "Turn the axle: the six bars turn with it",
+ "parts": 74,
+ "part_and_colour_types": 14,
+ "size_mm": {
+  "width": 256,
+  "depth": 72,
+  "height": 62
+ },
+ "groups": [
+  {
+   "name": "table",
+   "parts": 15,
+   "moves": false
+  },
+  {
+   "name": "reel",
+   "parts": 59,
+   "moves": true
+  }
+ ],
+ "fixing_points": [
+  {
+   "part": "2456",
+   "name": "Brick 2 x 6",
+   "position": [
+    0.0,
+    -40.0,
+    80.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "92438",
+   "name": "Plate 8 x 16",
+   "position": [
+    -160.0,
+    -8.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    -160.0,
+    -16.0,
+    80.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3009",
+   "name": "Brick 1 x 6",
+   "position": [
+    -310.0,
+    -64.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "78329",
+   "name": "Plate 1 x 5",
+   "position": [
+    -310.0,
+    -72.0,
+    -10.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    -310.0,
+    -96.0,
+    -20.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "92438",
+   "name": "Plate 8 x 16",
+   "position": [
+    160.0,
+    -8.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "4282",
+   "name": "Plate 2 x 16",
+   "position": [
+    160.0,
+    -16.0,
+    80.0
+   ],
+   "joins": [
+    "stud",
+    "stud_receptacle"
+   ]
+  },
+  {
+   "part": "3009",
+   "name": "Brick 1 x 6",
+   "position": [
+    310.0,
+    -64.0,
+    0.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "78329",
+   "name": "Plate 1 x 5",
+   "position": [
+    310.0,
+    -72.0,
+    -10.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  },
+  {
+   "part": "3701",
+   "name": "Technic Brick 1 x 4 with Holes",
+   "position": [
+    310.0,
+    -96.0,
+    -20.0
+   ],
+   "joins": [
+    "stud"
+   ]
+  }
+ ],
+ "check": {
+  "positions": 36,
+  "result": "nothing to fix",
+  "command": "python3 scripts/check.py harvester-reel"
+ },
+ "author": "oreasono",
+ "licence": "CC BY-SA 4.0",
+ "files": [
+  "model.mpd",
+  "motion.json",
+  "parts.csv",
+  "preview.gif"
+ ]
+}

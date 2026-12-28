@@ -1,0 +1,25 @@
+part,name,colour_id,colour,quantity
+3004,Brick 1 x 2,15,White,4
+3001,Brick 2 x 4,15,White,2
+3001,Brick 2 x 4,72,Dark Bluish Grey,2
+3035,Plate 4 x 8,15,White,2
+3035,Plate 4 x 8,25,Orange,2
+3028,Plate 6 x 12,15,White,3
+3747b,Slope Brick 33 3 x 2 Inverted with Ribs between Studs,15,White,8
+24309,Slope Brick Curved 3 x 2,25,Orange,4
+93606,Slope Brick Curved 4 x 2,15,White,4
+50450,Technic Axle 32,0,Black,1
+3706,Technic Axle 6,0,Black,2
+43093,Technic Axle Pin with Friction,1,Blue,6
+32524,Technic Beam 7,0,Black,6
+32064b,Technic Brick 1 x 2 with Reduced Axlehole,15,White,8
+3701,Technic Brick 1 x 4 with Holes,15,White,20
+3701,Technic Brick 1 x 4 with Holes,72,Dark Bluish Grey,8
+3713,Technic Bush with Two Flanges,14,Yellow,2
+3713,Technic Bush with Two Flanges,71,Light Bluish Grey,4
+4274,Technic Pin 1/2,1,Blue,12
+2780,Technic Pin with Friction and Slots,0,Black,6
+44374,Technic Rotor 3 Blade x 0.5 Liftarm,25,Orange,4
+98138,Tile 1 x 1 Round with Groove,15,White,6
+98138,Tile 1 x 1 Round with Groove,25,Orange,6
+2412b,Tile 1 x 2 Grille with Groove,72,Dark Bluish Grey,4
