@@ -10,7 +10,7 @@ Brick Mechanick ist ein Open-Source-Skill für KI-Agenten. Beschreibe eine Masch
 
 Entworfen und geprüft wird auf deinem eigenen Rechner, ohne Konto und ohne Cloud-Dienst.
 
-![Ein Fixie-Fahrrad: Die Kurbel treibt das Hinterrad an](docs/fixie.gif)
+![Ein Fixie-Fahrrad: Die Kurbel treibt das Hinterrad an](docs/fixie.webp)
 
 *Fixie-Fahrrad, 106 Teile. Eine Kurbelumdrehung dreht das Hinterrad anderthalbmal, vorwärts wie rückwärts.*
 
@@ -61,7 +61,7 @@ Zum Beispiel: „Setz den Boxermotor in dieses Auto und verbinde ihn mit den Hin
 
 Zwei komplette Maschinen zum Öffnen, Ändern und Weiterverwenden. Jede zeigt, wie weit sie ist: geprüft, mit Antrieb, bestellt, gebaut.
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="Fixie, 106 Teile, von Hand bewegt"></a><br>Fixie, 106 Teile, von Hand bewegt | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="Ferngesteuerter Cybertruck, 1.787 Teile, drei Motoren"></a><br>Ferngesteuerter Cybertruck, 1.787 Teile, drei Motoren |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="Fixie, 106 Teile, von Hand bewegt"></a><br>Fixie, 106 Teile, von Hand bewegt | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="Ferngesteuerter Cybertruck, 1.787 Teile, drei Motoren"></a><br>Ferngesteuerter Cybertruck, 1.787 Teile, drei Motoren |
 |:---:|:---:|
 
 **[Entwurfssammlung öffnen (Englisch)](examples/README.md)**

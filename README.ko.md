@@ -10,7 +10,7 @@ Brick Mechanick은 AI 에이전트를 위한 오픈소스 스킬입니다. 만�
 
 설계와 검증은 모두 내 컴퓨터에서 진행됩니다. 계정도 클라우드 서비스도 필요 없습니다.
 
-![고정 기어 자전거: 크랭크를 돌리면 뒷바퀴가 돌아간다](docs/fixie.gif)
+![고정 기어 자전거: 크랭크를 돌리면 뒷바퀴가 돌아간다](docs/fixie.webp)
 
 *고정 기어 자전거, 부품 106개. 크랭크를 한 바퀴 돌리면 뒷바퀴가 한 바퀴 반 돌아갑니다. 반대 방향으로도 돌아갑니다.*
 
@@ -61,7 +61,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 
 완성된 기계 2대입니다. 열어서 바꾸거나 기구를 빌려 쓸 수 있습니다. 기계마다 검사, 전동화, 주문, 조립 가운데 어디까지 왔는지 표시합니다.
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="고정 기어 자전거, 부품 106개, 수동"></a><br>고정 기어 자전거, 부품 106개, 수동 | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="무선 조종 사이버트럭, 부품 1,787개, 모터 3개"></a><br>무선 조종 사이버트럭, 부품 1,787개, 모터 3개 |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="고정 기어 자전거, 부품 106개, 수동"></a><br>고정 기어 자전거, 부품 106개, 수동 | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="무선 조종 사이버트럭, 부품 1,787개, 모터 3개"></a><br>무선 조종 사이버트럭, 부품 1,787개, 모터 3개 |
 |:---:|:---:|
 
 **[설계 사례 열기(영어)](examples/README.md)**

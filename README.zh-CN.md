@@ -10,7 +10,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 设计和验证都在你本地进行，不需要账号和云服务。
 
-![死飞公路车：摇动曲柄，带动后轮](docs/fixie.gif)
+![死飞公路车：摇动曲柄，带动后轮](docs/fixie.webp)
 
 *死飞公路车，106 件。曲柄转一圈，后轮转一圈半，正转倒转都行。*
 
@@ -61,7 +61,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 两款完整的机器，可以打开来改，也可以借用里面的机构。每款都标明进行到哪一步：检查、电路与程序、下单、拼装。
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="死飞公路车，106 件，手动"></a><br>死飞公路车，106 件，手动 | <a href="examples/cybertruck-rc/README.zh-CN.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="遥控电动 Cybertruck，1,787 件，三台电机"></a><br>遥控电动 Cybertruck，1,787 件，三台电机 |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="死飞公路车，106 件，手动"></a><br>死飞公路车，106 件，手动 | <a href="examples/cybertruck-rc/README.zh-CN.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="遥控电动 Cybertruck，1,787 件，三台电机"></a><br>遥控电动 Cybertruck，1,787 件，三台电机 |
 |:---:|:---:|
 
 **[打开设计案例库](examples/README.zh-CN.md)**

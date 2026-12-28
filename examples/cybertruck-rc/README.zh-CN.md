@@ -2,7 +2,7 @@
 
 [设计案例库](../README.zh-CN.md) · [English](README.md)
 
-![行驶、转向、倒车和开门](preview.gif)
+![行驶、转向、倒车和开门](preview.webp)
 
 一辆可以用手柄遥控的 Cybertruck。两台电机各带一个后轮，第三台电机负责前轮转向。四扇车门和尾门可以手动打开，车内有五个座位。
 

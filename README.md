@@ -10,7 +10,7 @@ Brick Mechanick is an open-source skill for AI agents. Describe a machine or sha
 
 Designing and checking both happen on your own machine. No account or cloud service needed.
 
-![A fixed-gear bicycle: turning the crank drives the rear wheel](docs/fixie.gif)
+![A fixed-gear bicycle: turning the crank drives the rear wheel](docs/fixie.webp)
 
 *Fixed-gear bicycle, 106 parts. One turn of the crank turns the rear wheel one and a half times, forwards or backwards.*
 
@@ -61,7 +61,7 @@ Try: "Put the flat-six engine in this car and connect it to the rear wheels."
 
 Two complete machines to open, change or borrow from. Each one shows how far it has got: checked, powered, ordered and built.
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="Fixed-gear bicycle, 106 parts, moved by hand"></a><br>Fixed-gear bicycle, 106 parts, moved by hand | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="Remote-controlled Cybertruck, 1,787 parts, three motors"></a><br>Remote-controlled Cybertruck, 1,787 parts, three motors |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="Fixed-gear bicycle, 106 parts, moved by hand"></a><br>Fixed-gear bicycle, 106 parts, moved by hand | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="Remote-controlled Cybertruck, 1,787 parts, three motors"></a><br>Remote-controlled Cybertruck, 1,787 parts, three motors |
 |:---:|:---:|
 
 **[Open the design cases](examples/README.md)**

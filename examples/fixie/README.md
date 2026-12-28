@@ -1,6 +1,6 @@
 # Fixed-gear bicycle
 
-![Fixed-gear bicycle, right side](images/cover.png)
+![Fixed-gear bicycle, right side](images/cover.webp)
 
 A hand-cranked model with 106 parts, about 224 mm long, 80 mm wide and 131 mm high. A 24-tooth gear drives a 16-tooth gear through a 30-link chain. There is no freewheel, so the pedals and the rear wheel always turn together.
 

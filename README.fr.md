@@ -10,7 +10,7 @@ Brick Mechanick est un skill open source pour agents IA. Décrivez une machine o
 
 La conception et les vérifications se font sur votre ordinateur, sans compte ni service cloud.
 
-![Un vélo à pignon fixe : la manivelle entraîne la roue arrière](docs/fixie.gif)
+![Un vélo à pignon fixe : la manivelle entraîne la roue arrière](docs/fixie.webp)
 
 *Vélo à pignon fixe, 106 pièces. Un tour de manivelle fait faire un tour et demi à la roue arrière, en avant comme en arrière.*
 
@@ -61,7 +61,7 @@ Essayez : « Installe le six cylindres à plat dans cette voiture et relie-le au
 
 Deux machines complètes à ouvrir, à modifier ou dont reprendre les mécanismes. Chacune indique où elle en est : vérifiée, motorisée, commandée, construite.
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="Vélo à pignon fixe, 106 pièces, à la main"></a><br>Vélo à pignon fixe, 106 pièces, à la main | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="Cybertruck télécommandé, 1 787 pièces, trois moteurs"></a><br>Cybertruck télécommandé, 1 787 pièces, trois moteurs |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="Vélo à pignon fixe, 106 pièces, à la main"></a><br>Vélo à pignon fixe, 106 pièces, à la main | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="Cybertruck télécommandé, 1 787 pièces, trois moteurs"></a><br>Cybertruck télécommandé, 1 787 pièces, trois moteurs |
 |:---:|:---:|
 
 **[Ouvrir les exemples (en anglais)](examples/README.md)**

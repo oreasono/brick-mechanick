@@ -10,7 +10,7 @@ Brick Mechanick は、AI エージェント用のオープンソースのスキ�
 
 設計も検証も手元のパソコンで行います。アカウントもクラウドサービスも不要です。
 
-![固定ギアの自転車。クランクを回すと後輪が回る](docs/fixie.gif)
+![固定ギアの自転車。クランクを回すと後輪が回る](docs/fixie.webp)
 
 *固定ギアの自転車、106 パーツ。クランクを 1 回転させると後輪が 1 回転半します。逆回転もできます。*
 
@@ -61,7 +61,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 
 完成した機械が 2 点あります。開いて作り変えることも、機構を借りることもできます。それぞれ、チェック、電動化、注文、組み立てのどこまで進んだかを示しています。
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="固定ギアの自転車、106 パーツ、手動"></a><br>固定ギアの自転車、106 パーツ、手動 | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="リモコン式サイバートラック、1,787 パーツ、モーター 3 個"></a><br>リモコン式サイバートラック、1,787 パーツ、モーター 3 個 |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="固定ギアの自転車、106 パーツ、手動"></a><br>固定ギアの自転車、106 パーツ、手動 | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="リモコン式サイバートラック、1,787 パーツ、モーター 3 個"></a><br>リモコン式サイバートラック、1,787 パーツ、モーター 3 個 |
 |:---:|:---:|
 
 **[設計事例を開く（英語）](examples/README.md)**

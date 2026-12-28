@@ -10,7 +10,7 @@ Brick Mechanick es una skill de código abierto para agentes de IA. Describe una
 
 El diseño y las comprobaciones se hacen en tu propio ordenador, sin cuenta ni servicios en la nube.
 
-![Una bicicleta de piñón fijo: la manivela mueve la rueda trasera](docs/fixie.gif)
+![Una bicicleta de piñón fijo: la manivela mueve la rueda trasera](docs/fixie.webp)
 
 *Bicicleta de piñón fijo, 106 piezas. Con una vuelta de manivela, la rueda trasera da una vuelta y media, hacia delante o hacia atrás.*
 
@@ -61,7 +61,7 @@ Prueba con: «Pon el motor bóxer en este coche y conéctalo a las ruedas traser
 
 Dos máquinas completas para abrir, modificar o aprovechar sus mecanismos. Cada una indica hasta dónde ha llegado: comprobada, motorizada, pedida, montada.
 
-| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.png" width="390" alt="Bicicleta de piñón fijo, 106 piezas, a mano"></a><br>Bicicleta de piñón fijo, 106 piezas, a mano | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.gif" width="390" alt="Cybertruck teledirigido, 1787 piezas, tres motores"></a><br>Cybertruck teledirigido, 1787 piezas, tres motores |
+| <a href="examples/fixie/README.md"><img src="examples/fixie/images/cover.webp" width="390" alt="Bicicleta de piñón fijo, 106 piezas, a mano"></a><br>Bicicleta de piñón fijo, 106 piezas, a mano | <a href="examples/cybertruck-rc/README.md"><img src="examples/cybertruck-rc/preview.webp" width="390" alt="Cybertruck teledirigido, 1787 piezas, tres motores"></a><br>Cybertruck teledirigido, 1787 piezas, tres motores |
 |:---:|:---:|
 
 **[Abrir los casos de diseño (en inglés)](examples/README.md)**

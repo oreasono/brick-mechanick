@@ -2,7 +2,7 @@
 
 [Design cases](../README.md) · [简体中文](README.zh-CN.md)
 
-![Driving, steering, reversing and opening the doors](preview.gif)
+![Driving, steering, reversing and opening the doors](preview.webp)
 
 A Cybertruck you drive with a handheld remote. Two motors turn the rear wheels, one each, and a third motor steers the front wheels. The four doors and the tailgate open by hand, and there are five seats inside.
 
