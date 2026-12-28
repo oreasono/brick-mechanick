@@ -12,7 +12,7 @@
 
 It needs `git`, `curl` and `tar`. The tools take about 1.7 GB on disk with every option.
 
-- **macOS and Linux:** run it as it is. On a bare Linux, such as a cloud machine, `--video` also needs a few system libraries. Setup prints the command.
+- **macOS and Linux:** run it as it is. On a bare Linux, such as a cloud machine, `--video` and `--render` also need a few system libraries. Setup prints the command.
 - **Windows:** run it inside [WSL2](https://learn.microsoft.com/windows/wsl/install), and keep the repository in the Linux file system.
 - **You already have LDraw:** set `LDRAW_DIR` to its folder (the one with `parts/` in it) before running setup. It is linked, not copied.
 - **Tools somewhere else:** set `BRICK_TOOLS` to that folder, both for setup and for the scripts.
@@ -27,7 +27,7 @@ Without the tools you still have:
 |---|---|
 | `brick.py`: build and read models, parts list, reuse the library | `part.py`, `viewer.py`: need the part library |
 | `check.py`: basic check (positions, duplicates, movement file) | `check.py`: assembly, motion, collisions, standing |
-| `power.py`, `drive.py`, `stl.py`, `order.py` | `hub.py`: needs `--hub` |
+| `power.py`, `drive.py`, `stl.py`, `order.py` | `hub.py`: needs `--hub`. `render.py`: needs `--render` |
 
 Then stay close to the library: take whole modules and joints whose positions are known to work, and use the table in [parts-and-joints.md](parts-and-joints.md). Tell the user which checks did not run, and give them the command to run on their own computer:
 

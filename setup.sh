@@ -37,7 +37,7 @@ report() {
   line "collision and standing checks (ldraw-mujoco)" "$tools/python/bin/ldraw-mujoco" need
   line "hub program checks (Pybricks), optional: ./setup.sh --hub" "$tools/python/bin/mpy-cross-v6" optional
   line "pictures and video (Playwright), optional: ./setup.sh --video" "$tools/python/browser-started" optional
-  line "ray-traced pictures (Mitsuba 3), optional: ./setup.sh --render" "$tools/python/lib/python3.12/site-packages/mitsuba" optional
+  line "ray-traced pictures (Mitsuba 3), optional: ./setup.sh --render" "$tools/python/renderer-started" optional
   return $ok
 }
 if [ -n "$check" ]; then report; exit $?; fi
@@ -94,7 +94,17 @@ install() { "$uv" pip install -q --python "$tools/python/bin/python" "$@"; }
 echo "Installing Python packages"
 install "$mujoco" pyldraw3==1.7.0 jsonschema==4.26.0 pillow==12.1.0
 [ -z "$hub" ] || install pybricks==4.1.1 pybricksdev==2.3.2 mpy-cross-v6==1.1.2
-[ -z "$render" ] || install mitsuba==3.10.0 imageio-ffmpeg
+if [ -n "$render" ]; then
+  install mitsuba==3.10.0 imageio-ffmpeg
+  rm -f "$tools/python/renderer-started"
+  if "$tools/python/bin/python" -B -c "import sys; sys.path.insert(0, sys.argv[1]); import render; render.load_mitsuba()" "$root/scripts" 2>/dev/null; then
+    touch "$tools/python/renderer-started"
+  else
+    echo "The ray tracer did not start. On Linux it needs a system library, which an administrator installs:"
+    echo "  sudo apt-get install -y libatomic1"
+    echo "Then run ./setup.sh --render again. Everything else works without it."
+  fi
+fi
 if [ -n "$video" ]; then
   install playwright imageio-ffmpeg
   # Google Chrome is used when it is there. Otherwise Playwright brings its own browser.

@@ -11,7 +11,7 @@ sys.path.insert(0, str(REPO / "scripts"))
 import brick  # noqa: E402
 
 
-@unittest.skipUnless(list((brick.TOOLS / "python").glob("lib/python*/site-packages/mitsuba")), "needs ./setup.sh --render")
+@unittest.skipUnless((brick.TOOLS / "python/renderer-started").exists(), "needs ./setup.sh --render")
 class TestRender(unittest.TestCase):
     def test_picture(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -42,8 +42,18 @@ def quietly():
         os.close(loud)
 
 
+def load_mitsuba():
+    """Mitsuba, numpy and the first way of rendering that really works here."""
+    with quietly():
+        try:
+            import numpy as np
+            import mitsuba as mi
+        except Exception as e:                      # without a system library it fails with a NameError
+            raise ImportError("Mitsuba does not start") from e
+        return mi, np, choose(mi)
+
+
 def choose(mi):
-    """The first way of rendering that really works here."""
     ready = set(mi.variants())
     for name in ("metal_ad_rgb", "cuda_ad_rgb", "llvm_ad_rgb", "scalar_rgb"):
         if name in ready:
@@ -54,7 +64,7 @@ def choose(mi):
                 return name
             except Exception:
                 continue
-    return None
+    raise ImportError("no way of rendering works")
 
 
 def linear(colour):
@@ -176,12 +186,10 @@ def main():
         sys.exit("The renderer needs the LDraw part library. Run ./setup.sh first")
     python = brick.TOOLS / "python/bin/python"
     try:
-        import numpy as np
-        with quietly():
-            import mitsuba as mi
+        mi, np, way = load_mitsuba()
     except ImportError:
         if not python.exists() or Path(sys.prefix).resolve() == (brick.TOOLS / "python").resolve():
-            sys.exit("Ray-traced pictures need ./setup.sh --render")
+            sys.exit("Ray-traced pictures need ./setup.sh --render. It also says what is missing")
         return subprocess.run([str(python), str(Path(__file__).resolve()), *sys.argv[1:]]).returncode
     source = brick.source_folder(a.model)
     folder = a.out or (source if source.is_dir() else source.parent)
@@ -191,10 +199,6 @@ def main():
         sys.exit(f"No group named {', '.join(wrong)}. Groups: {', '.join(model.groups)}")
     if a.video and not model.motion:
         sys.exit("Nothing moves in this model, so there is no video to make")
-    with quietly():
-        way = choose(mi)
-    if not way:
-        sys.exit("Mitsuba cannot render on this computer")
     device = {"metal_ad_rgb": "graphics chip (Metal)", "cuda_ad_rgb": "graphics card (CUDA)"}.get(way, "processor")
     width, height = a.size or ((1280, 720) if a.video else (1600, 1200))
     start = time.time()
