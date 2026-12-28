@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Rocking axles](preview.gif)
+![Rocking axles](preview.webp)
 
 Two wide axles tip left and right on their own, so all four wheels stay on rough ground.
 

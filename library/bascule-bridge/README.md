@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Opening bridge](preview.gif)
+![Opening bridge](preview.webp)
 
 One leaf of a drawbridge. A sliding pin locks it shut, and a 3:1 gear pair raises it.
 

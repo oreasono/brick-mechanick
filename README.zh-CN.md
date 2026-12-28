@@ -47,9 +47,9 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 不用每次都从零开始。机构库里有 31 个机构，Agent 可以直接装进设计里，也可以拆开来改。每个机构都带可编辑的模型、动作数据、固定点和零件表。
 
-| <a href="library/flat-six-engine/README.zh-CN.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="水平对置六缸发动机"></a><br>水平对置六缸发动机 | <a href="library/pantograph/README.zh-CN.md"><img src="library/pantograph/preview.gif" width="260" alt="折叠受电弓"></a><br>折叠受电弓 | <a href="library/walking-leg/README.zh-CN.md"><img src="library/walking-leg/preview.gif" width="260" alt="行走腿"></a><br>行走腿 |
+| <a href="library/flat-six-engine/README.zh-CN.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="水平对置六缸发动机"></a><br>水平对置六缸发动机 | <a href="library/pantograph/README.zh-CN.md"><img src="library/pantograph/preview.webp" width="260" alt="折叠受电弓"></a><br>折叠受电弓 | <a href="library/walking-leg/README.zh-CN.md"><img src="library/walking-leg/preview.webp" width="260" alt="行走腿"></a><br>行走腿 |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.zh-CN.md"><img src="library/gripper/preview.gif" width="260" alt="双指夹爪"></a><br>双指夹爪 | <a href="library/motor-steering/README.zh-CN.md"><img src="library/motor-steering/preview.gif" width="260" alt="电机转向桥"></a><br>电机转向桥 | <a href="library/crawler-track/README.zh-CN.md"><img src="library/crawler-track/preview.gif" width="260" alt="履带"></a><br>履带 |
+| <a href="library/gripper/README.zh-CN.md"><img src="library/gripper/preview.webp" width="260" alt="双指夹爪"></a><br>双指夹爪 | <a href="library/motor-steering/README.zh-CN.md"><img src="library/motor-steering/preview.webp" width="260" alt="电机转向桥"></a><br>电机转向桥 | <a href="library/crawler-track/README.zh-CN.md"><img src="library/crawler-track/preview.webp" width="260" alt="履带"></a><br>履带 |
 
 **[查看全部 31 个机构](library/README.zh-CN.md)**
 

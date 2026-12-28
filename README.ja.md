@@ -47,9 +47,9 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 
 毎回ゼロから始める必要はありません。ライブラリには 31 の機構があり、エージェントがそのまま設計に組み込むことも、分解して作り変えることもできます。どの機構にも、編集できるモデル、動きのデータ、固定する位置、パーツリストが付いています。
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="水平対向 6 気筒エンジン"></a><br>水平対向 6 気筒エンジン | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="折りたたみパンタグラフ"></a><br>折りたたみパンタグラフ | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="歩く脚"></a><br>歩く脚 |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="水平対向 6 気筒エンジン"></a><br>水平対向 6 気筒エンジン | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="折りたたみパンタグラフ"></a><br>折りたたみパンタグラフ | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="歩く脚"></a><br>歩く脚 |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="2 本指グリッパー"></a><br>2 本指グリッパー | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="モーター式ステアリング"></a><br>モーター式ステアリング | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="履帯"></a><br>履帯 |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="2 本指グリッパー"></a><br>2 本指グリッパー | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="モーター式ステアリング"></a><br>モーター式ステアリング | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="履帯"></a><br>履帯 |
 
 **[31 の機構をすべて見る（英語）](library/README.md)**
 

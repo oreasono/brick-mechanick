@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![鸥翼门](preview.gif)
+![鸥翼门](preview.webp)
 
 两扇门绕车顶的纵向轴向上翻开。
 

@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Flat-six engine](preview.gif)
+![Flat-six engine](preview.webp)
 
 Three cranks, set 120° apart, push six pistons in opposite pairs. A shaft below keeps the three cranks in step.
 

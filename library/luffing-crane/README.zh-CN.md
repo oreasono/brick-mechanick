@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![俯仰吊臂](preview.gif)
+![俯仰吊臂](preview.webp)
 
 吊臂可以回转和俯仰，吊具在任何角度都竖直下垂。
 

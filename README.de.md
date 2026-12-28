@@ -47,9 +47,9 @@ Maschinen mit Handkurbel überspringen den Schritt „Antreiben“. Die Teilelis
 
 Du musst nicht bei null anfangen. Die Bibliothek enthält 31 Mechanismen, die dein Agent direkt in einen Entwurf einsetzen oder zerlegen und ändern kann. Zu jedem gehören ein bearbeitbares Modell, der Bewegungsablauf, die Befestigungspunkte und eine Teileliste.
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="Sechszylinder-Boxermotor"></a><br>Sechszylinder-Boxermotor | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="Faltbarer Stromabnehmer"></a><br>Faltbarer Stromabnehmer | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="Laufbein"></a><br>Laufbein |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Sechszylinder-Boxermotor"></a><br>Sechszylinder-Boxermotor | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Faltbarer Stromabnehmer"></a><br>Faltbarer Stromabnehmer | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Laufbein"></a><br>Laufbein |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="Zweifinger-Greifer"></a><br>Zweifinger-Greifer | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="Motorlenkung"></a><br>Motorlenkung | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="Raupenkette"></a><br>Raupenkette |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="Zweifinger-Greifer"></a><br>Zweifinger-Greifer | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="Motorlenkung"></a><br>Motorlenkung | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="Raupenkette"></a><br>Raupenkette |
 
 **[Alle 31 Mechanismen ansehen (Englisch)](library/README.md)**
 

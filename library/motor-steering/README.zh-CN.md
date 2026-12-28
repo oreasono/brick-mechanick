@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![电机转向桥](preview.gif)
+![电机转向桥](preview.webp)
 
 一台电机通过一对锥齿轮和一根横拉杆带动两个前轮转向，前轮仍可自由滚动。
 

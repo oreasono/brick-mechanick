@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![履带](preview.gif)
+![履带](preview.webp)
 
 70 节履带链板围成一圈，两端是 40 齿轮。
 

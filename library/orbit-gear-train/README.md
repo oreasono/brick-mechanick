@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Orbiting gear train](preview.gif)
+![Orbiting gear train](preview.webp)
 
 An arm carries three gears around a fixed 40-tooth gear, so one slow push gives a slow orbit and a fast spin at the same time.
 

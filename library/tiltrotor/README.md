@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Tiltrotor](preview.gif)
+![Tiltrotor](preview.webp)
 
 Two rotors tilt together on one long shaft, from facing forward to facing up. Each rotor spins on its own axle.
 

@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![链条传动](preview.gif)
+![链条传动](preview.webp)
 
 24 齿轮通过 30 节链条带动 16 齿轮，正转反转都可以。
 

@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Bucket wheel](preview.gif)
+![Bucket wheel](preview.webp)
 
 Eight buckets turn at the end of a braced boom that moves up and down.
 

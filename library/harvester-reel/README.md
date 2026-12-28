@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Harvester reel](preview.gif)
+![Harvester reel](preview.webp)
 
 Six long bars turn around one axle and sweep across the full width of the table.
 

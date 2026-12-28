@@ -47,9 +47,9 @@ Hand-cranked machines skip the power step. The parts list uses standard part num
 
 You don't have to start from nothing. The library holds 31 mechanisms that your agent can drop straight into a design, or take apart and change. Each one has an editable model, its movement, its fixing points and a parts list.
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="Flat-six engine"></a><br>Flat-six engine | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="Folding pantograph"></a><br>Folding pantograph | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="Walking leg"></a><br>Walking leg |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Flat-six engine"></a><br>Flat-six engine | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Folding pantograph"></a><br>Folding pantograph | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Walking leg"></a><br>Walking leg |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="Two-finger gripper"></a><br>Two-finger gripper | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="Motor-driven steering"></a><br>Motor-driven steering | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="Crawler track"></a><br>Crawler track |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="Two-finger gripper"></a><br>Two-finger gripper | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="Motor-driven steering"></a><br>Motor-driven steering | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="Crawler track"></a><br>Crawler track |
 
 **[See all 31 mechanisms](library/README.md)**
 

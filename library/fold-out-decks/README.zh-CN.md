@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![折叠甲板](preview.gif)
+![折叠甲板](preview.webp)
 
 左右两块甲板放平后，中间的平台沿带槽砖抽出。
 

@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![起竖托架](preview.gif)
+![起竖托架](preview.webp)
 
 长托架从平放转到竖直，再由四只小臂合拢抱住物体。
 

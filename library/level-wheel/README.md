@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Level-basket wheel](preview.gif)
+![Level-basket wheel](preview.webp)
 
 A four-spoke wheel carries four hanging baskets that stay upright. Each tray can tip to roll a ball out.
 

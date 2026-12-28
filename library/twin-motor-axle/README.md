@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Two-motor rear axle](preview.gif)
+![Two-motor rear axle](preview.webp)
 
 A hub with two built-in motors drives each rear wheel on its own shaft. It can run one side faster in a turn, so it needs no differential.
 

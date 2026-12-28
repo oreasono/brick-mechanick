@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Tunnel cutterhead](preview.gif)
+![Tunnel cutterhead](preview.webp)
 
 A large six-spoke wheel turns on its own shaft while its frame slides forward on four guide rods. A second arm turns behind it.
 

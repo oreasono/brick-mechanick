@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Geared hatch](preview.gif)
+![Geared hatch](preview.webp)
 
 A knob closes or opens a ramp through a 3:1 gear pair.
 

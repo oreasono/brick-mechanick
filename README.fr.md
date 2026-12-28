@@ -47,9 +47,9 @@ Les machines à manivelle sautent l'étape de motorisation. La liste utilise des
 
 Inutile de partir de zéro. La bibliothèque contient 31 mécanismes que votre agent peut intégrer tels quels, ou démonter et modifier. Chacun est fourni avec un modèle modifiable, son mouvement, ses points de fixation et la liste des pièces.
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="Moteur six cylindres à plat"></a><br>Moteur six cylindres à plat | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="Pantographe repliable"></a><br>Pantographe repliable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="Jambe marcheuse"></a><br>Jambe marcheuse |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Moteur six cylindres à plat"></a><br>Moteur six cylindres à plat | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Pantographe repliable"></a><br>Pantographe repliable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Jambe marcheuse"></a><br>Jambe marcheuse |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="Pince à deux doigts"></a><br>Pince à deux doigts | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="Direction motorisée"></a><br>Direction motorisée | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="Chenille"></a><br>Chenille |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="Pince à deux doigts"></a><br>Pince à deux doigts | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="Direction motorisée"></a><br>Direction motorisée | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="Chenille"></a><br>Chenille |
 
 **[Voir les 31 mécanismes (en anglais)](library/README.md)**
 

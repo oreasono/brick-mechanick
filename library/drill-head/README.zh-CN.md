@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![升降钻头](preview.gif)
+![升降钻头](preview.webp)
 
 钻头装在滑座上，沿两根导柱下降。旋转和下压分开控制。
 

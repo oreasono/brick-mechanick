@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Two-finger gripper](preview.gif)
+![Two-finger gripper](preview.webp)
 
 Two equal gears make both fingers open and close together.
 

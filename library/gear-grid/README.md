@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Nine-gear grid](preview.gif)
+![Nine-gear grid](preview.webp)
 
 Nine 40-tooth gears in a three-by-three grid. Turn one and all nine turn, each against its neighbours.
 

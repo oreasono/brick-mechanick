@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Walking leg](preview.gif)
+![Walking leg](preview.webp)
 
 One leg with a hip, a knee and an ankle. The foot stays flat while it lifts, swings and lands.
 

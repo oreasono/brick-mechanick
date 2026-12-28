@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![平行举升臂](preview.gif)
+![平行举升臂](preview.webp)
 
 上下两组等长臂抬起横梁，全程保持水平。
 

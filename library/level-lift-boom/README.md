@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Level-lift boom](preview.gif)
+![Level-lift boom](preview.webp)
 
 Two arms of equal length lift a crossbar and keep it level all the way.
 

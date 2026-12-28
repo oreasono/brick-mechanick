@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![公转齿轮组](preview.gif)
+![公转齿轮组](preview.webp)
 
 转臂带着三枚齿轮绕固定的 40 齿轮公转，推一下就同时得到慢速公转和快速自转。
 

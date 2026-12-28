@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Tilt-up cradle](preview.gif)
+![Tilt-up cradle](preview.webp)
 
 A long cradle tips from flat to upright, then four small arms close around the load.
 

@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![摆动车桥](preview.gif)
+![摆动车桥](preview.webp)
 
 两根宽车桥各自左右摆动，让四只轮子都贴住不平的地面。
 

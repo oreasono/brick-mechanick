@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![折叠受电弓](preview.gif)
+![折叠受电弓](preview.webp)
 
 四组臂可以压平，也可以撑成菱形，顶板始终水平。
 

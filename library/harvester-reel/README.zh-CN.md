@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![拨禾轮](preview.gif)
+![拨禾轮](preview.webp)
 
 六根长拨杆绕一根轴转动，扫过整个割台。
 

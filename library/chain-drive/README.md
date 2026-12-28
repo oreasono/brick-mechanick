@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Chain drive](preview.gif)
+![Chain drive](preview.webp)
 
 A 24-tooth gear drives a 16-tooth gear through 30 chain links. It works in both directions.
 

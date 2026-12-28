@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![齿轮舱门](preview.gif)
+![齿轮舱门](preview.webp)
 
 旋钮通过 3 比 1 的齿轮开合一块坡道门。
 

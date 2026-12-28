@@ -47,9 +47,9 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 
 매번 처음부터 시작할 필요가 없습니다. 라이브러리에는 기구 31개가 있어, 에이전트가 설계에 바로 넣거나 분해해서 바꿀 수 있습니다. 기구마다 편집할 수 있는 모델, 동작 데이터, 고정 위치, 부품 목록이 들어 있습니다.
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="수평 대향 6기통 엔진"></a><br>수평 대향 6기통 엔진 | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="접이식 팬터그래프"></a><br>접이식 팬터그래프 | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="걷는 다리"></a><br>걷는 다리 |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="수평 대향 6기통 엔진"></a><br>수평 대향 6기통 엔진 | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="접이식 팬터그래프"></a><br>접이식 팬터그래프 | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="걷는 다리"></a><br>걷는 다리 |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="두 손가락 그리퍼"></a><br>두 손가락 그리퍼 | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="모터 조향 장치"></a><br>모터 조향 장치 | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="무한궤도"></a><br>무한궤도 |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="두 손가락 그리퍼"></a><br>두 손가락 그리퍼 | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="모터 조향 장치"></a><br>모터 조향 장치 | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="무한궤도"></a><br>무한궤도 |
 
 **[기구 31개 모두 보기(영어)](library/README.md)**
 

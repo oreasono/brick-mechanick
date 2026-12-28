@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![三星爬楼轮](preview.gif)
+![三星爬楼轮](preview.webp)
 
 每组星架装三只小轮。前轮顶到台阶时，整个星架翻过去，下一只轮子落到台阶上。
 

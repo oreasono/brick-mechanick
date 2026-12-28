@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![风机机头](preview.gif)
+![风机机头](preview.webp)
 
 三叶风轮装在可以回转的机头上，用来对准风向。
 

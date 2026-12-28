@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Luffing crane](preview.gif)
+![Luffing crane](preview.webp)
 
 A crane that swings around and raises its boom. The hook frame hangs straight down at every angle.
 

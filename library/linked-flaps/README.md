@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Linked flaps](preview.gif)
+![Linked flaps](preview.webp)
 
 A front flap and a high rear flap tilt together through two sets of cranks and rods.
 

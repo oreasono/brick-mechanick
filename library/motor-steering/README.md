@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Motor-driven steering](preview.gif)
+![Motor-driven steering](preview.webp)
 
 One motor steers both front wheels through a bevel gear pair and a tie rod. The wheels still roll freely.
 

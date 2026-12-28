@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Four-post lift](preview.gif)
+![Four-post lift](preview.webp)
 
 Four small gears climb racks inside four posts and raise two long rails.
 

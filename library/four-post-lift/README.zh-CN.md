@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![四柱举升机](preview.gif)
+![四柱举升机](preview.webp)
 
 四枚小齿轮沿四根立柱里的齿条爬升，抬起两条长轨。
 

@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![水平吊篮轮](preview.gif)
+![水平吊篮轮](preview.webp)
 
 四辐转轮挂着四只吊篮，转动时吊篮保持竖直。每只托盘都能倾斜，让球滚出。
 

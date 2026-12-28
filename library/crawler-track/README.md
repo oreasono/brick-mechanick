@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Crawler track](preview.gif)
+![Crawler track](preview.webp)
 
 A closed loop of 70 track links around 40-tooth wheels at both ends.
 

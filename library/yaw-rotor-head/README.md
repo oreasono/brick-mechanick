@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Wind turbine head](preview.gif)
+![Wind turbine head](preview.webp)
 
 A three-blade rotor turns on a head that swivels to face the wind.
 

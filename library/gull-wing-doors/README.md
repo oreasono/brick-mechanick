@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Gull-wing doors](preview.gif)
+![Gull-wing doors](preview.webp)
 
 Two doors hinge on axles along the roof and lift up and out.
 

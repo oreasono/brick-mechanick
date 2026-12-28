@@ -47,9 +47,9 @@ Las máquinas de manivela se saltan el paso del motor. La lista usa referencias 
 
 No hace falta empezar de cero. La biblioteca tiene 31 mecanismos que tu agente puede incorporar tal cual, o desmontar y modificar. Cada uno incluye un modelo editable, su movimiento, sus puntos de fijación y la lista de piezas.
 
-| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.gif" width="260" alt="Motor bóxer de seis cilindros"></a><br>Motor bóxer de seis cilindros | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.gif" width="260" alt="Pantógrafo plegable"></a><br>Pantógrafo plegable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.gif" width="260" alt="Pata caminante"></a><br>Pata caminante |
+| <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Motor bóxer de seis cilindros"></a><br>Motor bóxer de seis cilindros | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Pantógrafo plegable"></a><br>Pantógrafo plegable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Pata caminante"></a><br>Pata caminante |
 |:---:|:---:|:---:|
-| <a href="library/gripper/README.md"><img src="library/gripper/preview.gif" width="260" alt="Pinza de dos dedos"></a><br>Pinza de dos dedos | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.gif" width="260" alt="Dirección motorizada"></a><br>Dirección motorizada | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.gif" width="260" alt="Oruga"></a><br>Oruga |
+| <a href="library/gripper/README.md"><img src="library/gripper/preview.webp" width="260" alt="Pinza de dos dedos"></a><br>Pinza de dos dedos | <a href="library/motor-steering/README.md"><img src="library/motor-steering/preview.webp" width="260" alt="Dirección motorizada"></a><br>Dirección motorizada | <a href="library/crawler-track/README.md"><img src="library/crawler-track/preview.webp" width="260" alt="Oruga"></a><br>Oruga |
 
 **[Ver los 31 mecanismos (en inglés)](library/README.md)**
 

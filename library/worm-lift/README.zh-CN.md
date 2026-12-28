@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![电机蜗杆举升](preview.gif)
+![电机蜗杆举升](preview.webp)
 
 电机经一对齿轮带动蜗杆，蜗杆再推动翻斗，慢而有力。
 

@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Sliding drill head](preview.gif)
+![Sliding drill head](preview.webp)
 
 A drill turns on a carriage that slides down two guide posts. Turning and lowering are separate, so you control both.
 

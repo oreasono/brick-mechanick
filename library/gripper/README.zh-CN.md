@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![双指夹爪](preview.gif)
+![双指夹爪](preview.webp)
 
 两枚相同的齿轮让两根夹指同步开合。
 

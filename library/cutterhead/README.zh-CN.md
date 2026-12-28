@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![盾构刀盘](preview.gif)
+![盾构刀盘](preview.webp)
 
 六辐大刀盘绕自身轴转动，推进框同时沿四根导杆前移。后方另有一只可转的拼装臂。
 

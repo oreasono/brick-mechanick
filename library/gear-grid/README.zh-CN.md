@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![九轮齿轮阵](preview.gif)
+![九轮齿轮阵](preview.webp)
 
 九枚 40 齿轮排成三行三列。转动一枚，九枚同时转，相邻的方向相反。
 

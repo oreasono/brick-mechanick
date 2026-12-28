@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![行走腿](preview.gif)
+![行走腿](preview.webp)
 
 一条腿带髋、膝、踝三处关节。抬脚、前摆和落地时，脚掌始终放平。
 

@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![斗轮](preview.gif)
+![斗轮](preview.webp)
 
 八只料斗装在带斜撑的长臂末端，长臂可以升降。
 

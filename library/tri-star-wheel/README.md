@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Stair-climbing wheels](preview.gif)
+![Stair-climbing wheels](preview.webp)
 
 Three small wheels sit on each star. When one meets a step, the star rolls over and the next wheel lands on top.
 

@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Fold-out decks](preview.gif)
+![Fold-out decks](preview.webp)
 
 Two side decks fold down flat, and a platform slides out between them on grooved bricks.
 

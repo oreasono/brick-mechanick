@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![取样臂](preview.gif)
+![取样臂](preview.webp)
 
 带肩、肘、腕三处关节的机械臂，末端是双指夹爪。
 

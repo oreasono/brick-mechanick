@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![齿条爬升台](preview.gif)
+![齿条爬升台](preview.webp)
 
 平台沿塔边的竖直齿条上下爬升。
 

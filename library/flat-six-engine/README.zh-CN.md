@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![水平对置六缸发动机](preview.gif)
+![水平对置六缸发动机](preview.webp)
 
 三组曲柄互错 120°，带动六个活塞成对往复。下方一根通轴让三组曲柄保持同步。
 

@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Sampling arm](preview.gif)
+![Sampling arm](preview.webp)
 
 A shoulder, an elbow and a wrist reach forward, with the two-finger gripper at the end.
 

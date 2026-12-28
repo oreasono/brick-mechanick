@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![双电机后桥](preview.gif)
+![双电机后桥](preview.webp)
 
 主机内置两台电机，各用一根半轴直接驱动一个后轮。转弯时可以让一侧转得更快，不需要差速器。
 

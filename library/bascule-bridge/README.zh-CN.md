@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![开合桥](preview.gif)
+![开合桥](preview.webp)
 
 开合桥的一侧桥叶。锁销滑入时锁住桥面，3 比 1 的齿轮把桥抬起。
 

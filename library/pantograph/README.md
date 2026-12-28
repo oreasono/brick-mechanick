@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Folding pantograph](preview.gif)
+![Folding pantograph](preview.webp)
 
 Four pairs of arms fold flat and open into a diamond, keeping the top plate level.
 

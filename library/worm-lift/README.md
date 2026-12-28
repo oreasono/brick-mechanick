@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Motor-driven worm lift](preview.gif)
+![Motor-driven worm lift](preview.webp)
 
 A motor turns a worm through a pair of gears, and the worm tips a dump-truck bed slowly and with a lot of force.
 

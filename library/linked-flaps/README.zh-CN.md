@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![联动翼面](preview.gif)
+![联动翼面](preview.webp)
 
 前翼和高处的尾翼通过两组曲柄连杆同步翻转。
 

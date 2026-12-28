@@ -2,7 +2,7 @@
 
 [机构库](../README.zh-CN.md) · [English](README.md)
 
-![倾转旋翼](preview.gif)
+![倾转旋翼](preview.webp)
 
 两只旋翼装在同一根长轴上，从朝前一起翻到朝上。每只旋翼各有自己的转轴。
 

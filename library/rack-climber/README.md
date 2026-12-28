@@ -2,7 +2,7 @@
 
 [Mechanism library](../README.md) · [简体中文](README.zh-CN.md)
 
-![Rack climber](preview.gif)
+![Rack climber](preview.webp)
 
 A platform climbs a vertical rack beside a tower.
 
