@@ -91,6 +91,17 @@ class TestFiles(unittest.TestCase):
         with self.assertRaises(ValueError):
             order.catalogue(pages[:1])
 
+    def test_reuse_keeps_exact_colours_and_quantities(self):
+        old = {("3001", 1): 4, ("3002", 4): 2}
+        new = {("3001", 1): 3, ("3002", 1): 2}
+        self.assertEqual(order.inventory_delta(old, new),
+                         {"reuse_max": {("3001", 1): 3}, "additional": {("3002", 1): 2},
+                          "unused": {("3001", 1): 1, ("3002", 4): 2}})
+        self.assertEqual(order.inventory_delta({}, new)["additional"], new)
+        for n in (-1, True, 0.5):
+            with self.assertRaises(ValueError):
+                order.inventory_delta(old, {("3001", 1): n})
+
     def test_coverage_counts_pieces_and_design_numbers(self):
         # Two catalogue numbers for one design alias, with several colours and quantities.
         stock = order.catalogue([{"total": 2, "parts": [

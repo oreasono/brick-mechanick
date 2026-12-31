@@ -42,6 +42,10 @@ Only catalogue numbers and the aliases supplied by the catalogue count. Check ot
 
 After swapping a part, run the full check again. Another part is a design change.
 
+### Reuse parts from an earlier build
+
+When dismantling an earlier build, call `order.inventory_delta(old.bom(), new.bom())` on the two models. It returns three quantity maps keyed by exact part number and colour. `reuse_max` counts pieces available from the old build, `additional` counts pieces still needed, and `unused` counts pieces left over. Use this for standard parts. Check any custom prints separately. The comparison runs offline and always respects the original colours.
+
 ## Place the order
 
 1. Give the user the model, `order.csv` and the STL files. If you are connected to UniMake and the user agrees, upload them there.

@@ -121,6 +121,14 @@ def compare(bom, names, printed=()):
     return rows
 
 
+def inventory_delta(previous, revised):
+    """Count reusable, additional and leftover pieces by exact part number and colour."""
+    old, new = Counter(previous), Counter(revised)
+    if any(type(n) is not int or n < 0 for counts in (old, new) for n in counts.values()):
+        raise ValueError("Part quantities must be non-negative integers")
+    return {"reuse_max": old & new, "additional": new - old, "unused": old - new}
+
+
 def coverage(rows):
     """Count original design numbers once, even with multiple colours or factory aliases."""
     listed, numbers = set(), set()

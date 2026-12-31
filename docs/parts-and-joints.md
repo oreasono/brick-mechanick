@@ -23,7 +23,7 @@ A brick or plate has its origin in the middle of its top, under the studs. To pu
 
 ## A complete example
 
-A crank lifts an arm through a pair of gears. 22 parts, and it passes every check. Save it as `work/barrier/design.py` and run it.
+A crank lifts an arm through a pair of gears using 22 parts. Save it as `work/barrier/design.py` and run it. Check the movement and run `--stand` separately. If the frame shifts under gravity, review the support points and the standing report.
 
 For a project outside the checkout, omit the `sys.path.insert` line. From the repository root, run `PYTHONPATH="$PWD/scripts" python3 "$project/design.py"` with `project` set to the project folder. Then use `python3 scripts/check.py "$project"`. This keeps the project and its outputs in their own folder.
 
