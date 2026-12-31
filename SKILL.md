@@ -34,7 +34,7 @@ If downloads or installing are not possible, as in some web apps, keep going. `s
 4. **Build the hardest moving part first, on its own.** Get it through `check.py --quick` before adding a frame around it, and the frame before any covers.
 5. **Check, fix, repeat.** Run the full check without `--quick` after the last change, and once with `--stand` to see that the machine stays put on a floor. Look at the pictures too, at both ends of the movement: a check cannot tell you that it looks wrong.
 6. **Motor and control**, only if wanted: [docs/power-and-control.md](docs/power-and-control.md).
-7. **Hand over.** Viewer first, then what the user asked for: [docs/presenting.md](docs/presenting.md). Ordering is in [docs/ordering.md](docs/ordering.md).
+7. **Hand over.** Start with the viewer and follow [docs/presenting.md](docs/presenting.md). For availability, read [docs/ordering.md](docs/ordering.md). Use `order.py --ignore-colour` for part numbers alone. Keep the full colour list for the supplier.
 
 ## Commands
 
@@ -65,7 +65,7 @@ Each script explains itself with `--help` or in its first lines. Before your fir
 - **Do not hide a problem to pass a check.** `separates` and `accept` are for joints that open on purpose and overlaps that are right, each with the true reason.
 - **Say what is known and how.** "No collisions at 36 positions" is a result. "Strong", "smooth" and "the motor will lift it" need a real build. Report failed and skipped checks as they are.
 - **Show only what the design does.** Pictures and video come from the checked model. No added movement, light or sound that it does not have.
-- **Work in `work/`.** Leave `library/` and `examples/` alone unless the user wants to change this repository.
+- **Separate projects from tools.** Use `work/` or pass an external project folder to the scripts. Leave `library/` and `examples/` alone unless the user wants to change this repository. Keep personal settings, delivery instructions, account details and private assets outside the checkout.
 - **Keep credits.** `m.use()` records where a mechanism came from. Library and examples are CC BY-SA 4.0: designs built from them keep the credit and the licence.
 - **The user orders and pays.** You prepare and compare, they confirm on UniMake. Keys stay in environment variables, never in files, commands or chat.
 - **Do not install firmware, write to a hub or start a motor** unless the user asked for it and is there to watch.

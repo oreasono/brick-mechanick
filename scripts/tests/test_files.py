@@ -2,6 +2,7 @@
 """The scripts that need no installed tools: building, printed parts, STL, wiring, driving and the order list."""
 import csv
 import io
+import json
 import math
 import struct
 import sys
@@ -9,6 +10,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import brick  # noqa: E402
@@ -88,6 +90,49 @@ class TestFiles(unittest.TestCase):
                          {"3001a": "match", "3002": "other_colour", "9999": "not_listed", "print-x": "printed"})
         with self.assertRaises(ValueError):
             order.catalogue(pages[:1])
+
+    def test_coverage_counts_pieces_and_design_numbers(self):
+        # Two catalogue numbers for one design alias, with several colours and quantities.
+        stock = order.catalogue([{"total": 2, "parts": [
+            {"part_id": "A", "alias_ids": ["3001a"], "color_codes": [4]},
+            {"part_id": "B", "alias_ids": ["3001A"], "color_codes": [4, 15]}]}])
+        rows = order.compare({("3001a", 4): 2, ("3001a", 1): 7, ("9999", 4): 1,
+                              ("9999", 14): 2, ("print-x", 4): 5}, stock, {"print-x"})
+        self.assertEqual(order.coverage(rows), {"listed_pieces": 9, "total_pieces": 12,
+                         "listed_numbers": 1, "total_numbers": 2, "printed_pieces": 5})
+        self.assertIn("3 x 9999 not listed", order.summary_by_number(rows))
+        self.assertIn("0/0 (n/a)", order.summary_by_number([r for r in rows if r[4] == "printed"]))
+        self.assertEqual(order.coverage([])["total_pieces"], 0)
+
+    def test_colour_option_preserves_the_order_file(self):
+        model = brick.Model("Order example")
+        model.part("base", "3001", 1, at=(0, 0, 0))
+        model.part("base", "3001", 4, at=(0, 24, 0))
+        model.save(self.tmp, inputs={})
+        page = self.tmp / "catalogue.json"
+        page.write_text(json.dumps({"total": 1, "parts": [{"part_id": "3001", "color_codes": [4]}]}),
+                        encoding="utf-8-sig")
+        args = ["order.py", str(self.tmp), "--pages", str(page)]
+        with patch.object(sys, "argv", args):
+            self.assertEqual(order.main(), 0)
+        expected = (self.tmp / "order.csv").read_bytes()
+        self.assertIn(b"other_colour", expected)
+        for option in ("--ignore-colour", "--ignore-color"):
+            with patch.object(sys, "argv", args + [option]), redirect_stdout(io.StringIO()) as stdout:
+                self.assertEqual(order.main(), 0)
+            self.assertIn("2/2 (100.0%)", stdout.getvalue())
+            self.assertIn("1/1 (100.0%)", stdout.getvalue())
+            self.assertEqual((self.tmp / "order.csv").read_bytes(), expected)
+
+    def test_inconsistent_catalogue_cannot_report_full_coverage(self):
+        first = {"total": 2, "offset": 0, "next_offset": 1, "parts": [{"part_id": "3001"}]}
+        last = {"total": 2, "offset": 1, "next_offset": None, "parts": [{"part_id": "3002"}]}
+        self.assertEqual(len(order.catalogue([first, last])), 2)
+        for change in ({"offset": 0}, {"total": 3}, {"parts": first["parts"]}, {"next_offset": 2}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                order.catalogue([first, dict(last, **change)])
+        with self.assertRaises(ValueError):
+            order.catalogue([first, dict(last, next_offset=2), dict(last, offset=2, parts=[])])
 
     def wiring(self, **motor):
         return {"box": {"part": "1", "kind": "battery", "volts": 9, "max_ma": 900, "source": "data sheet",

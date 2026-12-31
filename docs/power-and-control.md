@@ -30,6 +30,8 @@ Programs use [Pybricks](https://docs.pybricks.com) 4.1.1. Write one file, then c
 python3 scripts/hub.py work/tipper/main.py --hub TechnicHub --remote
 ```
 
+In the environment installed with `--hub`, a local tool can also call `hub.check(path, hub_name, remote=True)` with a Python `Path`. The result includes the bytecode ABI and SHA-256 digests of the exact source and compiled bytes. Keep those with the test run. Inspect both `problems` and `review` before using the program on hardware.
+
 | Hub | Ports | Note |
 |---|---|---|
 | MoveHub | A and B built in, C and D outside | No decimals: use whole numbers and `//`. No `motor.control` |

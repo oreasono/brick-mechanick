@@ -3,16 +3,20 @@
 """Compare every part and colour of a design with UniMake's factory catalogue. Read-only: nothing is ordered.
 
     python3 scripts/order.py work/toll-gate
+    python3 scripts/order.py work/toll-gate --ignore-colour
+
+--ignore-colour counts pieces and distinct part numbers in the catalogue, regardless of colour.
+It changes the summary only. The CSV keeps the requested colours and every mismatch.
 
 Needs a UniMake key in the environment variable UNIMAKE_MCP_KEY. In a terminal it can also be typed at a hidden prompt.
 An agent that is already connected to UniMake's MCP server needs no key here: call search_parts with
 {"query": "", "factory_only": true, "limit": 100, "offset": 0}, save each page as JSON, and pass the files with --pages.
 
 Writes order.csv with one status per part and colour:
-    match         the factory makes this part in this colour
-    other_colour  the factory makes this part, in the colours listed
+    match         this part and colour are listed
+    other_colour  this number is listed without the requested colour
     not_listed    not in the catalogue: choose another part, or design it as a 3D-printed one
-    printed       a 3D-printed part, ordered from its STL file
+    printed       a 3D-printed part, counted separately
 """
 import argparse
 import csv
@@ -80,14 +84,25 @@ class Studio:
 def catalogue(pages):
     """Every name a part goes by -> {catalogue number: colours}. Stops if a page is missing."""
     names, seen, total = defaultdict(dict), set(), None
+    more = None
     for page in pages:
         total = page["total"] if total is None else total
+        if page["total"] != total or page.get("offset", len(seen)) != len(seen) or more is False:
+            raise ValueError("Inconsistent catalogue pages. Pass all pages in order from one query")
         for row in page["parts"]:
             number, colours = str(row["part_id"]), {int(c) for c in row.get("color_codes") or []}
-            seen.add(number)
+            if number.lower() in seen:
+                raise ValueError(f"Duplicate catalogue number {number}")
+            seen.add(number.lower())
             for name in (number, *map(str, row.get("alias_ids") or [])):
                 names[name.lower()][number] = colours
-    if not seen or len(seen) != total:
+        if "next_offset" in page:
+            more = page["next_offset"] is not None
+            if more and (not page["parts"] or page["next_offset"] != len(seen) or len(seen) >= total):
+                raise ValueError("Missing or repeated catalogue page")
+        else:
+            more = None
+    if not seen or len(seen) != total or more:
         raise ValueError(f"The catalogue is incomplete: {len(seen)} of {total} parts. Pass every page")
     return names
 
@@ -106,17 +121,57 @@ def compare(bom, names, printed=()):
     return rows
 
 
+def coverage(rows):
+    """Count original design numbers once, even with multiple colours or factory aliases."""
+    listed, numbers = set(), set()
+    found = total = printed = 0
+    for number, _, _, quantity, status, _, _ in rows:
+        if status == "printed":
+            printed += quantity
+            continue
+        total += quantity
+        numbers.add(number.lower())
+        if status in ("match", "other_colour"):
+            found += quantity
+            listed.add(number.lower())
+    return {"listed_pieces": found, "total_pieces": total, "listed_numbers": len(listed),
+            "total_numbers": len(numbers), "printed_pieces": printed}
+
+
+def summary_by_number(rows):
+    counts = coverage(rows)
+    lines = ["Catalogue coverage ignoring colour. Check stock and price separately."]
+    for unit in ("pieces", "numbers"):
+        found, total = counts["listed_" + unit], counts["total_" + unit]
+        ratio = f"{found / total:.1%}" if total else "n/a"
+        label = "Pieces" if unit == "pieces" else "Distinct part numbers"
+        lines.append(f"{label}: {found}/{total} ({ratio})")
+    if counts["printed_pieces"]:
+        lines.append(f"Printed separately: {counts['printed_pieces']}")
+    missing = Counter()
+    for number, _, _, quantity, status, _, _ in rows:
+        if status == "not_listed":
+            missing[number.lower()] += quantity
+    for number, n in missing.most_common(20):
+        lines.append(f"  {n} x {number} not listed")
+    if len(missing) > 20:
+        lines.append(f"  {len(missing) - 20} more unlisted numbers in the CSV")
+    return "\n".join(lines)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("model", help="folder with model.mpd, or a library module's name")
     ap.add_argument("--pages", type=Path, nargs="+", help="saved catalogue pages, instead of asking UniMake")
     ap.add_argument("--out", type=Path, help="result (default: order.csv next to the model)")
+    ap.add_argument("--ignore-colour", "--ignore-color", action="store_true",
+                    help="summarise by part number only, keeping the colour checks in the CSV")
     a = ap.parse_args()
     source = brick.source_folder(a.model)
     model = brick.load(source)
     bom = model.bom()
     if a.pages:
-        pages = [json.loads(p.read_text(encoding="utf-8")) for p in a.pages]
+        pages = [json.loads(p.read_text(encoding="utf-8-sig")) for p in a.pages]
     else:
         key = os.environ.get("UNIMAKE_MCP_KEY") or (getpass.getpass("UniMake key (hidden): ") if sys.stdin.isatty() else "")
         if not key.strip():
@@ -126,6 +181,10 @@ def main():
     out = a.out or (source if source.is_dir() else source.parent) / "order.csv"
     with out.open("w", encoding="utf-8-sig", newline="") as f:
         csv.writer(f).writerows([["part", "name", "colour_id", "quantity", "status", "catalogue_number", "colours_available"], *rows])
+    if a.ignore_colour:
+        print(summary_by_number(rows))
+        print(out)
+        return 0
     pieces = Counter()
     for row in rows:
         pieces[row[4]] += row[3]

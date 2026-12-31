@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 import sys
 import unittest
+from hashlib import sha256
 from pathlib import Path
 from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from hub import analyze
+from hub import analyze, compiled_info
 
 GOOD = """
 from pybricks.hubs import MoveHub as H
@@ -21,6 +22,19 @@ m.brake()
 
 
 class TestPybricks(unittest.TestCase):
+    def test_compile_record(self):
+        source = GOOD.encode()
+        raw = b"M\x06\0\0"
+        wrapped = len(raw).to_bytes(4, "little") + b"__main__\0" + raw
+        for blob in (raw, wrapped):
+            info = compiled_info(source, blob)
+            self.assertEqual(info["program_sha256"], sha256(source).hexdigest())
+            self.assertEqual(info["compiled_sha256"], sha256(blob).hexdigest())
+            self.assertEqual((info["abi"], info["bytes"]), (6, len(blob)))
+        for bad in (b"", b"M\x06", b"M\x05\0\0", wrapped[:-4], wrapped + b"extra"):
+            with self.assertRaises(ValueError):
+                compiled_info(source, bad)
+
     def test_remote(self):
         r=analyze(GOOD,"MoveHub",True)
         self.assertEqual((r["ports"],r["problems"],r["review"]),(["A"],[],[]))

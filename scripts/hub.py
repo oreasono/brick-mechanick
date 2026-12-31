@@ -12,6 +12,7 @@ Needs ./setup.sh --hub. Exit code: 0 nothing to fix, 1 something to fix.
 import argparse
 import ast
 import asyncio
+from hashlib import sha256
 from importlib.metadata import version, PackageNotFoundError
 import inspect
 import os
@@ -143,7 +144,19 @@ def analyze(text, hub, remote=False, modules=None):
                 button_read=pressed, checked_signatures=sorted(signatures), problems=problems, review=review)
 
 
+def compiled_info(data, blob):
+    """Identify the exact source and the ABI 6 output, including a packaged __main__."""
+    payload = blob
+    if blob[4:13] == b"__main__\0" and int.from_bytes(blob[:4], "little") == len(blob) - 13:
+        payload = blob[13:]
+    if len(payload) < 4 or not payload.startswith(b"M\x06"):
+        raise ValueError("Expected MicroPython ABI 6 bytecode")
+    return dict(bytes=len(blob), abi=6, program_sha256=sha256(data).hexdigest(),
+                compiled_sha256=sha256(blob).hexdigest())
+
+
 def check(source, hub, remote=False):
+    """Analyse and compile one snapshot. Callers can keep the digests with a local build."""
     from pybricksdev.compile import compile_multi_file
     from pybricks import hubs, parameters, pupdevices, robotics, tools
     data = source.read_bytes()
@@ -153,7 +166,7 @@ def check(source, hub, remote=False):
         entry = Path(folder) / source.name
         entry.write_bytes(data)
         blob = asyncio.run(compile_multi_file(str(entry), 6))
-    return dict(result, bytes=len(blob))
+    return dict(result, **compiled_info(data, blob))
 
 
 def main():
