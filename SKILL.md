@@ -34,7 +34,7 @@ If downloads or installing are not possible, as in some web apps, keep going. `s
 4. **Build the hardest moving part first, on its own.** Get it through `check.py --quick` before adding a frame around it, and the frame before any covers.
 5. **Check, fix, repeat.** Run the full check without `--quick` after the last change, and once with `--stand` to see that the machine stays put on a floor. Look at the pictures too, at both ends of the movement: a check cannot tell you that it looks wrong.
 6. **Motor and control**, only if wanted: [docs/power-and-control.md](docs/power-and-control.md).
-7. **Hand over.** Start with the viewer and follow [docs/presenting.md](docs/presenting.md). For availability, read [docs/ordering.md](docs/ordering.md). Use `order.py --ignore-colour` for part numbers alone. Keep the full colour list for the supplier.
+7. **Hand over.** Viewer first, then what the user asked for: [docs/presenting.md](docs/presenting.md). Ordering is in [docs/ordering.md](docs/ordering.md), with a switch for whether colours have to match and what to do when some parts are not available.
 
 ## Commands
 
@@ -53,10 +53,11 @@ python3 scripts/power.py work/tipper                 # battery, ports, cables an
 python3 scripts/hub.py work/tipper/main.py --hub TechnicHub --remote
 python3 scripts/drive.py work/buggy/drive.json       # do the wheels follow the remote control?
 python3 scripts/stl.py work/crane/prints/hook.stl    # is a 3D-printed part ready to print?
-python3 scripts/order.py work/toll-gate              # compare with UniMake's factory catalogue
+python3 scripts/order.py work/toll-gate              # compare with UniMake's factory catalogue, colours included
+python3 scripts/order.py work/toll-gate --ignore-colour
 ```
 
-Each script explains itself with `--help` or in its first lines. Before your first design read [docs/parts-and-joints.md](docs/parts-and-joints.md): it has the coordinates, the common parts and a complete example that passes every check.
+Each script explains itself with `--help` or in its first lines. Before your first design read [docs/parts-and-joints.md](docs/parts-and-joints.md): it has the coordinates, the common parts and a complete example.
 
 ## Rules
 

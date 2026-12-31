@@ -111,8 +111,8 @@ class TestFiles(unittest.TestCase):
                               ("9999", 14): 2, ("print-x", 4): 5}, stock, {"print-x"})
         self.assertEqual(order.coverage(rows), {"listed_pieces": 9, "total_pieces": 12,
                          "listed_numbers": 1, "total_numbers": 2, "printed_pieces": 5})
-        self.assertIn("3 x 9999 not listed", order.summary_by_number(rows))
-        self.assertIn("0/0 (n/a)", order.summary_by_number([r for r in rows if r[4] == "printed"]))
+        self.assertIn("3 x 9999 not listed", order.summary(rows, True))
+        self.assertIn("0/0 (n/a)", order.summary([r for r in rows if r[4] == "printed"], True))
         self.assertEqual(order.coverage([])["total_pieces"], 0)
 
     def test_colour_option_preserves_the_order_file(self):
@@ -124,8 +124,9 @@ class TestFiles(unittest.TestCase):
         page.write_text(json.dumps({"total": 1, "parts": [{"part_id": "3001", "color_codes": [4]}]}),
                         encoding="utf-8-sig")
         args = ["order.py", str(self.tmp), "--pages", str(page)]
-        with patch.object(sys, "argv", args):
+        with patch.object(sys, "argv", args), redirect_stdout(io.StringIO()) as stdout:
             self.assertEqual(order.main(), 0)
+        self.assertIn("by part number and colour\nmatch: 1 parts, other_colour: 1 parts", stdout.getvalue())
         expected = (self.tmp / "order.csv").read_bytes()
         self.assertIn(b"other_colour", expected)
         for option in ("--ignore-colour", "--ignore-color"):
@@ -133,7 +134,18 @@ class TestFiles(unittest.TestCase):
                 self.assertEqual(order.main(), 0)
             self.assertIn("2/2 (100.0%)", stdout.getvalue())
             self.assertIn("1/1 (100.0%)", stdout.getvalue())
+            self.assertIn("Only in another colour: 1 pieces", stdout.getvalue())
             self.assertEqual((self.tmp / "order.csv").read_bytes(), expected)
+
+    def test_catalogue_pages_in_any_order(self):
+        # "page-*.json" hands over page 10 before page 2
+        pages = {f"page-{k + 1}": {"total": 12, "next_offset": k + 1 if k < 11 else None,
+                                   "parts": [{"part_id": str(k), "color_codes": [4]}]} for k in range(12)}
+        self.assertNotEqual(sorted(pages), list(pages))
+        self.assertEqual(len(order.catalogue([pages[name] for name in sorted(pages)])), 12)
+        for name in pages:
+            with self.subTest(missing=name), self.assertRaises(ValueError):
+                order.catalogue([page for other, page in pages.items() if other != name])
 
     def test_inconsistent_catalogue_cannot_report_full_coverage(self):
         first = {"total": 2, "offset": 0, "next_offset": 1, "parts": [{"part_id": "3001"}]}
