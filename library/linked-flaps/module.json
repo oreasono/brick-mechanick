@@ -3,7 +3,7 @@
  "category": "doors",
  "what_it_does": "A front flap and a high rear flap tilt together through two sets of cranks and rods.",
  "movement": "Turn the hand wheel 31°: both flaps tilt 31°",
- "parts": 100,
+ "parts": 99,
  "part_and_colour_types": 40,
  "size_mm": {
   "width": 128,
@@ -28,7 +28,7 @@
   },
   {
    "name": "relay crank and hand wheel",
-   "parts": 6,
+   "parts": 5,
    "moves": true
   },
   {

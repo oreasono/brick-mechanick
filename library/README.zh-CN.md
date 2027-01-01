@@ -30,7 +30,7 @@
 | <a href="rack-climber/README.zh-CN.md"><img src="rack-climber/preview.webp" width="220" alt="齿条爬升台"></a><br>[齿条爬升台](rack-climber/README.zh-CN.md) | 平台沿塔边的竖直齿条上下爬升。 | 手轮转 1 圈，平台上升 25.6 mm，全程 96 mm | 108 |
 | <a href="four-post-lift/README.zh-CN.md"><img src="four-post-lift/preview.webp" width="220" alt="四柱举升机"></a><br>[四柱举升机](four-post-lift/README.zh-CN.md) | 四枚小齿轮沿四根立柱里的齿条爬升，抬起两条长轨。 | 四个手轮一起转，每圈上升 25.6 mm，全程 45 mm | 301 |
 | <a href="level-lift-boom/README.zh-CN.md"><img src="level-lift-boom/preview.webp" width="220" alt="平行举升臂"></a><br>[平行举升臂](level-lift-boom/README.zh-CN.md) | 上下两组等长臂抬起横梁，全程保持水平。 | 臂摆动 21°，横梁上升 63 mm | 69 |
-| <a href="pantograph/README.zh-CN.md"><img src="pantograph/preview.webp" width="220" alt="折叠受电弓"></a><br>[折叠受电弓](pantograph/README.zh-CN.md) | 四组臂可以压平，也可以撑成菱形，顶板始终水平。 | 顶板拉高 60 mm，每根臂摆动 46° | 23 |
+| <a href="pantograph/README.zh-CN.md"><img src="pantograph/preview.webp" width="220" alt="折叠受电弓"></a><br>[折叠受电弓](pantograph/README.zh-CN.md) | 四组臂可以压平，也可以撑成菱形，顶板始终水平。 | 顶板拉高 60 mm，每根臂摆动 46° | 25 |
 | <a href="tilt-up-cradle/README.zh-CN.md"><img src="tilt-up-cradle/preview.webp" width="220" alt="起竖托架"></a><br>[起竖托架](tilt-up-cradle/README.zh-CN.md) | 长托架从平放转到竖直，再由四只小臂合拢抱住物体。 | 手轮转 1.25 圈，托架立起 90°。四只小臂各手动合拢 94° | 112 |
 | <a href="luffing-crane/README.zh-CN.md"><img src="luffing-crane/preview.webp" width="220" alt="俯仰吊臂"></a><br>[俯仰吊臂](luffing-crane/README.zh-CN.md) | 吊臂可以回转和俯仰，吊具在任何角度都竖直下垂。 | 手轮转 3°，吊臂抬 1°。吊臂可抬起 34°，回转 46° | 79 |
 | <a href="bascule-bridge/README.zh-CN.md"><img src="bascule-bridge/preview.webp" width="220" alt="开合桥"></a><br>[开合桥](bascule-bridge/README.zh-CN.md) | 开合桥的一侧桥叶。锁销滑入时锁住桥面，3 比 1 的齿轮把桥抬起。 | 先把锁销拉出 22 mm，再把手轮转 216°，桥面打开 72° | 49 |
@@ -43,7 +43,7 @@
 | <a href="gull-wing-doors/README.zh-CN.md"><img src="gull-wing-doors/preview.webp" width="220" alt="鸥翼门"></a><br>[鸥翼门](gull-wing-doors/README.zh-CN.md) | 两扇门绕车顶的纵向轴向上翻开。 | 两扇门可以单独打开，各翻起 94° | 66 |
 | <a href="geared-hatch/README.zh-CN.md"><img src="geared-hatch/preview.webp" width="220" alt="齿轮舱门"></a><br>[齿轮舱门](geared-hatch/README.zh-CN.md) | 旋钮通过 3 比 1 的齿轮开合一块坡道门。 | 旋钮转 270°，舱门转 90° | 29 |
 | <a href="fold-out-decks/README.zh-CN.md"><img src="fold-out-decks/preview.webp" width="220" alt="折叠甲板"></a><br>[折叠甲板](fold-out-decks/README.zh-CN.md) | 左右两块甲板放平后，中间的平台沿带槽砖抽出。 | 甲板各放下 90°，平台抽出 64 mm | 152 |
-| <a href="linked-flaps/README.zh-CN.md"><img src="linked-flaps/preview.webp" width="220" alt="联动翼面"></a><br>[联动翼面](linked-flaps/README.zh-CN.md) | 前翼和高处的尾翼通过两组曲柄连杆同步翻转。 | 手轮转 31°，前后翼面同时翻转 31° | 100 |
+| <a href="linked-flaps/README.zh-CN.md"><img src="linked-flaps/preview.webp" width="220" alt="联动翼面"></a><br>[联动翼面](linked-flaps/README.zh-CN.md) | 前翼和高处的尾翼通过两组曲柄连杆同步翻转。 | 手轮转 31°，前后翼面同时翻转 31° | 99 |
 
 ## 轮、履带与腿
 

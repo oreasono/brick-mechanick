@@ -9,7 +9,7 @@ Four pairs of arms fold flat and open into a diamond, keeping the top plate leve
 | | |
 |---|---|
 | Movement | Pull the top plate up 60 mm: each arm swings 46° |
-| Parts | 23 parts, 9 part and colour combinations |
+| Parts | 25 parts, 9 part and colour combinations |
 | Size as saved | 64 mm wide, 100 mm deep, 37 mm high |
 | Checked | No clashes at 36 positions through the movement |
 

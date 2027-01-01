@@ -17,6 +17,8 @@
 0 Name: pantograph-mount.ldr
 0 BFC CERTIFY CCW
 1 0 0 -245.39 180 1 0 0 0 1 0 0 0 1 3707.dat
+1 14 -70 -245.39 180 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 70 -245.39 180 0 0 1 0 1 0 -1 0 0 3713.dat
 0 NOFILE
 0 FILE pantograph-top-plate.ldr
 0 top plate

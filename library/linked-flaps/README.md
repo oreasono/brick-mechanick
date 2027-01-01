@@ -9,7 +9,7 @@ A front flap and a high rear flap tilt together through two sets of cranks and r
 | | |
 |---|---|
 | Movement | Turn the hand wheel 31°: both flaps tilt 31° |
-| Parts | 100 parts, 40 part and colour combinations |
+| Parts | 99 parts, 40 part and colour combinations |
 | Size as saved | 128 mm wide, 312 mm deep, 86 mm high |
 | Checked | No clashes at 36 positions through the movement |
 

@@ -3,7 +3,7 @@
  "category": "lifts",
  "what_it_does": "Four pairs of arms fold flat and open into a diamond, keeping the top plate level.",
  "movement": "Pull the top plate up 60 mm: each arm swings 46°",
- "parts": 23,
+ "parts": 25,
  "part_and_colour_types": 9,
  "size_mm": {
   "width": 64,
@@ -13,7 +13,7 @@
  "groups": [
   {
    "name": "mount",
-   "parts": 1,
+   "parts": 3,
    "moves": false
   },
   {

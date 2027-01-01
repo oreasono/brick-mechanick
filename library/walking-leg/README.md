@@ -9,7 +9,7 @@ One leg with a hip, a knee and an ankle. The foot stays flat while it lifts, swi
 | | |
 |---|---|
 | Movement | One step lifts the foot 17 mm and moves it 30 mm |
-| Parts | 50 parts, 19 part and colour combinations |
+| Parts | 50 parts, 20 part and colour combinations |
 | Size as saved | 174 mm wide, 74 mm deep, 72 mm high |
 | Checked | No clashes at 36 positions through the movement |
 

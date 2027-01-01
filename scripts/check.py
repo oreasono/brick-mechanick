@@ -118,7 +118,7 @@ def worker(file, quick, exact):
         return report
     moved = sorted({n for _, n, *_ in rows if "~Moved to" in first_line(n)})
     for n in moved:
-        report.look.append(f"[assembly] {n} has a new number, {first_line(n).split()[-1]}. It is the same part")
+        report.look.append(f"[assembly] {n} is {first_line(n).split()[-1]} in the LDraw library now. It is the same part, so keep the number your supplier lists")
 
     # poses[k][g] = 4x4 matrix that takes group g from its resting position to position k
     def matrix(pose):
