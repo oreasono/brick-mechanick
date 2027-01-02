@@ -74,7 +74,7 @@ Move 控制器自带的两个电机占用 A、B 口。
 
 | 零件 | 店铺 |
 |---|---|
-| 乐高 Powered Up | [乐高](https://www.lego.com/themes/powered-up/about)（全球），[BrickLink，二手和停产件](https://www.bricklink.com)（全球） |
+| 乐高 Powered Up | [乐高](https://www.lego.com/themes/powered-up)（全球），[BrickLink，二手和停产件](https://www.bricklink.com)（全球） |
 | 其他自带积木接口的电机 | [小喵科技国际店](https://www.kittenbot.cc)（全球），[小喵科技淘宝店](https://kittenbot.taobao.com)（中国），[恩孚国际店](https://shop.elecfreaks.com)（全球），[Adafruit](https://www.adafruit.com)（美国） |
 | CyberBrick | [拓竹欧洲商城](https://eu.store.bambulab.com/products/cyberbrick-hardware-kit)（欧洲），[拓竹商城](https://store.bambulab.cn/zh/products/cyberbrick-ultimate-hardware-kit)（中国），[京东，拓竹官方旗舰店](https://item.jd.com/product/LqJKzqC1h7AF1_ZGeKYLtA.html)（中国），[3DP Experts](https://www.3dpexperts.com/shop/bambu-lab-cyberbrick-hardware-kit)（美国），[3DJake](https://www.3djake.ie/bambu-lab/cyberbrick-beginner-hardware-kit)（爱尔兰） |
 

@@ -74,7 +74,7 @@ The Move Hub's own two motors are on ports A and B.
 
 | Parts | Shops |
 |---|---|
-| LEGO Powered Up | [LEGO](https://www.lego.com/themes/powered-up/about) (Worldwide), [BrickLink, used and retired parts](https://www.bricklink.com) (Worldwide) |
+| LEGO Powered Up | [LEGO](https://www.lego.com/themes/powered-up) (Worldwide), [BrickLink, used and retired parts](https://www.bricklink.com) (Worldwide) |
 | Other motors with brick fittings | [KittenBot](https://www.kittenbot.cc) (Worldwide), [Taobao, KittenBot's shop](https://kittenbot.taobao.com) (China), [ELECFREAKS](https://shop.elecfreaks.com) (Worldwide), [Adafruit](https://www.adafruit.com) (USA) |
 | CyberBrick | [Bambu Lab](https://eu.store.bambulab.com/products/cyberbrick-hardware-kit) (Europe), [Bambu Lab China](https://store.bambulab.cn/zh/products/cyberbrick-ultimate-hardware-kit) (China), [JD.com, Bambu Lab's official shop](https://item.jd.com/product/LqJKzqC1h7AF1_ZGeKYLtA.html) (China), [3DP Experts](https://www.3dpexperts.com/shop/bambu-lab-cyberbrick-hardware-kit) (USA), [3DJake](https://www.3djake.ie/bambu-lab/cyberbrick-beginner-hardware-kit) (Ireland) |
 

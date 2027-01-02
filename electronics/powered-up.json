@@ -17,7 +17,7 @@
   "ldraw": {"title": "LDraw parts library, measured from the drawing", "url": "https://library.ldraw.org/"}
  },
  "shops": [
-  {"where": "Worldwide", "name": "LEGO", "url": "https://www.lego.com/themes/powered-up/about"},
+  {"where": "Worldwide", "name": "LEGO", "url": "https://www.lego.com/themes/powered-up"},
   {"where": "Worldwide", "name": "BrickLink, used and retired parts", "url": "https://www.bricklink.com"}
  ],
  "devices": [
