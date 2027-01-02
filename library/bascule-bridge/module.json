@@ -32,6 +32,35 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "lock pin",
+   "by": "hand",
+   "moves": "slides",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "mm": 22.4
+  },
+  {
+   "group": "hand wheel",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -120.0,
+    -46.0,
+    0.0
+   ],
+   "degrees": 216.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "3701",

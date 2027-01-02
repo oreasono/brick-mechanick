@@ -27,6 +27,44 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "right wheel and shaft",
+   "by": "motor",
+   "moves": "keeps turning",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -110.0,
+    100.0
+   ],
+   "in_step_with": [
+    "left wheel and shaft"
+   ]
+  },
+  {
+   "group": "left wheel and shaft",
+   "by": "motor",
+   "moves": "keeps turning",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -110.0,
+    100.0
+   ],
+   "in_step_with": [
+    "right wheel and shaft"
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "3795",

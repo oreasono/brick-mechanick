@@ -36,7 +36,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 
 1. **설계**: 에이전트가 자료를 살펴보고 부품을 고르고, 필요한 3D 프린트 부품을 설계해 모델을 만든다
 2. **검사**: 조립, 동작, 충돌을 확인한다
-3. **전동화** (전동 설계만): 모터, 배선, 제어 프로그램을 더하고 확인한다
+3. **전동화** (전동 설계만): 각 부분이 얼마나 움직여야 하고 어떤 모터로 가능한지 계산한 뒤, 배선과 제어 프로그램을 더하고 확인한다
 4. **소개**: 설명서, 이미지, 영상을 만든다
 5. **주문** (선택): 모든 부품과 색상을 UniMake 공장 목록과 비교하고, 3D 프린트 부품도 같은 주문에 넣는다. 확인과 결제는 UniMake에서 직접 한다
 6. **조립**: 실제 부품으로 조립하고 사진을 공유한다
@@ -45,7 +45,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 
 ## 바로 쓰는 기구 라이브러리
 
-매번 처음부터 시작할 필요가 없습니다. 라이브러리에는 기구 31개가 있어, 에이전트가 설계에 바로 넣거나 분해해서 바꿀 수 있습니다. 기구마다 편집할 수 있는 모델, 동작 데이터, 고정 위치, 부품 목록이 들어 있습니다.
+매번 처음부터 시작할 필요가 없습니다. 라이브러리에는 기구 31개가 있어, 에이전트가 설계에 바로 넣거나 분해해서 바꿀 수 있습니다. 기구마다 편집할 수 있는 모델, 동작 데이터, 어디를 얼마나 움직이는지, 고정 위치, 부품 목록이 들어 있습니다.
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="수평 대향 6기통 엔진"></a><br>수평 대향 6기통 엔진 | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="접이식 팬터그래프"></a><br>접이식 팬터그래프 | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="걷는 다리"></a><br>걷는 다리 |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 
 **[설계 사례 열기(영어)](examples/README.md)**
 
+## 모터와 전자 부품
+
+무엇을 움직이고 싶은지 에이전트에게 말하면, 그 움직임을 전자 부품 라이브러리의 모터와 비교해 맞는 모터를 알려 주고, 맞지 않는 모터는 이유를 알려 줍니다. LEGO Powered Up처럼 브릭에 바로 연결되는 모터와, 3D 프린트 홀더에 넣는 CyberBrick을 구입처와 함께 다룹니다. 먼저 브릭으로 만들고, 브릭으로 할 수 없는 곳에만 프린트 부품을 씁니다.
+
+**[모터와 허브 보기(영어)](electronics/README.md)**
+
+이렇게 말해 보세요: "그리퍼를 모터로 여닫게 해 줘."
+
 ## 들어 있는 도구
 
 **설계**
@@ -75,6 +83,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 | 원형 비교 | 모델을 사진이나 도면과 같은 각도에서 비교한다 |
 | 부품 줄이기 | 더 적고 큰 부품으로 바꿀 수 있는 곳을 찾는다 |
 | 제작 방식 계획 | 3D 프린팅 부품을 쓰는 버전, 쓰지 않는 버전, 또는 둘 다 계획한다 |
+| 모터 선택 | 그 움직임을 낼 수 있는 모터를 찾고, 안 되는 모터는 이유를 알려 준다 |
 | 3D 프린트 부품 | 브릭에 맞는 맞춤 부품을 설계해 STL 파일로 저장한다 |
 
 **검사**
@@ -85,7 +94,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 | 동작 검사 | 기어, 관절, 링크를 전체 범위에서 움직여 본다 |
 | 충돌 검사 | 동작의 각 위치에서 부품끼리 파고드는 곳이 없는지 확인한다 |
 | 전기 검사 | 전원, 포트, 배선, 입력된 부하를 확인한다 |
-| 프로그램 검사 | 허브에 연결하지 않고 Pybricks 코드가 허브에 맞는지 확인한다 |
+| 프로그램 검사 | 기기에 연결하지 않고 Pybricks 코드가 허브에 맞는지, CyberBrick 설정과 프로그램이 올바른지 확인한다 |
 | 주행 검사 | 리모컨 명령과 바퀴, 차체의 움직임이 맞는지 비교한다 |
 | 주문 검사 | 모든 부품과 색상을 UniMake 공장 목록과 비교한다 |
 
@@ -125,6 +134,7 @@ https://github.com/oreasono/brick-mechanick 를 사용해서 손으로 돌리는
 - [UniMake](https://studio.unimake.ai): 주문 접수, 온라인 3D 스튜디오, 공장 부품 목록
 - [Buzee](https://buzee.io): 팀을 위한 맞춤 브릭 키트, 한 상자부터 주문 가능
 - [Claude](https://claude.ai) 및 [ChatGPT](https://chatgpt.com), [Claude Code](https://claude.com/claude-code)와 [Codex](https://github.com/openai/codex) 포함: 이 스킬을 사용하는 에이전트
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about), [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick): 전자 부품 라이브러리에 있는 모터와 허브
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page): 내보낸 모델을 열고 편집할 수 있는 프로그램
 
 ## 기여하기

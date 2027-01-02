@@ -47,6 +47,104 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "hand wheel",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -180.0,
+    -94.0,
+    0.0
+   ],
+   "degrees": 450.0
+  },
+  {
+   "group": "rear left arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -234.0,
+    -80.0
+   ],
+   "degrees": 94.0,
+   "carried_by": "cradle",
+   "in_step_with": [
+    "rear right arm"
+   ]
+  },
+  {
+   "group": "front left arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -234.0,
+    -80.0
+   ],
+   "degrees": 94.0,
+   "carried_by": "cradle",
+   "in_step_with": [
+    "front right arm"
+   ]
+  },
+  {
+   "group": "rear right arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -234.0,
+    80.0
+   ],
+   "degrees": 94.0,
+   "carried_by": "cradle",
+   "in_step_with": [
+    "rear left arm"
+   ]
+  },
+  {
+   "group": "front right arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -234.0,
+    80.0
+   ],
+   "degrees": 94.0,
+   "carried_by": "cradle",
+   "in_step_with": [
+    "front left arm"
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "41539",

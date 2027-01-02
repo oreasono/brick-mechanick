@@ -36,7 +36,7 @@ Autres idées de demandes :
 
 1. **Concevoir** : L'agent étudie des références, choisit les pièces, conçoit celles à imprimer en 3D et construit le modèle
 2. **Vérifier** : L'assemblage, le mouvement et les collisions sont contrôlés
-3. **Motoriser** (modèles motorisés seulement) : Le moteur, le câblage et le programme sont ajoutés et contrôlés
+3. **Motoriser** (modèles motorisés seulement) : L'agent calcule la course de chaque élément et trouve le moteur qui convient, puis ajoute et contrôle le câblage et le programme
 4. **Présenter** : La notice, les images et la vidéo sont réalisées
 5. **Commander** (facultatif) : Chaque pièce et chaque couleur est comparée au catalogue de l'usine UniMake, et les pièces imprimées en 3D rejoignent la même commande. Vous confirmez et payez chez UniMake
 6. **Construire** : Quelqu'un l'assemble avec de vraies pièces et partage des photos
@@ -45,7 +45,7 @@ Les machines à manivelle sautent l'étape de motorisation. La liste utilise des
 
 ## Des mécanismes prêts à l'emploi
 
-Inutile de partir de zéro. La bibliothèque contient 31 mécanismes que votre agent peut intégrer tels quels, ou démonter et modifier. Chacun est fourni avec un modèle modifiable, son mouvement, ses points de fixation et la liste des pièces.
+Inutile de partir de zéro. La bibliothèque contient 31 mécanismes que votre agent peut intégrer tels quels, ou démonter et modifier. Chacun est fourni avec un modèle modifiable, son mouvement, l'endroit où l'entraîner et sa course, ses points de fixation et la liste des pièces.
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Moteur six cylindres à plat"></a><br>Moteur six cylindres à plat | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Pantographe repliable"></a><br>Pantographe repliable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Jambe marcheuse"></a><br>Jambe marcheuse |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ Deux machines complètes à ouvrir, à modifier ou dont reprendre les mécanisme
 
 **[Ouvrir les exemples (en anglais)](examples/README.md)**
 
+## Moteurs et électronique
+
+Dites à votre agent ce qui doit bouger. Il compare le mouvement aux moteurs de la bibliothèque électronique, indique ceux qui conviennent et explique pourquoi les autres ne vont pas. Elle couvre LEGO Powered Up et d'autres moteurs qui se fixent directement aux briques, ainsi que CyberBrick, qui se loge dans des supports imprimés en 3D, avec les boutiques où les acheter. Les briques d'abord : on n'imprime que ce qu'elles ne peuvent pas faire.
+
+**[Voir les moteurs et les hubs (en anglais)](electronics/README.md)**
+
+Par exemple : « Ouvre et ferme la pince avec un moteur. »
+
 ## Ce que contient le skill
 
 **Conception**
@@ -75,6 +83,7 @@ Deux machines complètes à ouvrir, à modifier ou dont reprendre les mécanisme
 | Comparaison au modèle réel | Compare le modèle à des photos et des plans vus sous le même angle |
 | Économie de pièces | Repère les endroits où des pièces plus grandes et moins nombreuses suffiraient |
 | Choix de fabrication | Prévoit une version avec pièces imprimées en 3D, une version sans, ou les deux |
+| Choix du moteur | Trouve les moteurs capables du mouvement, et donne la raison quand un moteur ne convient pas |
 | Pièces imprimées en 3D | Conçoit des pièces sur mesure adaptées aux briques et les enregistre en STL |
 
 **Vérifications**
@@ -85,7 +94,7 @@ Deux machines complètes à ouvrir, à modifier ou dont reprendre les mécanisme
 | Mouvement | Suit les engrenages, les articulations et les biellettes sur toute leur course |
 | Collisions | Cherche les pièces qui se pénètrent à chaque position du mouvement |
 | Électricité | Contrôle l'alimentation, les ports, le câblage et les charges déclarées |
-| Programme | Contrôle le code Pybricks pour votre hub, sans s'y connecter |
+| Programme | Contrôle le code Pybricks pour votre hub, ainsi que les réglages et programmes CyberBrick, sans rien connecter |
 | Conduite | Compare les commandes de la télécommande au mouvement des roues et du véhicule |
 | Commande | Compare chaque pièce et chaque couleur au catalogue de l'usine UniMake |
 
@@ -125,6 +134,7 @@ Deux machines complètes à ouvrir, à modifier ou dont reprendre les mécanisme
 - [UniMake](https://studio.unimake.ai) : prise des commandes, studio 3D en ligne et catalogue de l'usine
 - [Buzee](https://buzee.io) : coffrets de briques personnalisés pour les équipes, dès une boîte
 - [Claude](https://claude.ai) et [ChatGPT](https://chatgpt.com), y compris [Claude Code](https://claude.com/claude-code) et [Codex](https://github.com/openai/codex) : les agents auxquels ce skill est destiné
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about) et [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick) : les moteurs et les hubs de la bibliothèque électronique
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) : ouvre et modifie les modèles exportés
 
 ## Contribuer

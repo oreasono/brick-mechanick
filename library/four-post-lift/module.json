@@ -47,6 +47,96 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "handle front left",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -158.0,
+    -86.0,
+    0.0
+   ],
+   "degrees": 630.0,
+   "carried_by": "lifting rails",
+   "in_step_with": [
+    "handle rear left",
+    "handle front right",
+    "handle rear right"
+   ]
+  },
+  {
+   "group": "handle rear left",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -158.0,
+    -86.0,
+    0.0
+   ],
+   "degrees": 630.0,
+   "carried_by": "lifting rails",
+   "in_step_with": [
+    "handle front left",
+    "handle front right",
+    "handle rear right"
+   ]
+  },
+  {
+   "group": "handle front right",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    158.0,
+    -86.0,
+    0.0
+   ],
+   "degrees": 630.0,
+   "carried_by": "lifting rails",
+   "in_step_with": [
+    "handle front left",
+    "handle rear left",
+    "handle rear right"
+   ]
+  },
+  {
+   "group": "handle rear right",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    158.0,
+    -86.0,
+    0.0
+   ],
+   "degrees": 630.0,
+   "carried_by": "lifting rails",
+   "in_step_with": [
+    "handle front left",
+    "handle rear left",
+    "handle front right"
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "3026",

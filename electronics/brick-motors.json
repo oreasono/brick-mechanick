@@ -1,0 +1,47 @@
+{
+ "system": "brick-motors",
+ "name": "Other motors with brick fittings",
+ "name_zh": "其他自带积木接口的电机",
+ "checked": "2027-01-02",
+ "sources": {
+  "servo": {"title": "KittenBot, Grey Geekservo", "url": "https://www.kittenbot.cc/products/kittenbot-grey-geekservo-servo"},
+  "motor": {"title": "KittenBot, Red Geekservo", "url": "https://www.kittenbot.cc/products/kittenbot-red-geekservo-motor"},
+  "smart": {"title": "ELECFREAKS, PlanetX Smart Brick Motor", "url": "https://shop.elecfreaks.com/products/elecfreaks-planetx-smart-brick-motor"},
+  "box": {"title": "ELECFREAKS, Nezha Pro", "url": "https://shop.elecfreaks.com/products/nezha-breakout-board-v2"},
+  "manual": {"title": "ELECFREAKS, manual of the Nezha Pro and its motor blocks", "url": "https://wiki.elecfreaks.com/en/microbit/planetx-series/expansion-board/nezha-v2/"},
+  "3810": {"title": "Adafruit, TT motor to cross axle", "url": "https://www.adafruit.com/product/3810"},
+  "4252": {"title": "Adafruit, micro servo to cross axle", "url": "https://www.adafruit.com/product/4252"},
+  "6043": {"title": "Adafruit, horizontal micro servo mount", "url": "https://www.adafruit.com/product/6043"}
+ },
+ "shops": [
+  {"where": "Worldwide", "name": "KittenBot", "url": "https://www.kittenbot.cc"},
+  {"where": "China", "name": "小喵科技淘宝店", "url": "https://kittenbot.taobao.com"},
+  {"where": "Worldwide", "name": "ELECFREAKS", "url": "https://shop.elecfreaks.com"},
+  {"where": "USA", "name": "Adafruit", "url": "https://www.adafruit.com"}
+ ],
+ "devices": [
+  {"id": "Geekservo grey", "name": "9g servo, 270°, with a cross axle", "name_zh": "9 克舵机，270°，输出十字轴", "kind": "motor", "port": "servo", "mount": "bricks", "says": {
+   "servo": {"volts": [3.3, 6], "at_volts": 4.8, "work_ma": 200, "stall_ma": 700, "stall_ncm": 4.9, "size_mm": [40, 16, 34.4], "angle": 270, "no_load_rpm": 83}
+  }},
+  {"id": "Geekservo red", "name": "9g motor with a cross axle", "name_zh": "9 克电机，输出十字轴", "kind": "motor", "port": "motor", "mount": "bricks", "says": {
+   "motor": {"volts": [3.3, 6], "at_volts": 4.8, "work_ma": 200, "stall_ma": 700, "stall_ncm": 4.9, "size_mm": [40, 16, 34.4], "angle": null}
+  }},
+  {"id": "EF05071", "name": "Smart brick motor", "name_zh": "智能积木电机", "kind": "motor", "port": "RJ11", "mount": "bricks", "says": {
+   "smart": {"volts": [5, 9], "no_load_rpm": 125, "stall_ncm": 29, "reads_angle": true},
+   "manual": {"angle": "any"}
+  }},
+  {"id": "EF05070", "name": "Nezha Pro, needs a micro:bit", "name_zh": "哪吒 Pro，需另配 micro:bit", "kind": "hub", "mount": "bricks", "says": {
+   "box": {"ports": {"RJ11": 4}, "mah": 900},
+   "manual": {"size_mm": [80, 60, 44]}
+  }},
+  {"id": "3810", "name": "TT motor shaft to cross axle", "name_zh": "TT 电机轴转十字轴", "kind": "adapter", "mount": "bricks", "says": {
+   "3810": {"fits": "DC gearbox TT motor", "axle_mm": 34}
+  }},
+  {"id": "4252", "name": "Micro servo shaft to cross axle", "name_zh": "微型舵机轴转十字轴", "kind": "adapter", "mount": "bricks", "says": {
+   "4252": {"fits": "Adafruit's micro servo", "axle_mm": 16}
+  }},
+  {"id": "6043", "name": "Brick holder for a micro servo", "name_zh": "微型舵机的积木座", "kind": "adapter", "mount": "bricks", "says": {
+   "6043": {"fits": "9g micro servo"}
+  }}
+ ]
+}

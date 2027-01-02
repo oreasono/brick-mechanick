@@ -37,6 +37,35 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "cutter wheel",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -262.0,
+    0.0
+   ],
+   "carried_by": "push frame"
+  },
+  {
+   "group": "push frame",
+   "by": "hand",
+   "moves": "slides",
+   "axis": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "mm": 32.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "3027",

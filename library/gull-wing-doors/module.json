@@ -27,6 +27,40 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "left door",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -60.0,
+    -110.1,
+    0.0
+   ],
+   "degrees": 94.0
+  },
+  {
+   "group": "right door",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    60.0,
+    -110.1,
+    0.0
+   ],
+   "degrees": 94.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "4477",

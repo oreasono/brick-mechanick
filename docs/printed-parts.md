@@ -1,6 +1,6 @@
 # 3D-printed parts
 
-Print what bricks cannot do. Beams, pins, axles and gears are stronger and more exact as bought parts.
+Use bricks wherever they can do the job. Beams, pins, axles and gears are stronger and more exact as bought parts. Print what is left: a holder for a motor without pin holes, an adapter between a servo's shaft and an axle, a shape that no brick has.
 
 1. Make the shape with any tool that writes STL, in millimetres, with Z up. Put the origin where the part meets the bricks, for example at the middle of its first hole.
 2. Check it: `python3 scripts/stl.py work/crane/prints/hook.stl`

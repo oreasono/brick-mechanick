@@ -37,6 +37,75 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "hip",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    0.0,
+    80.0
+   ],
+   "degrees": 20.3
+  },
+  {
+   "group": "thigh",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    -0.5622,
+    0.0,
+    0.827
+   ],
+   "through": [
+    20.7,
+    -138.0,
+    14.0
+   ],
+   "degrees": 21.0,
+   "carried_by": "hip"
+  },
+  {
+   "group": "shin",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    -0.5623,
+    0.0,
+    0.827
+   ],
+   "through": [
+    -74.8,
+    -170.7,
+    -50.9
+   ],
+   "degrees": 24.2,
+   "carried_by": "thigh"
+  },
+  {
+   "group": "foot",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    -0.5624,
+    -0.0001,
+    0.8269
+   ],
+   "through": [
+    -137.8,
+    -30.0,
+    -93.7
+   ],
+   "degrees": 11.1,
+   "carried_by": "shin"
+  }
+ ],
  "fixing_points": [
   {
    "part": "32525",

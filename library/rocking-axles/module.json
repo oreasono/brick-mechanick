@@ -37,6 +37,46 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "front axle",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -103.0,
+    0.0
+   ],
+   "degrees": 10.6,
+   "in_step_with": [
+    "rear axle"
+   ]
+  },
+  {
+   "group": "rear axle",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -103.0,
+    0.0
+   ],
+   "degrees": 10.6,
+   "in_step_with": [
+    "front axle"
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "4282",

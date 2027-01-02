@@ -1,0 +1,78 @@
+{
+ "system": "powered-up",
+ "name": "LEGO Powered Up",
+ "name_zh": "乐高 Powered Up",
+ "checked": "2027-01-02",
+ "sources": {
+  "lego-45602": {"title": "LEGO Education, technical specifications of the Large Angular Motor", "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltb9abb42596a7f1b3/5f8801b5f4c5ce0e93db1587/le_spike-prime_tech-fact-sheet_45602_1hy19.pdf"},
+  "lego-45603": {"title": "LEGO Education, technical specifications of the Medium Angular Motor", "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt692436dd1e8fa71c/5f8801d5c8a27c1d9614c27e/techspecs_technicmediumangularmotor.pdf"},
+  "lego-45601": {"title": "LEGO Education, technical specifications of the Large Hub", "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltf512a371e82f6420/5f8801baf4f4cf0fa39d2feb/techspecs_techniclargehub.pdf"},
+  "numbers": {"title": "Pybricks, list of LEGO hubs, motors and sensors", "url": "https://github.com/pybricks/technical-info/blob/9ebc51e0cdcb1af28ad37119f319e8f7f3bbd36b/assigned-numbers.md"},
+  "motors": {"title": "Pybricks 4.1.1, settings of motors with a rotation sensor", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/pbio/src/motor/servo_settings.c"},
+  "devices": {"title": "Pybricks 4.1.1, list of devices", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/lego/lego/device.h"},
+  "technic_hub": {"title": "Pybricks 4.1.1, ports of the Technic Hub", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/pbio/platform/technic_hub/platform.c"},
+  "city_hub": {"title": "Pybricks 4.1.1, ports of the two-port Hub", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/pbio/platform/city_hub/platform.c"},
+  "move_hub": {"title": "Pybricks 4.1.1, ports of the Move Hub", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/pbio/platform/move_hub/platform.c"},
+  "essential_hub": {"title": "Pybricks 4.1.1, ports of the Small Hub", "url": "https://github.com/pybricks/pybricks-micropython/blob/v4.1.1/lib/pbio/platform/essential_hub/platform.c"},
+  "ldraw": {"title": "LDraw parts library, measured from the drawing", "url": "https://library.ldraw.org/"}
+ },
+ "shops": [
+  {"where": "Worldwide", "name": "LEGO", "url": "https://www.lego.com/themes/powered-up/about"},
+  {"where": "Worldwide", "name": "BrickLink, used and retired parts", "url": "https://www.bricklink.com"}
+ ],
+ "devices": [
+  {"id": "88018", "name": "Medium angular motor", "name_zh": "中号角度电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["54696p02c01", "54696p01c01"], "says": {
+   "numbers": {"also": ["45603"]},
+   "lego-45603": {"volts": [5, 9], "at_volts": 7.2, "no_load_rpm": 185, "no_load_ma": 110, "work_ncm": 3.5, "work_rpm": 135, "work_ma": 280, "stall_ncm": 18, "stall_ma": 800, "cable_mm": 250, "angle": "any", "reads_angle": true, "knows_angle_at_start": true, "accuracy_deg": 3},
+   "ldraw": {"size_mm": [24, 32, 72]}
+  }},
+  {"id": "88017", "name": "Large angular motor", "name_zh": "大号角度电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["69730c01", "54675c01"], "says": {
+   "numbers": {"also": ["45602"]},
+   "lego-45602": {"volts": [5, 9], "at_volts": 7.2, "no_load_rpm": 175, "no_load_ma": 135, "work_ncm": 8, "work_rpm": 135, "work_ma": 430, "stall_ncm": 25, "stall_ma": 1900, "cable_mm": 250, "angle": "any", "reads_angle": true, "knows_angle_at_start": true, "accuracy_deg": 3},
+   "ldraw": {"size_mm": [40, 32, 72]}
+  }},
+  {"id": "88013", "name": "Technic large motor", "name_zh": "科技大号电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["22169c01"], "says": {
+   "motors": {"angle": "any", "reads_angle": true, "top_rpm": 250, "max_volts": 9},
+   "ldraw": {"size_mm": [24, 31, 64]}
+  }},
+  {"id": "88014", "name": "Technic XL motor", "name_zh": "科技加大号电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["22172c01"], "says": {
+   "motors": {"angle": "any", "reads_angle": true, "top_rpm": 250, "max_volts": 9},
+   "ldraw": {"size_mm": [40, 39, 64]}
+  }},
+  {"id": "88008", "name": "Medium linear motor", "name_zh": "中号直列电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["26913c01"], "says": {
+   "motors": {"angle": "any", "reads_angle": true, "top_rpm": 200, "max_volts": 9},
+   "ldraw": {"size_mm": [32, 30, 48]}
+  }},
+  {"id": "45607", "name": "Small angular motor", "name_zh": "小号角度电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["68488c01"], "says": {
+   "motors": {"angle": "any", "reads_angle": true, "top_rpm": 103, "max_volts": 6},
+   "ldraw": {"size_mm": [24, 32, 40]}
+  }},
+  {"id": "45303", "name": "Simple medium linear motor", "name_zh": "简易中号直列电机", "kind": "motor", "port": "LPF2", "mount": "bricks", "ldraw": ["21980c01"], "says": {
+   "devices": {"angle": null, "reads_angle": false},
+   "ldraw": {"size_mm": [24, 24, 48]}
+  }},
+  {"id": "88012", "name": "Technic Hub", "name_zh": "科技控制器", "kind": "hub", "mount": "bricks", "ldraw": ["22127"], "pybricks": "TechnicHub", "says": {
+   "technic_hub": {"ports": {"LPF2": 4}},
+   "ldraw": {"size_mm": [72, 40, 71]}
+  }},
+  {"id": "88009", "name": "Hub, two ports", "name_zh": "双口控制器", "kind": "hub", "mount": "bricks", "ldraw": ["28738"], "pybricks": "CityHub", "says": {
+   "city_hub": {"ports": {"LPF2": 2}},
+   "ldraw": {"size_mm": [32, 40, 64]}
+  }},
+  {"id": "45601", "name": "Large Hub", "name_zh": "大号控制器", "kind": "hub", "mount": "bricks", "ldraw": ["45601c01"], "pybricks": "PrimeHub", "says": {
+   "lego-45601": {"ports": {"LPF2": 6}, "size_mm": [56, 32, 88]}
+  }},
+  {"id": "45609", "name": "Small Hub", "name_zh": "小号控制器", "kind": "hub", "mount": "bricks", "ldraw": ["67351c01"], "pybricks": "EssentialHub", "says": {
+   "essential_hub": {"ports": {"LPF2": 2}}
+  }},
+  {"id": "88006", "name": "Move Hub, two motors built in", "name_zh": "Move 控制器，自带两个电机", "kind": "hub", "mount": "bricks", "ldraw": ["26910"], "pybricks": "MoveHub", "says": {
+   "move_hub": {"ports": {"LPF2": 2}}
+  }},
+  {"id": "88010", "name": "Remote control", "name_zh": "遥控器", "kind": "remote", "mount": "bricks", "ldraw": ["28739"], "says": {
+   "numbers": {}
+  }},
+  {"id": "88005", "name": "Light", "name_zh": "灯", "kind": "light", "port": "LPF2", "mount": "bricks", "ldraw": ["22168"], "says": {
+   "numbers": {}
+  }}
+ ]
+}

@@ -32,6 +32,35 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "handle",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    -40.0,
+    0.0,
+    40.0
+   ],
+   "carried_by": "carriage"
+  },
+  {
+   "group": "carriage",
+   "by": "hand",
+   "moves": "slides",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "mm": 43.2
+  }
+ ],
  "fixing_points": [
   {
    "part": "3666",

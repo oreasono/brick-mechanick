@@ -7,7 +7,7 @@
 | `./setup.sh` | Part library, assembly, motion and collision checks, offline viewer |
 | `./setup.sh --video` | Pictures, video and manuals. Uses Google Chrome if it is installed, otherwise downloads a browser |
 | `./setup.sh --render` | [Mitsuba 3](https://www.mitsuba-renderer.org), for ray-traced pictures and video. Not on Macs with an Intel processor |
-| `./setup.sh --hub` | Compiling and checking Pybricks programs |
+| `./setup.sh --hub` | Compiling and checking Pybricks programs, compiling CyberBrick programs |
 | `./setup.sh --check` | Nothing. Lists what is ready |
 
 It needs `git`, `curl` and `tar`. The tools take about 1.7 GB on disk with every option.
@@ -27,7 +27,7 @@ Without the tools you still have:
 |---|---|
 | `brick.py`: build and read models, parts list, reuse the library | `part.py`, `viewer.py`: need the part library |
 | `check.py`: basic check (positions, duplicates, movement file) | `check.py`: assembly, motion, collisions, standing |
-| `power.py`, `drive.py`, `stl.py`, `order.py` | `hub.py`: needs `--hub`. `render.py`: needs `--render` |
+| `motor.py`, `cyberbrick.py`, `power.py`, `drive.py`, `stl.py`, `order.py` | `hub.py`: needs `--hub`. `render.py`: needs `--render` |
 
 Then stay close to the library: take whole modules and joints whose positions are known to work, and use the table in [parts-and-joints.md](parts-and-joints.md). Tell the user which checks did not run, and give them the command to run on their own computer:
 

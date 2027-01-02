@@ -32,6 +32,62 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "tilting shaft and pods",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -150.0,
+    60.0
+   ],
+   "degrees": 90.0
+  },
+  {
+   "group": "left rotor",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -280.0,
+    -150.0,
+    0.0
+   ],
+   "carried_by": "tilting shaft and pods",
+   "in_step_with": [
+    "right rotor"
+   ]
+  },
+  {
+   "group": "right rotor",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    280.0,
+    -150.0,
+    0.0
+   ],
+   "carried_by": "tilting shaft and pods",
+   "in_step_with": [
+    "left rotor"
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "3028",

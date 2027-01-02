@@ -32,6 +32,24 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "motor shaft and 12-tooth gear",
+   "by": "motor",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -42.0,
+    0.0
+   ],
+   "degrees": 2592.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "26910",

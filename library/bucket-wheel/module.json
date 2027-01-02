@@ -27,6 +27,40 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "boom",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    420.0,
+    -334.0,
+    0.0
+   ],
+   "degrees": 17.0
+  },
+  {
+   "group": "bucket wheel",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -180.0,
+    -334.0,
+    0.0
+   ],
+   "carried_by": "boom"
+  }
+ ],
  "fixing_points": [
   {
    "part": "3009",

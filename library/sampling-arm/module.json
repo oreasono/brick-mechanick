@@ -42,6 +42,75 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "upper arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -38.0,
+    40.0
+   ],
+   "degrees": 46.4
+  },
+  {
+   "group": "forearm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -110.2,
+    -55.8
+   ],
+   "degrees": 37.8,
+   "carried_by": "upper arm"
+  },
+  {
+   "group": "wrist",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -34.5,
+    -149.0
+   ],
+   "degrees": 8.7,
+   "carried_by": "forearm"
+  },
+  {
+   "group": "outer finger",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    -10.0,
+    0.0,
+    -169.0
+   ],
+   "degrees": 34.0,
+   "carried_by": "wrist"
+  }
+ ],
  "fixing_points": [
   {
    "part": "3895",

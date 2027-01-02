@@ -36,7 +36,7 @@ More things to ask for:
 
 1. **Design**: The agent studies references, chooses parts, designs any 3D-printed ones and builds the model
 2. **Check**: Fit, motion and collisions are checked
-3. **Power** (motorised designs only): Motor, wiring and control program are added and checked
+3. **Power** (motorised designs only): The agent works out how far each part has to move and which motor can do it, then adds wiring and a program and checks them
 4. **Present**: Manual, images and video are made
 5. **Order** (optional): Every part and colour is compared with UniMake's factory catalogue, and 3D-printed parts join the same order. You confirm and pay on UniMake
 6. **Build**: Someone builds it from real parts and shares photos
@@ -45,7 +45,7 @@ Hand-cranked machines skip the power step. The parts list uses standard part num
 
 ## Ready-made mechanisms
 
-You don't have to start from nothing. The library holds 31 mechanisms that your agent can drop straight into a design, or take apart and change. Each one has an editable model, its movement, its fixing points and a parts list.
+You don't have to start from nothing. The library holds 31 mechanisms that your agent can drop straight into a design, or take apart and change. Each one has an editable model, its movement, where to drive it and how far, its fixing points and a parts list.
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Flat-six engine"></a><br>Flat-six engine | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Folding pantograph"></a><br>Folding pantograph | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Walking leg"></a><br>Walking leg |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ Two complete machines to open, change or borrow from. Each one shows how far it 
 
 **[Open the design cases](examples/README.md)**
 
+## Motors and electronics
+
+Tell your agent what should move. It compares the movement with the motors in the electronics library, names the ones that fit and where to buy them, and says why the others do not. It covers LEGO Powered Up and other motors that join bricks directly, and CyberBrick, which sits in 3D-printed holders. Bricks come first: printed parts are used only where bricks cannot do the job.
+
+**[See the motors and hubs](electronics/README.md)**
+
+Try: "Open and close the gripper with a motor."
+
 ## What is inside
 
 **Design**
@@ -75,6 +83,7 @@ Two complete machines to open, change or borrow from. Each one shows how far it 
 | Reference study | Compares the model with photos and drawings from the same angle |
 | Part saver | Finds places where fewer, larger parts would do |
 | Route planner | Plans a version with 3D-printed parts, one without, or both |
+| Motor choice | Finds motors that can make the movement, with the reason when one cannot |
 | 3D-printed parts | Designs custom parts that fit the bricks and saves them as STL files |
 
 **Checks**
@@ -85,7 +94,7 @@ Two complete machines to open, change or borrow from. Each one shows how far it 
 | Motion check | Follows gears, joints and linkages through their full range |
 | Collision check | Looks for parts that cut into each other at every step of the movement |
 | Electrical check | Checks power, ports, wiring and declared loads |
-| Program check | Checks Pybricks code against your hub without connecting to it |
+| Program check | Checks Pybricks code against your hub, and CyberBrick settings and programs, without connecting to either |
 | Driving check | Compares remote-control commands with how the wheels and vehicle move |
 | Order check | Compares every part and colour with UniMake's factory catalogue |
 
@@ -125,6 +134,7 @@ Two complete machines to open, change or borrow from. Each one shows how far it 
 - [UniMake](https://studio.unimake.ai): ordering provider, online 3D studio and factory catalogue
 - [Buzee](https://buzee.io): custom brick kits for teams, from a single box
 - [Claude](https://claude.ai) and [ChatGPT](https://chatgpt.com), including [Claude Code](https://claude.com/claude-code) and [Codex](https://github.com/openai/codex): the agents this skill is made for
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about) and [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick): the motors and hubs in the electronics library
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page): opens and edits the exported models
 
 ## Contributing

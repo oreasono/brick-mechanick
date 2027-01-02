@@ -67,6 +67,23 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "gear 1",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    -100.0,
+    0.0,
+    -100.0
+   ]
+  }
+ ],
  "fixing_points": [],
  "check": {
   "positions": 36,

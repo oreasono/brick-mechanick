@@ -27,6 +27,24 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "knob",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -46.0,
+    0.0
+   ],
+   "degrees": 270.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "3001",

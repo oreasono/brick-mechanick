@@ -37,6 +37,23 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "arm",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    40.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "3029",

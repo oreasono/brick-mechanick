@@ -27,6 +27,24 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "outer finger",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    -10.0,
+    0.0,
+    31.0
+   ],
+   "degrees": 34.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "3705",

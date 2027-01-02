@@ -1,0 +1,67 @@
+{
+ "system": "cyberbrick",
+ "name": "CyberBrick",
+ "name_zh": "CyberBrick",
+ "checked": "2027-01-02",
+ "sources": {
+  "kit": {"title": "Bambu Lab store, CyberBrick Hardware Kit, contents of the Beginner Kit", "url": "https://eu.store.bambulab.com/products/cyberbrick-hardware-kit"},
+  "boards": {"title": "Bambu Lab, CyberBrick accessories specification", "url": "https://3d.nice-cdn.com/upload/file/Accessories_Specification.pdf"},
+  "servo-180": {"title": "Bambu Lab, 9g servo motor 180°, specification of B-PG001", "url": "https://3d.nice-cdn.com/upload/file/9g_Servo_Motor_180_-_PG001.pdf"},
+  "servo-360": {"title": "Bambu Lab, CyberBrick specification, 9g Servo Motor 360° - PG002.pdf", "url": "https://store.bblcdn.com/s1/default/ec4b0a29d6b04b34b0f4c5aa292a6398/Cyber_Brick_Hardware_Kit_Specification.zip"},
+  "motor": {"title": "Bambu Lab, 030 micro DC motor, specification of LA024", "url": "https://3d.nice-cdn.com/upload/file/030_Micro_DC_Motor_-LA024.pdf"},
+  "gears": {"title": "Bambu Lab, assembly guide of the single-axis reduction motor", "url": "https://store.bblcdn.com/s5/default/2d92dc1866ad449d803eaea6e57f9005/Assembly_Guide_of_Single_Axis_030_Reduction_Motor.pdf"},
+  "power": {"title": "Bambu Lab forum, Power System Plan", "url": "https://forum.bambulab.com/t/power-system-plan-models-come-alive-3/233826"},
+  "solid": {"title": "Bambu Lab, CyberBrick solid models, measured", "url": "https://store.bblcdn.com/s1/default/fe15a13a18684533b32bc94ba1a8218b/Cyber_Brick_Hardware_Kit_Solid_Model.zip"},
+  "firmware": {"title": "CyberBrick firmware source, no function returns a servo or motor angle", "url": "https://github.com/CyberBrick-Official/CyberBrick_Controller_Core/blob/9712a8439f339a09e454baf543b8e97a5b1f03a7/src/app_rc/bbl/servos.py"}
+ },
+ "shops": [
+  {"where": "Europe", "name": "Bambu Lab", "url": "https://eu.store.bambulab.com/products/cyberbrick-hardware-kit"},
+  {"where": "China", "name": "拓竹商城", "url": "https://store.bambulab.cn/zh/products/cyberbrick-ultimate-hardware-kit"},
+  {"where": "China", "name": "京东，拓竹官方旗舰店", "url": "https://item.jd.com/product/LqJKzqC1h7AF1_ZGeKYLtA.html"},
+  {"where": "USA", "name": "3DP Experts", "url": "https://www.3dpexperts.com/shop/bambu-lab-cyberbrick-hardware-kit"},
+  {"where": "Ireland", "name": "3DJake", "url": "https://www.3djake.ie/bambu-lab/cyberbrick-beginner-hardware-kit"}
+ ],
+ "devices": [
+  {"id": "PG001", "name": "9g servo, 180°", "name_zh": "9 克舵机，180°", "kind": "motor", "port": "servo", "mount": "printed", "says": {
+   "kit": {"in_kit": 1},
+   "servo-180": {"volts": [4.8, 6], "angle": 180, "angle_tolerance_deg": 10, "at_volts": 4.8, "no_load_rpm": 71, "no_load_ma": 50, "work_ncm": 3.1, "stall_ncm": 9.8, "stall_ma": 550, "cable_mm": 245},
+   "firmware": {"reads_angle": false},
+   "solid": {"size_mm": [32.5, 12, 30.8]}
+  }},
+  {"id": "LA024", "name": "030 motor with 1:48 gears", "name_zh": "030 电机加 1:48 减速组", "kind": "motor", "port": "motor", "mount": "printed", "says": {
+   "kit": {"in_kit": 2, "gears": 48},
+   "motor": {"volts": [5, 9], "angle": null, "at_volts": 8, "bare_motor_rpm": 10500, "start_ma": 350, "cable_mm": 105},
+   "gears": {"printed_housing": 2},
+   "firmware": {"reads_angle": false},
+   "solid": {"size_mm": [22, 18, 54.4]}
+  }},
+  {"id": "PG002", "name": "9g servo, keeps turning", "name_zh": "9 克舵机，连续转动", "kind": "motor", "port": "servo", "mount": "printed", "says": {
+   "kit": {"in_kit": 1},
+   "servo-360": {"volts": [4.8, 6], "angle": null, "at_volts": 6, "no_load_rpm": 80, "no_load_ma": 200, "stall_ma": 550},
+   "firmware": {"reads_angle": false},
+   "solid": {"size_mm": [32.5, 12, 30.8]}
+  }},
+  {"id": "XA003+XA004", "name": "Core board with receiver shield", "name_zh": "核心板加接收底板", "kind": "hub", "mount": "printed", "says": {
+   "kit": {"in_kit": 1},
+   "boards": {"volts": [7.4, 12.6], "max_ma": 3000, "ports": {"motor": 2, "servo": 4, "LED": 2}, "port_ma": {"motor": 1000}},
+   "solid": {"size_mm": [29, 30, 19.5]}
+  }},
+  {"id": "XA003+XA005", "name": "Core board with transmitter shield", "name_zh": "核心板加发射底板", "kind": "remote", "mount": "printed", "says": {
+   "kit": {"in_kit": 1},
+   "boards": {"volts": [4.5, 12.6], "inputs": {"stick": 6, "button": 4}},
+   "solid": {"size_mm": [34, 31, 16.3]}
+  }},
+  {"id": "PC003", "name": "Battery, 2 x 14500", "name_zh": "电池，两节 14500", "kind": "battery", "mount": "printed", "says": {
+   "kit": {"in_kit": 1},
+   "power": {"gives_volts": 7.4, "max_ma": 3000, "mah": 800},
+   "solid": {"size_mm": [28.4, 51.2, 16.3]}
+  }},
+  {"id": "XA006", "name": "LED hub", "name_zh": "灯接板", "kind": "light", "port": "LED", "mount": "printed", "says": {
+   "kit": {"in_kit": 1}
+  }},
+  {"id": "KB003", "name": "RGB light", "name_zh": "彩色灯珠", "kind": "light", "mount": "printed", "says": {
+   "kit": {"in_kit": 4},
+   "power": {"at_volts": 5, "work_ma": 36}
+  }}
+ ]
+}

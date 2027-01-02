@@ -36,7 +36,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 1. **设计**：Agent 查参考资料、选零件、设计需要的 3D 打印件，搭出模型
 2. **检查**：检查拼装、运动和碰撞
-3. **电路与程序**（电动款）：加上电机、接线和控制程序，并逐项检查
+3. **电路与程序**（电动款）：算出每个部件要动多少、哪种电机带得动，再加上接线和控制程序，并逐项检查
 4. **展示**：制作说明书、图片和视频
 5. **下单**（可选）：把每种零件和颜色与 UniMake 的工厂目录比对，3D 打印件放进同一张订单，由你在 UniMake 确认并付款
 6. **拼装**：用真实零件拼出来，分享照片
@@ -45,7 +45,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 ## 现成的机构库
 
-不用每次都从零开始。机构库里有 31 个机构，Agent 可以直接装进设计里，也可以拆开来改。每个机构都带可编辑的模型、动作数据、固定点和零件表。
+不用每次都从零开始。机构库里有 31 个机构，Agent 可以直接装进设计里，也可以拆开来改。每个机构都带可编辑的模型、动作数据、从哪里驱动和要动多少、固定点和零件表。
 
 | <a href="library/flat-six-engine/README.zh-CN.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="水平对置六缸发动机"></a><br>水平对置六缸发动机 | <a href="library/pantograph/README.zh-CN.md"><img src="library/pantograph/preview.webp" width="260" alt="折叠受电弓"></a><br>折叠受电弓 | <a href="library/walking-leg/README.zh-CN.md"><img src="library/walking-leg/preview.webp" width="260" alt="行走腿"></a><br>行走腿 |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 
 **[打开设计案例库](examples/README.zh-CN.md)**
 
+## 电机和电子件
+
+告诉 Agent 你想让什么动起来，它会拿这个动作去比对电子件库，告诉你哪些电机合适，其他的为什么不行。收录了乐高 Powered Up 等能直接和积木相连的电机，也收录了 CyberBrick（装在 3D 打印的座子里），还列出了在哪里买。能用积木就用积木，积木做不到的地方才用打印件。
+
+**[查看电机和控制器](electronics/README.zh-CN.md)**
+
+可以这样说：“用电机让夹爪开合。”
+
 ## 里面有哪些工具
 
 **设计**
@@ -75,6 +83,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 | 原型对照 | 从同一角度，把模型和照片、图纸放在一起比 |
 | 减件建议 | 找出能用更少、更大的零件代替的地方 |
 | 路线规划 | 规划含 3D 打印件的版本、不含的版本，或两个都做 |
+| 选电机 | 找出带得动这个动作的电机，不合适的说明原因 |
 | 3D 打印件 | 设计能和积木配合的定制件，存成 STL 文件 |
 
 **检查**
@@ -85,7 +94,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 | 运动检查 | 让齿轮、关节和连杆走完整个行程 |
 | 碰撞检查 | 逐个位置检查有没有零件互相穿插 |
 | 电气检查 | 检查电源、端口、接线和已填写的负载 |
-| 程序检查 | 按你的主控检查 Pybricks 代码，不需要连接主控 |
+| 程序检查 | 按你的主控检查 Pybricks 代码，也检查 CyberBrick 的配置和程序，都不需要连接硬件 |
 | 行驶检查 | 核对遥控指令和车轮、整车的运动是否一致 |
 | 下单检查 | 把每种零件和颜色与 UniMake 的工厂目录比对 |
 
@@ -125,6 +134,7 @@ Brick Mechanick 是一个给 AI Agent 用的开源技能。你描述一台机器
 - [UniMake](https://studio.unimake.ai)：负责接单，并提供在线 3D 工作室和工厂目录
 - [Buzee](https://buzee.io)：给团队定制积木套装，一盒起订
 - [Claude](https://claude.ai) 和 [ChatGPT](https://chatgpt.com)，包括 [Claude Code](https://claude.com/claude-code) 和 [Codex](https://github.com/openai/codex)：使用这个技能的 Agent
+- [乐高 Powered Up](https://www.lego.com/themes/powered-up/about) 和 [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick)：电子件库收录的电机和控制器
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page)：可以打开和编辑导出的模型
 
 ## 参与贡献

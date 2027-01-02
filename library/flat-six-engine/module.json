@@ -87,6 +87,23 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "flywheel and lower shaft",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    0.0,
+    -58.0,
+    0.0
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "32524",

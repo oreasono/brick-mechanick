@@ -30,10 +30,10 @@ If downloads or installing are not possible, as in some web apps, keep going. `s
 
 1. **Agree on the machine.** What moves, what moves it (hand or motor), rough size, photo or real machine to follow. Choose sensible answers yourself and say what you chose. Ask only when a wrong guess would waste the work.
 2. **Look at references** when it should resemble something real. Note the proportions and the features people recognise. See [docs/designing.md](docs/designing.md).
-3. **Look in the library first.** [library/README.md](library/README.md) lists 31 checked mechanisms. `python3 scripts/brick.py show <module>` prints every part and position. Use one whole with `m.use()`, copy its joints, or take its idea.
+3. **Look in the library first.** [library/README.md](library/README.md) lists 31 checked mechanisms. `python3 scripts/brick.py show <module>` prints every part and position. Use one whole with `m.use()`, copy its joints, or take its idea. `python3 scripts/motor.py <module>` says how far it moves and which motors can drive it.
 4. **Build the hardest moving part first, on its own.** Get it through `check.py --quick` before adding a frame around it, and the frame before any covers.
 5. **Check, fix, repeat.** Run the full check without `--quick` after the last change, and once with `--stand` to see that the machine stays put on a floor. Look at the pictures too, at both ends of the movement: a check cannot tell you that it looks wrong.
-6. **Motor and control**, only if wanted: [docs/power-and-control.md](docs/power-and-control.md).
+6. **Motor and control**, only if wanted: choose with `scripts/motor.py`, then follow [docs/power-and-control.md](docs/power-and-control.md). [electronics/README.md](electronics/README.md) lists the motors and hubs.
 7. **Hand over.** Viewer first, then what the user asked for: [docs/presenting.md](docs/presenting.md). Ordering is in [docs/ordering.md](docs/ordering.md), with a switch for whether colours have to match and what to do when some parts are not available.
 
 ## Commands
@@ -49,8 +49,10 @@ python3 scripts/check.py work/toll-gate --stand      # and five simulated second
 python3 scripts/viewer.py work/toll-gate             # offline page
 python3 scripts/viewer.py work/toll-gate --pictures --video --manual en
 python3 scripts/render.py work/toll-gate             # ray-traced picture, needs ./setup.sh --render
+python3 scripts/motor.py work/tipper                 # how far each driven part goes, and which motors can do it
 python3 scripts/power.py work/tipper                 # battery, ports, cables and loads
 python3 scripts/hub.py work/tipper/main.py --hub TechnicHub --remote
+python3 scripts/cyberbrick.py work/crane/rc_config   # CyberBrick settings and programs, nothing is sent
 python3 scripts/drive.py work/buggy/drive.json       # do the wheels follow the remote control?
 python3 scripts/stl.py work/crane/prints/hook.stl    # is a 3D-printed part ready to print?
 python3 scripts/order.py work/toll-gate              # compare with UniMake's factory catalogue, colours included
@@ -62,6 +64,7 @@ Each script explains itself with `--help` or in its first lines. Before your fir
 ## Rules
 
 - **Use real parts.** Only part numbers that `scripts/part.py` finds, in colours they are made in where you can tell. Never scale, stretch or mirror a part.
+- **Bricks first.** Join, guide and gear with bricks wherever they can do it. Print only what they cannot, and say why.
 - **Every moving group needs a cause.** Name the groups a hand or motor moves in `inputs`. Everything else must follow through gears, joints or contact, at the ratio the parts really give.
 - **Do not hide a problem to pass a check.** `separates` and `accept` are for joints that open on purpose and overlaps that are right, each with the true reason.
 - **Say what is known and how.** "No collisions at 36 positions" is a result. "Strong", "smooth" and "the motor will lift it" need a real build. Report failed and skipped checks as they are.

@@ -32,6 +32,57 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "left deck",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    -140.0,
+    -71.0,
+    0.0
+   ],
+   "degrees": 90.0,
+   "in_step_with": [
+    "right deck"
+   ]
+  },
+  {
+   "group": "right deck",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    140.0,
+    -71.0,
+    0.0
+   ],
+   "degrees": 90.0,
+   "in_step_with": [
+    "left deck"
+   ]
+  },
+  {
+   "group": "sliding platform",
+   "by": "hand",
+   "moves": "slides",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "mm": 64.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "4282",

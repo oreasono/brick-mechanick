@@ -392,6 +392,23 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "wheel 1",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -59.1,
+    -200.0
+   ]
+  }
+ ],
  "fixing_points": [
   {
    "part": "3033",

@@ -27,6 +27,40 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "head",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "through": [
+    20.0,
+    0.0,
+    40.0
+   ],
+   "degrees": 44.0
+  },
+  {
+   "group": "rotor",
+   "by": "hand",
+   "moves": "keeps turning",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    20.0,
+    -390.0,
+    0.0
+   ],
+   "carried_by": "head"
+  }
+ ],
  "fixing_points": [
   {
    "part": "6222",

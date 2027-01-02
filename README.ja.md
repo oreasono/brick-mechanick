@@ -36,7 +36,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 
 1. **設計**：エージェントが資料を調べ、パーツを選び、必要な 3D プリントパーツを設計して、モデルを組む
 2. **チェック**：組み立て、動き、衝突を調べる
-3. **電動化**（電動の設計のみ）：モーター、配線、制御プログラムを加えて調べる
+3. **電動化**（電動の設計のみ）：各部をどれだけ動かすか、どのモーターで動かせるかを割り出し、配線と制御プログラムを加えて調べる
 4. **見せる**：説明書、画像、動画を作る
 5. **注文**（任意）：パーツと色を 1 つずつ UniMake の工場カタログと照合し、3D プリントパーツも同じ注文に入れる。確認と支払いは UniMake で自分が行う
 6. **組み立て**：本物のパーツで組み、写真を共有する
@@ -45,7 +45,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 
 ## すぐ使える機構ライブラリ
 
-毎回ゼロから始める必要はありません。ライブラリには 31 の機構があり、エージェントがそのまま設計に組み込むことも、分解して作り変えることもできます。どの機構にも、編集できるモデル、動きのデータ、固定する位置、パーツリストが付いています。
+毎回ゼロから始める必要はありません。ライブラリには 31 の機構があり、エージェントがそのまま設計に組み込むことも、分解して作り変えることもできます。どの機構にも、編集できるモデル、動きのデータ、どこをどれだけ動かすか、固定する位置、パーツリストが付いています。
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="水平対向 6 気筒エンジン"></a><br>水平対向 6 気筒エンジン | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="折りたたみパンタグラフ"></a><br>折りたたみパンタグラフ | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="歩く脚"></a><br>歩く脚 |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 
 **[設計事例を開く（英語）](examples/README.md)**
 
+## モーターと電子部品
+
+何を動かしたいかをエージェントに伝えると、その動きを電子部品ライブラリのモーターと照らし合わせ、使えるものと、使えない場合はその理由を示します。LEGO Powered Up などブロックに直接つながるモーターと、3D プリントのホルダーに収める CyberBrick を、購入先とともに収録しています。まずブロックで作り、ブロックではできないところだけ 3D プリントを使います。
+
+**[モーターとハブを見る（英語）](electronics/README.md)**
+
+頼み方の例：「グリッパーをモーターで開閉させて。」
+
 ## 入っているツール
 
 **設計**
@@ -75,6 +83,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 | 実物との比較 | モデルを写真や図面と同じ角度から見比べる |
 | パーツ削減 | より少ない、大きなパーツに置き換えられる場所を探す |
 | 作り方の計画 | 3D プリント部品を使う版、使わない版、またはその両方を計画する |
+| モーター選び | その動きができるモーターを探し、使えないものは理由を示す |
 | 3D プリントパーツ | ブロックに合う専用パーツを設計し、STL ファイルに保存する |
 
 **チェック**
@@ -85,7 +94,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 | 動きのチェック | ギア、関節、リンクを可動範囲いっぱいに動かして調べる |
 | 衝突チェック | 動きの各位置で、パーツどうしが食い込んでいないか調べる |
 | 電気チェック | 電源、ポート、配線、入力された負荷を調べる |
-| プログラムチェック | ハブに接続せずに、Pybricks のコードがハブに合うか調べる |
+| プログラムチェック | 機器に接続せずに、Pybricks のコードがハブに合うか、CyberBrick の設定とプログラムが正しいかを調べる |
 | 走行チェック | リモコンの指示と、車輪や車体の動きが合っているか調べる |
 | 注文チェック | パーツと色を 1 つずつ UniMake の工場カタログと照合する |
 
@@ -125,6 +134,7 @@ https://github.com/oreasono/brick-mechanick を使って、手回しの跳ね橋
 - [UniMake](https://studio.unimake.ai)：注文の受け付け、オンライン 3D スタジオ、工場カタログ
 - [Buzee](https://buzee.io)：チーム向けのカスタムブロックキット。1 箱から注文可能
 - [Claude](https://claude.ai) と [ChatGPT](https://chatgpt.com)（[Claude Code](https://claude.com/claude-code) と [Codex](https://github.com/openai/codex) を含む）：このスキルを使うエージェント
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about) と [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick)：電子部品ライブラリに入っているモーターとハブ
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page)：書き出したモデルを開いて編集できる
 
 ## 貢献する

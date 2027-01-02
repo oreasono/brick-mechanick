@@ -42,6 +42,19 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "top plate",
+   "by": "hand",
+   "moves": "slides",
+   "axis": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "mm": 59.9
+  }
+ ],
  "fixing_points": [
   {
    "part": "3707",

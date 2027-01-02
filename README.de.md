@@ -36,7 +36,7 @@ Weitere Ideen:
 
 1. **Entwerfen**: Der Agent sichtet Vorlagen, wählt Teile aus, entwirft nötige 3D-Druckteile und baut das Modell
 2. **Prüfen**: Passung, Bewegung und Kollisionen werden geprüft
-3. **Antreiben** (nur motorisierte Entwürfe): Motor, Verkabelung und Steuerprogramm kommen dazu und werden geprüft
+3. **Antreiben** (nur motorisierte Entwürfe): Der Agent ermittelt, wie weit sich jedes Teil bewegen muss und welcher Motor das kann. Dann kommen Verkabelung und Steuerprogramm dazu und werden geprüft
 4. **Zeigen**: Anleitung, Bilder und Video entstehen
 5. **Bestellen** (optional): Jedes Teil und jede Farbe wird mit dem Werkskatalog von UniMake abgeglichen, 3D-Druckteile kommen in dieselbe Bestellung. Du bestätigst und bezahlst bei UniMake
 6. **Bauen**: Jemand baut die Maschine aus echten Teilen und teilt Fotos
@@ -45,7 +45,7 @@ Maschinen mit Handkurbel überspringen den Schritt „Antreiben“. Die Teilelis
 
 ## Fertige Mechanismen
 
-Du musst nicht bei null anfangen. Die Bibliothek enthält 31 Mechanismen, die dein Agent direkt in einen Entwurf einsetzen oder zerlegen und ändern kann. Zu jedem gehören ein bearbeitbares Modell, der Bewegungsablauf, die Befestigungspunkte und eine Teileliste.
+Du musst nicht bei null anfangen. Die Bibliothek enthält 31 Mechanismen, die dein Agent direkt in einen Entwurf einsetzen oder zerlegen und ändern kann. Zu jedem gehören ein bearbeitbares Modell, der Bewegungsablauf, wo und wie weit er angetrieben wird, die Befestigungspunkte und eine Teileliste.
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Sechszylinder-Boxermotor"></a><br>Sechszylinder-Boxermotor | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Faltbarer Stromabnehmer"></a><br>Faltbarer Stromabnehmer | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Laufbein"></a><br>Laufbein |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ Zwei komplette Maschinen zum Öffnen, Ändern und Weiterverwenden. Jede zeigt, w
 
 **[Entwurfssammlung öffnen (Englisch)](examples/README.md)**
 
+## Motoren und Elektronik
+
+Sag deinem Agenten, was sich bewegen soll. Er vergleicht die Bewegung mit den Motoren in der Elektronik-Bibliothek, nennt die passenden und erklärt, warum die anderen nicht gehen. Dabei sind LEGO Powered Up und andere Motoren, die direkt an die Steine passen, sowie CyberBrick, das in 3D-gedruckten Halterungen sitzt, jeweils mit Bezugsquellen. Steine haben Vorrang: Gedruckt wird nur, was mit Steinen nicht geht.
+
+**[Motoren und Hubs ansehen (Englisch)](electronics/README.md)**
+
+Zum Beispiel: „Öffne und schließe den Greifer mit einem Motor.“
+
 ## Was drinsteckt
 
 **Entwurf**
@@ -75,6 +83,7 @@ Zwei komplette Maschinen zum Öffnen, Ändern und Weiterverwenden. Jede zeigt, w
 | Vorbildvergleich | Vergleicht das Modell aus demselben Blickwinkel mit Fotos und Zeichnungen |
 | Teile sparen | Findet Stellen, an denen weniger und größere Teile reichen |
 | Bauweise planen | Plant eine Version mit Teilen aus dem 3D-Drucker, eine ohne oder beide |
+| Motorwahl | Findet Motoren, die die Bewegung schaffen, und nennt den Grund, wenn einer nicht geht |
 | 3D-Druckteile | Entwirft eigene Teile, die zu den Steinen passen, und speichert sie als STL-Dateien |
 
 **Prüfungen**
@@ -85,7 +94,7 @@ Zwei komplette Maschinen zum Öffnen, Ändern und Weiterverwenden. Jede zeigt, w
 | Bewegungsprüfung | Verfolgt Zahnräder, Gelenke und Gestänge über den ganzen Weg |
 | Kollisionsprüfung | Sucht in jeder Position der Bewegung nach Teilen, die ineinander ragen |
 | Elektrikprüfung | Prüft Stromversorgung, Anschlüsse, Verkabelung und angegebene Lasten |
-| Programmprüfung | Prüft Pybricks-Code für deinen Hub, ohne ihn zu verbinden |
+| Programmprüfung | Prüft Pybricks-Code für deinen Hub sowie Einstellungen und Programme für CyberBrick, ohne etwas zu verbinden |
 | Fahrprüfung | Vergleicht Befehle der Fernsteuerung mit der Bewegung von Rädern und Fahrzeug |
 | Bestellprüfung | Gleicht jedes Teil und jede Farbe mit dem Werkskatalog von UniMake ab |
 
@@ -125,6 +134,7 @@ Zwei komplette Maschinen zum Öffnen, Ändern und Weiterverwenden. Jede zeigt, w
 - [UniMake](https://studio.unimake.ai): nimmt Bestellungen an, mit Online-3D-Studio und Werkskatalog
 - [Buzee](https://buzee.io): individuelle Baustein-Sets für Teams, schon ab einer Box
 - [Claude](https://claude.ai) und [ChatGPT](https://chatgpt.com), einschließlich [Claude Code](https://claude.com/claude-code) und [Codex](https://github.com/openai/codex): die Agenten, für die dieser Skill gedacht ist
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about) und [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick): die Motoren und Hubs in der Elektronik-Bibliothek
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page): öffnet und bearbeitet die exportierten Modelle
 
 ## Mitmachen

@@ -36,7 +36,7 @@ También puedes pedirle:
 
 1. **Diseñar**: El agente estudia referencias, elige las piezas, diseña las que se imprimen en 3D y construye el modelo
 2. **Comprobar**: Se revisan el encaje, el movimiento y los choques
-3. **Motorizar** (solo los motorizados): Se añaden y revisan el motor, el cableado y el programa
+3. **Motorizar** (solo los motorizados): El agente calcula cuánto debe moverse cada parte y qué motor puede hacerlo, y luego añade y revisa el cableado y el programa
 4. **Presentar**: Se preparan el manual, las imágenes y el vídeo
 5. **Pedir** (opcional): Cada pieza y cada color se comparan con el catálogo de fábrica de UniMake, y las piezas impresas en 3D van en el mismo pedido. Confirmas y pagas en UniMake
 6. **Montar**: Alguien lo monta con piezas reales y comparte fotos
@@ -45,7 +45,7 @@ Las máquinas de manivela se saltan el paso del motor. La lista usa referencias 
 
 ## Mecanismos listos para usar
 
-No hace falta empezar de cero. La biblioteca tiene 31 mecanismos que tu agente puede incorporar tal cual, o desmontar y modificar. Cada uno incluye un modelo editable, su movimiento, sus puntos de fijación y la lista de piezas.
+No hace falta empezar de cero. La biblioteca tiene 31 mecanismos que tu agente puede incorporar tal cual, o desmontar y modificar. Cada uno incluye un modelo editable, su movimiento, por dónde accionarlo y cuánto, sus puntos de fijación y la lista de piezas.
 
 | <a href="library/flat-six-engine/README.md"><img src="library/flat-six-engine/preview.webp" width="260" alt="Motor bóxer de seis cilindros"></a><br>Motor bóxer de seis cilindros | <a href="library/pantograph/README.md"><img src="library/pantograph/preview.webp" width="260" alt="Pantógrafo plegable"></a><br>Pantógrafo plegable | <a href="library/walking-leg/README.md"><img src="library/walking-leg/preview.webp" width="260" alt="Pata caminante"></a><br>Pata caminante |
 |:---:|:---:|:---:|
@@ -66,6 +66,14 @@ Dos máquinas completas para abrir, modificar o aprovechar sus mecanismos. Cada 
 
 **[Abrir los casos de diseño (en inglés)](examples/README.md)**
 
+## Motores y electrónica
+
+Dile a tu agente qué quieres que se mueva. Compara el movimiento con los motores de la biblioteca de electrónica, te dice cuáles sirven y explica por qué los demás no. Incluye LEGO Powered Up y otros motores que se unen directamente a los bloques, y CyberBrick, que va en soportes impresos en 3D, con las tiendas donde comprarlos. Primero, los bloques: solo se imprime lo que ellos no pueden hacer.
+
+**[Ver los motores y hubs (en inglés)](electronics/README.md)**
+
+Por ejemplo: «Abre y cierra la pinza con un motor».
+
 ## Qué incluye
 
 **Diseño**
@@ -75,6 +83,7 @@ Dos máquinas completas para abrir, modificar o aprovechar sus mecanismos. Cada 
 | Comparación con el original | Compara el modelo con fotos y planos desde el mismo ángulo |
 | Ahorro de piezas | Busca zonas donde bastarían menos piezas y más grandes |
 | Plan de fabricación | Prepara una versión con piezas impresas en 3D, otra sin ellas, o ambas |
+| Elección del motor | Busca motores capaces de hacer el movimiento y explica por qué otros no sirven |
 | Piezas impresas en 3D | Diseña piezas a medida que encajan con los bloques y las guarda en STL |
 
 **Comprobaciones**
@@ -85,7 +94,7 @@ Dos máquinas completas para abrir, modificar o aprovechar sus mecanismos. Cada 
 | Movimiento | Sigue engranajes, articulaciones y bielas en todo su recorrido |
 | Choques | Busca piezas que se atraviesen en cada posición del movimiento |
 | Electricidad | Revisa la alimentación, los puertos, el cableado y las cargas declaradas |
-| Programa | Revisa el código de Pybricks para tu hub sin conectarse a él |
+| Programa | Revisa el código de Pybricks para tu hub y los ajustes y programas de CyberBrick, sin conectar nada |
 | Conducción | Compara las órdenes del mando con el movimiento de las ruedas y del vehículo |
 | Pedido | Compara cada pieza y cada color con el catálogo de fábrica de UniMake |
 
@@ -125,6 +134,7 @@ Dos máquinas completas para abrir, modificar o aprovechar sus mecanismos. Cada 
 - [UniMake](https://studio.unimake.ai): gestiona los pedidos y ofrece estudio 3D en línea y catálogo de fábrica
 - [Buzee](https://buzee.io): kits de bloques personalizados para equipos, desde una sola caja
 - [Claude](https://claude.ai) y [ChatGPT](https://chatgpt.com), incluidos [Claude Code](https://claude.com/claude-code) y [Codex](https://github.com/openai/codex): los agentes para los que está pensada esta skill
+- [LEGO Powered Up](https://www.lego.com/themes/powered-up/about) y [CyberBrick](https://eu.store.bambulab.com/collections/cyberbrick): los motores y hubs de la biblioteca de electrónica
 - [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page): abre y edita los modelos exportados
 
 ## Colaborar

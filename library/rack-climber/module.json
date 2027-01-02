@@ -32,6 +32,25 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "climbing gear",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "through": [
+    102.0,
+    -88.0,
+    0.0
+   ],
+   "degrees": 1350.0,
+   "carried_by": "platform"
+  }
+ ],
  "fixing_points": [
   {
    "part": "92438",

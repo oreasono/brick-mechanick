@@ -32,6 +32,24 @@
    "moves": true
   }
  ],
+ "drive": [
+  {
+   "group": "lower arm",
+   "by": "hand",
+   "moves": "turns",
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "through": [
+    0.0,
+    -62.0,
+    220.0
+   ],
+   "degrees": 21.0
+  }
+ ],
  "fixing_points": [
   {
    "part": "3003",
